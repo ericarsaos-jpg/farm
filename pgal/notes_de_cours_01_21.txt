@@ -1,0 +1,45 @@
+#
+#	‾ ⁰ ¹ ² ³ ⁴ ⁵ ⁶ ⁷ ⁸ ⁹ α β γ δ ε ζ η θ ι κ λ μ ν ξ ο π ρ ς σ τ φ χ ψ ω Γ Δ Θ Λ Ξ Π Σ Φ Ψ Ω ≃ ∈ ≡ ∃ ⎕
+#	𝔸 𝔹 ℂ 𝔻 𝔼 𝔽 𝔾 ℍ 𝕀 𝕁 𝕂 𝕃 𝕄 ℕ 𝕆 ℙ ℚ ℝ 𝕊 𝕋 𝕌 𝕍 𝕎 𝕏 𝕐 ℤ 𝕒 𝕓 𝕔 𝕕 𝕖 𝕗 𝕘 𝕙 𝕚 𝕛 𝕜 𝕝 𝕞 𝕟 𝕠 𝕡 𝕢 𝕣 𝕤 𝕥 𝕦 𝕧 𝕨 𝕩 𝕪 ⅀ ∏
+#	⊗ ⊙ ⊕ ∞ ⟨ ⟩ ⟪ ⟫ ⟦ ⟧ ❰ ❱ ❮ ❯ ⌈ ⌉ ⌊ ⌋ ⦇ ⦈ - – — ‐ ‚ „ “ ” ‘ ’
+#	†
+#	∇ ∂ ∂∂ ∫ ∙ 𝕩 𝕪
+#	∂𝕪/∂𝕩 ∂𝕩/∂𝕪 𝕩∙ 𝕪∙
+#
+#
+#
+galaxy clusters, size		largest potentially structures in the Universe, log(M) = 14 -- 15 + log(M:sol:)		live 21/01
+galaxies vont très vite les unes par rapport aux autres donc il y a peu		de collisions		live 21/01
+le harcèlement des galaxies provoque des modifications sur les galaxies par		répétition de rencontres		live 21/01
+G. cannibalism		can make galaxies sink into the bottom of the cluster grav pot ==> central galaxy is growing		live 21/01
+strangulation :		removal of loosely bound gas reservoir outside the discs of galaxies¨¨the gas expelled from the disc by feedback but still gravitationnally bound to the galaxy¨¨stripping + ram pressure deprive the galaxy from this gas		live 21/01
+there is what impact from the environnement on galaxies		:img:pgal/capt/26/0857.png		live 21/01
+there are fewer spirals in		higher dense environments (clusters)		live 21/01
+there are more elliptical in		the center of clusters¨¨effect of galaxy fusion + hydrodynamique du gas intergalactique		live 21/01
+merger tree is the preffered		model for structure formation¨¨hierarchical growth by merger structures¨¨==> DM haloes merge to create more and more massive structures		live 21/01
+la croissance de galaxies ne se fait pas que par		fusion¨¨il y a aussi l'accrétion du gaz par les filaments cosmiques		live 21/01
+AGN feedbakc may expel the gas		outside of the galaxy¨¨in ouflows¨¨but a part may fall back onto the galaxy : "galactic fountains"		live 21/01
+croissance des G aussi par gas		accretion by diffuse isotropic accretion or by filaments		live 21/01
+le gas des filaments cosmiques, composition		primordial donc pauvre en métaux		live 21/01
+what is feedback from supernovae?		supernovae can heat the ISM and generate winds ==> quenching SF		live 21/01
+typical energy of supernovae		about 10!5!!1! erg		live 21/01
+pour les spirales, composition		gas froid moléculaire, gas chaud ionisé		live 21/01
+elliptiques ont peu de gas		qui permet de former des étoiles¨¨càd le gas froid ou tiède		live 21/01
+at z = 0 there are more ellictical than		in the past¨¨but still less than spirals¨¨however :Sigma: M*(E) > :Sigma: M*(S)		live 21/01
+les fusions de G sont plus fréquences dans les ... et moins fréquentes dans les ...		groupes ==> car dispersion des vitesse ~100km/s¨¨clusters ==> car dispersion des vitesse ~1000km/s		live 21/01
+rayonnement de freinage ou		free-free¨¨cooling process		live 21/01
+cooling process (4 process)		:img:pgal/capt/26/0855.png		live 21/01
+cooling process, two body		:Lambda: = C/n£.H.£²¨¨with C the cooling rate per unit volume		live 21/01
+gas cooling time, t£.cool.£ =		  :rho: E/C¨¨= 3nkT /(2 n£.h.£² :Lambda:(T, Z))¨¨:rho: gas density, E internal energy per unit mass¨¨C cooling rate per unit volume		live 21/01
+free-fall time		t£.ff.£ = sqrt(3:pi: /32 /G /:rho:)		live 21/01
+compare free fall time and		gas cooling time		live 21/01
+AGN are		compact nulear region much broghter than a refgion the same size in a normal galaxy¨¨non sterllar (non thermal) continuum emission¨¨strong emission lines¨¨variability in continuum emission and/or in emssion lines on relatively short time scale		live 21/01
+L£.Edd, BH.£		4:pi:Gcm£.p.£/:sigma:£.T.£ M£.BH.£		live 21/01
+power typical bright quasar		L = 10!4!!6! erg/s¨¨2 M:sol: yr!-!!1!¨¨typical efficiency ~10% (see also luminosity Eddington for BH)		live 21/01
+galaxy demographic		:img:pgal/capt/26/0856.png		live 21/01
+H£.:alpha.£ en °A		6563 °A		live 21/01
+unified model of AGN		tend à être update aujourd'hui¨¨obscured by a torus¨¨broad line region¨¨narrow line region¨¨jet¨¨accretion disk¨¨BH		live 21/01
+correlation entre CBH et masses or velocity dispresion of host G		suggests co-evolution		live 21/01
+
+slide 96/100, history of SF		high redshift, SF increases because of gas physics in low mass DM haloes ==> dics difficult to create and maintain in too little massive system¨¨at low redshift : AGN feedback, warming gas¨¨¤¤galaxies have less gas today, they have consumed much of their gas and accrete less gas from filaments		live 21/01
+history of star formation, from z = 8 to z = 0		:img:pgal/capt/26/0858.png		slides 96

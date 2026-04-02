@@ -1,0 +1,4 @@
+:img:grav_class/capt/26/1403.png		:img:grav_class/capt/26/1402.png		poly
+:img:grav_class/capt/26/1405.png		:img:grav_class/capt/26/1404.png		poly
+
+--endofdoc--		--endofdoc--		--endofdoc--

@@ -1,0 +1,13 @@
+#
+#	‾ ⁰ ¹ ² ³ ⁴ ⁵ ⁶ ⁷ ⁸ ⁹ :alpha: β γ δ ε ζ θ ι κ λ μ ν ξ π ρ ς σ τ φ ψ ω 𝔾 Δ Θ Λ Ξ Π Σ Φ Ψ Ω ≃ ∈ ≡ ∃ ⎕
+#	𝔸 𝔹 ℂ 𝔻 𝔼 𝔽 𝔾 ℍ 𝕀 𝕁 𝕂 𝕃 𝕄 ℕ 𝕆 ℙ ℚ ℝ 𝕊 𝕋 𝕌 𝕍 𝕎 𝕏 𝕐 ℤ 𝕒 𝕓 𝕔 𝕕 𝕖 𝕗 𝕘 𝕙 𝕚 𝕛 𝕜 𝕝 𝕞 𝕟 𝕠 𝕡 𝕢 𝕣 𝕤 𝕥 𝕦 𝕧 𝕨 𝕩 𝕪 ⅀ ∏
+#	⊗ ⊙ ⊕ ∞ ⟨ ⟩ ⟪ ⟫ ⟦ ⟧ ❰ ❱ ❮ ❯ ⌈ ⌉ ⌊ ⌋ ⦇ ⦈ - – — ‐ ‚ „ “ ” ‘ ’
+#	†
+#	∇ ∂ ∂∂ ∫ ∙ 𝕩 𝕪
+#	∂𝕪/∂𝕩 ∂𝕩/∂𝕪 𝕩∙ 𝕪∙
+#
+#	
+#
+the way to find if a space is flat is to look out for a diagnotic value which is		the curvature tensor, and it must be flat everywhere		L. Susskind lecture3 m12
+if g_m;n is not dependent on the position		the the space is definitely flat		L. Susskind lecture3 m19
+--endofdoc--		--endofdoc--		--endofdoc--

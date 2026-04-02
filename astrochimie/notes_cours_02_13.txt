@@ -1,0 +1,40 @@
+on découvre des molécules là où on n'avait		pas encore regardé¨¨où ?¨¨$i;biais de discipline;$¨¨chondrite carbonnées pour voir de l'ammonium		02_13
+rosetta avec __ a ouvert plein de		67P¨¨nouvelles questions		02_13
+traditionnellement les silicates sont		d'intérêt pour la discipline géologique		02_13
+la glace __ dominante dans les __		n'est $i;pas;i$¨¨comètes		02_13
+ce qui est frappant avec rosetta c'est		le contenu en MO de cette poussière		02_13
+l'oxygène est un atome d'interface car		il se répartit dans les phases Si (silicatés) et C (MO)¨¨en plus de faire de l'eau, en phase gaz, liquide ou solide		02_13
+:img:astrochimie/capt/26/1044.png		67P provient de Cosima ++ spectro de masse¨¨Sun ==> protosolaire (estimation ?)¨¨altération aqueuse pour CI (par rapport à Ryugu) ==> 20-30% de O provenant de l'eau terrestre¨¨IDP est le moins altéré		02_13
+IDP		interplanetary dust particles		02_13
+:img:astrochimie/capt/26/1045.png		entre 67P et IDP, contenu en MO bien différent¨¨O en excès dans la phase organique¨¨on voit aussi que la majeure partie du O proto-planétaire est volatile puisque absent des poussières ==> H2O en gaz ou glace dans les comètes		02_13
+rapport poussière sur glace dans les comètes ?		entre 1 et 3		02_13
+jupiter et saturne, étant des planètes géantes ont pu		accréter le gaz de la nébuleuse proto-planétaire 'tel quel' ==> peuvent-être des témoins de la composition d'époque		02_13
+:img:astrochimie/capt/26/1046.png		dans la croûte terrestre, C/Si < 10!-!!4!, (ou .01 si on prend en compte le vivant)¨¨IDP contenu en C plus bas que à gauche probablement par perte par échauffement en entrée atm (?)¨¨rapport C/Si, volume ? ==> 70% MO ; 50% rapport de masse		02_13
+réfractaire ?		reste cristallin à ~ T£.amb.£ (?)		02_13
+mesurer la composition d'une comète		n'est pas suffisant pour induire la composition de toutes les comètes		02_13
+la poussière cométaire contient		40 à 60% du C protosolaire		02_13
+pour la partie matière organique il y a plus de		questions que de réponses¨¨il s'agit de chimie macromoléculaire		02_13
+rapport C/Si de 5 suffit à dire que		la matière O survit à la sublimation, i.e. réfractaire		02_13
+l'interdiciplinaire augmente les chances de		raconter des 'semi-bêtises'¨¨need for knowldegde about bias : biais de mesure,...¨¨fractions massiques de carbonne est souvent faible mais n'est pas forcément la meilleure  métrique ==> penser en fraction atomique		02_13
+SiC et graphites sont		présolaires, formés dans des étoiles C-rich¨¨peut aider à inférer (avec l'analyse isotopique aussi), l'historique de l'environnement du disque proto-planétaire (ex: le soleil est passé à côté de telle supernovae pendant sa création, etc.)		02_13
+protocle d'extraction, figure¨¨ou mais de quoi ?		:img:astrochimie/capt/26/1047.png		02_13
+:img:astrochimie/capt/26/1047.png		on change la polarité des solvants, permet d'extraire des molécules polaires en fonction de l'importance de leur affinité pour le solvant¨¨le solvant le plus polaire ==> eau¨¨MO insoluble et soluble ==> IOM et SOM¨¨déminéralisation ? ==> le F du HF attaque et remplace l'oxygène, cassant la structure minérale, la rendant complètement soluble		02_13
+la solubilité est		la concentration maximale que je peux avoir d'un composé dans un solvant en particulier¨¨==> l'excès reste sous forme solide		02_13
+:img:astrochimie/capt/26/1048.png		cf. analyse de la MO chondritique		02_13
+IOM, SOM ne proviennent pas forcément		d'origines complètement différentes¨¨malgré le fait qu'elles puissent être traitées par des disciplines différentes voire étanches		02_13
+macromoléculaire réticulée		réticulée en eng : $i;cross-linked;i$, plus ambigü car peut aussi vouloir dire 'ramifié'¨¨réticulé : plat de spaghetti réchauffé où en tirant sur une tout vient		02_13
+:img:astrochimie/capt/26/1049.png		îlots aromatiques liés par des 'ponts'¨¨acide carboxylique et alcool biais d'extraction : fonctions esters cassées		02_13
+:img:astrochimie/capt/26/1050.png		distributions pour bennu, ryugu et murchison¨¨les nuages sont compris entre 1 et 2 H/C ==> attendu¨¨bennu comprend un peu plus de fragments azotés -- ryugu : souffrés		02_13
+alexander et al.		somme de connaissance IOM		02_13
+pizzarello et al.		somme de connaissance SOM		02_13
+:img:astrochimie/capt/26/1051.png		sur la partie organique on voyait presque rien¨¨image du sucre chauffé, caramel puis cramé ==> plus que du C et du H, ~charbon¨¨brassage du milieu du syst solaire depuis le centre vers l'ext et de l'ext vers le centre		02_13
+l'IR est non __		destructif¨¨limité par 1µm (diffraction)¨¨permet de sonder l'eau		02_13
+:img:astrochimie/capt/26/1052.png		sulfure de fer : très brillants¨¨MO noire, matrice de silicate claire¨¨forme diffuse pour la MO (mélangée à échelle sub micro-m) (mais pas que ?)¨¨nanoglobules		02_13
+MO diffuse/globulaire		:img:astrochimie/capt/26/1053.jpg		02_13
+bande d'abs à 3.4 µm		liée au CO		02_13
+spectro IR est le seul outils qui fait le lien		entre astro de labo et d'observation (?)		02_13
+:delta:$;13;$C		enrichissement en $;13;$ par rapport à la présence statistique		02_13
+Ryugu PAH, origines ?		enveloppe cricumstellaires¨¨MIS¨¨plusieurs sources et à chaque étape probablement un mélange		02_13
+:img:astrochimie/capt/26/1054.png		..		02_13
+cody et al.		quel est le protocole de synthèse appliqué, quelles analyses, quels resultats qui sortent¨¨==> critiquer les résultats en se basant sur les autres papiers¨¨==> conclusion : suis-je d'accord ou non ?¨¨¨¨2 autres papers sur deux autres propositions de production de l'IOM considéré		02_13
+--endofdoc--		--endofdoc--		--endofdoc--

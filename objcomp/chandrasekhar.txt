@@ -1,0 +1,52 @@
+
+#	‾ ⁰ ¹ ² ³ ⁴ ⁵ ⁶ ⁷ ⁸ ⁹ α β γ δ ε ζ η θ ι κ λ μ ν ξ ο π ρ ς σ τ φ χ ψ ω Γ Δ Θ Λ Ξ Π Σ Φ Ψ Ω ≃ ∈ ≡ ∃ ⎕
+#	𝔸 𝔹 ℂ 𝔻 𝔼 𝔽 𝔾 ℍ 𝕀 𝕁 𝕂 𝕃 𝕄 ℕ 𝕆 ℙ ℚ ℝ 𝕊 𝕋 𝕌 𝕍 𝕎 𝕏 𝕐 ℤ 𝕒 𝕓 𝕔 𝕕 𝕖 𝕗 𝕘 𝕙 𝕚 𝕛 𝕜 𝕝 𝕞 𝕟 𝕠 𝕡 𝕢 𝕣 𝕤 𝕥 𝕦 𝕧 𝕨 𝕩 𝕪 ⅀ ∏
+#	⊗ ⊙ ⊕ ∞ ⟨ ⟩ ⟪ ⟫ ⟦ ⟧ ❰ ❱ ❮ ❯ ⌈ ⌉ ⌊ ⌋ ⦇ ⦈ - – — ‐ ‚ „ “ ” ‘ ’
+#	†
+#	∇ ∂ ∂∂ ∫ ∙ 𝕩 𝕪
+#	∂𝕪/∂𝕩 ∂𝕩/∂𝕪 𝕩∙ 𝕪∙
+#	Α α Β β Γ γ Δ δ Ε ε Ζ ζ Η η Θ θ Ι ι Κ κ Λ λ Μ μ Ν ν Ξ ξ Ο ο Π π Ρ ρ Σ σ ς Τ τ Υ υ Φ φ Χ χ Ψ ψ Ω ω
+#
+#
+what are the two foundation of electron degeneracy pressure ?		:img:objcomp/capt/26/0520.png		PhysExp Chadra. m8
+why heisenber's uncertainty isn't enough to explain electron degenarcy pressure ?¨¨(with a typo somewhere)		:img:objcomp/capt/26/0521.png		PhysExp Chandra m9
+the balance between electron degeneracy pressure and gravity occurs when the star is much larger than if the ... principle was not taken into consideration		:img:objcomp/capt/26/0522.png		PhysExp Chandra m10
+fowler suggested that a white dwarf was simply		a compact star supported by electron degeneracy pressure		PhysExp Chandra m10
+Chandra realizes that GR must be taken into account¨¨¤¤==> HUP cannot increase speeds in arbitrary amounts¨¨¤¤==> increases at high speed have ... effect on electrons		:img:objcomp/capt/26/0523.png		PhysExp Chandra m13
+Chandrasekhar mass, or limit, for a white dwarf, numerics		1.4 M:sol:¨¨==> Nobel prize in 1983		PhysExp Chandra m14
+a white dwarf view in a slice, forces at play		:img:objcomp/capt/26/0524.png		PhysExp Chandra m14
+how to hinf the Chandra mass for white dwarf, strategy		:img:objcomp/capt/26/0525.png		PhysExp CHandra m15
+De Broglie relation when :lambda: is quantized ?		:img:objcomp/capt/26/0526.png		PhysExp Chandra m17
+observations about the energy of an electron when it is confined¨¨1)¨¨2)		:img:objcomp/capt/26/0526.png		PhysExp Chandra m18
+naïve way to stack up electrons		:img:objcomp/capt/26/0527.png		PhysExp Chandra m19
+
+staking electrons in 1D when taking account Pauli's Principle, energy comparison		:img:objcomp/capt/26/0541.png		PhysExp Chandra m20
+what shape in what space does the electrons of same energy E£.0.£ occupy?		:img:objcomp/capt/26/0543.png		PhysExp Chandra m21
+what is the volume of available states?		:img:objcomp/capt/26/0544.png		PhysExp Chandra m22
+wordy equation : number of states N(n) =		Volume of positive octant/Volume of single state		PhysExp Chandra m23
+volume of single state		:img:objcomp/capt/26/0545.png		PhysExp Chandra m23
+what is E in terms of N? in terms of N£.e.£?		:img:objcomp/capt/26/0546.png		PhysExp Chandra m23
+what is the Fermi Energy as a function of N£.e.£? What are the dependances?		:img:objcomp/capt/26/0550.png		PhysExp Chandra m23
+what is the number of electrons in a shell of thickness dn?		:img:objcomp/capt/26/0547.png		PhysExp Chandra m24
+what is the energy dE of the electrons in a shell of thickness dn?		:img:objcomp/capt/26/0548.png		PhysExp Chandra m24
+a general expression for the electron degeneracy energy as a function of three variables, two constants and two numbers		:img:objcomp/capt/26/0549.png		PhysExp Chandra m26
+althought E£.deg.£ has no dependency on temperature (dependency on what ?), it does play a role analogous to...		(N£.e.£!5!/!3! ; m!-!!1! ; V!-!!2!/!3!)¨¨... the thermal energy of a gas¨¨it $i;exerts pressure;i$¨¨$p.==>.p$ $y.electron degeneracy pressure.y$¨¨prevents the star from completely collapsing to the force of gravity		PhysExp Chandra m26
+what is dE£.grav.£ as a function of :rho:, r and two constants?		:img:objcomp/capt/26/0551.png		PhysExp Chandra m28
+when density is assumed to be a constant of r ; E£.grav.£ as a function of two variables, two constants and two numbers		:img:objcomp/capt/26/0552.png		PhysExp Chandra m29
+E£.grav.£ as a function of N£.n.£ (the number of nucleaons), one more variable, two constants and two numbers		:img:objcomp/capt/26/0553.png		PhysExp Chandra m29
+for a white dwarf, E£.total.£ = E£.....£ + E£.....£¨¨in terms of¨¨2/2 variables¨¨2/3 constants¨¨2/4 numbers		:img:objcomp/capt/26/0555.png		PhysExp Chandra m30
+what is a stable radius of a star, graphically		:img:objcomp/capt/26/0556.png		PhysExp Chandra m31
+what's the radius that minimises the energy of a white dwarf?		:img:objcomp/capt/26/0557.png		PhysExp Chandra m32
+because the star is assumed to be neutral, what relation can we establish between N£.e.£ and N£.n.£?		N£.e.£ ~= 1/2 N£.n.£		PhysExp Chandra m32
+case study, radius of a white dwarf of 1 M:sol:		:img:objcomp/capt/26/0558.png		PhysExp Chandra m33
+for a white dwarf, what is M.V?		a constant, across $i;all;i$ WD stars		PhysExp Chandra m35
+when finding, for WD, R(N£.n.£), what can we conclude? (two points and one question)		:img:objcomp/capt/26/0559.png		PhysExp Chandra m35
+what does Heisenberg's principle tell us about the maximum mass of a white dwarf?		:img:objcomp/capt/26/0560.png		PhysExp Chandra m37
+relativistic energy¨¨low velocity¨¨==> high velocity		E!2! = p!4! /4 /m²¨¨==> E!2! = p²c² + m²c!4!		PhysExp Chandra m37
+the ultra-relativistic limit means that		the rest mass energy is negligible and the energy can be approximated as¨¨E ~ p.c		PhysExp Chandra m38
+how to compute E£.deg.£ in the relativistic regime, strating from the De Broglie relation¨¨(what dependency on two variables?)		:img:objcomp/capt/26/0561.png		PhysExp Chandra m39
+final expression of E£.deg.£ in relativistic regime, in terms of¨¨2 variables¨¨3 constants¨¨4 numbers		:img:objcomp/capt/26/0562.png		PhysExp Chandra m40
+relativistic regime¨¨A(N£.e.£!4!/!3!)¨¨B(N£.n.£!2!)¨¨E£.tot.£ = A/R - B/R¨¨what happens when A > B?		:img:objcomp/capt/26/0564.png		PhysExp Chandra m41
+relativistic regime¨¨A(N£.e.£!4!/!3!)¨¨B(N£.n.£!2!)¨¨E£.tot.£ = A/R - B/R¨¨what happens when A < B?		:img:objcomp/capt/26/0565.png		PhysExp Chandra m41
+what is the maximum number of nucleons inside a white dwarf? in terms of¨¨5 constants¨¨3 numbers		:img:objcomp/capt/26/0566.png		PhysExp Chandra m43
+assuming constant density, what is the estimate of the Chandrasekhar mass?¨¨what hypothesis to change to find a better estimate?		:img:objcomp/capt/26/0567.png		PhysExp Chandra m44

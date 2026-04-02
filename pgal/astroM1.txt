@@ -1,0 +1,29 @@
+
+#	‾ ⁰ ¹ ² ³ ⁴ ⁵ ⁶ ⁷ ⁸ ⁹ α β γ δ ε ζ η θ ι κ λ μ ν ξ ο π ρ ς σ τ φ χ ψ ω Γ Δ Θ Λ Ξ Π Σ Φ Ψ Ω ≃ ∈ ≡ ∃ ⎕
+#	𝔸 𝔹 ℂ 𝔻 𝔼 𝔽 𝔾 ℍ 𝕀 𝕁 𝕂 𝕃 𝕄 ℕ 𝕆 ℙ ℚ ℝ 𝕊 𝕋 𝕌 𝕍 𝕎 𝕏 𝕐 ℤ 𝕒 𝕓 𝕔 𝕕 𝕖 𝕗 𝕘 𝕙 𝕚 𝕛 𝕜 𝕝 𝕞 𝕟 𝕠 𝕡 𝕢 𝕣 𝕤 𝕥 𝕦 𝕧 𝕨 𝕩 𝕪 ⅀ ∏
+#	⊗ ⊙ ⊕ ∞ ⟨ ⟩ ⟪ ⟫ ⟦ ⟧ ❰ ❱ ❮ ❯ ⌈ ⌉ ⌊ ⌋ ⦇ ⦈ - – — ‐ ‚ „ “ ” ‘ ’
+#	†
+#	∇ ∂ ∂∂ ∫ ∙ 𝕩 𝕪
+#	∂𝕪/∂𝕩 ∂𝕩/∂𝕪 𝕩∙ 𝕪∙
+#	Α α Β β Γ γ Δ δ Ε ε Ζ ζ Η η Θ θ Ι ι Κ κ Λ λ Μ μ Ν ν Ξ ξ Ο ο Π π Ρ ρ Σ σ ς Τ τ Υ υ Φ φ Χ χ Ψ ψ Ω ω
+#	invisible char >>>ㅤ<<<
+#
+le potentiel gravitationnel d'une galaxie est vraisemblablement		dominé par la matière noire		astroM1 p76
+la matière ordinaire suit un ... entre les étoiles et le gaz interstellaire		cycle		astroM1 p76
+un ... semble présent dans un grand nombre de galaxies		trou noir supermassif		astroM1 p76
+les galaxies sont des systèmes ... puisque des échanges de matières ...		ouverts¨¨existent entre une galaxie et son environnement (milieu intergalactique), vents galactiques par exemples		astroM1 p76
+la fusion des galaxies		était plus active dans le passé et semble avoir joué un rôle important dans la formation des grosses galaxies actuelles¨¨$i;scénario de formation hiérarchique des structures;i$		astroM1 p76
+la voie lactée est constituée d'environ ... étoiles		10!1!!1!		astroM1 p76
+la masse visible de la voie lactée est de l'ordre de ...		5 10!1!!0! M:sol:		astroM1 p76
+les bras spiraux dans le disque de la voie lactée sont dus à		des ondes de densité, liées à la rotation différentielle		astroM1 p76
+le bulbe de la voie lactée au centre est une région		de forme sphérique, pauvre en gaz et comprenant beaucoup d'étoiles vielles, réparties en groupe, les amas globulaires¨¨il est très peu dense		astroM1 p76
+les disque de la voie lactée comprend		des étoiles et le gaz du milieu insterstellaire¨¨$y.==>.y$ on note une faute puisqu'il n'y a qu'un seul disque¨¨==> il faut aussi préciser la matière noire		astroM1 p76
+pour la voie lactée, le halo de matière noire représente certainement		dix fois la masse visible		astroM1 p76
+la voie lactée dans l'IR, figure		:img:pgal/capt/25/0425.png		astroM1 p76
+la séquence de Hublle, figure		:img:pgal/capt/25/0426.png		astroM1 p77
+la galaxie d'andromède et sa courbe de rotation, figure		:img:pgal/capt/25/0427.png		astroM1 p78
+la séquence de Hubble		:img:pgal/capt/25/0428.png		astroM1 p77
+dans l'univers local, quel est le rapport luminosité-masse visible ?		:img:pgal/capt/25/0429.png		astroM1 p77
+quand one observe les étoiles ou l'hydrogène neutre d'une galaxie spirale, ...		:img:pgal/capt/25/0430.png		astroM1 p78
+l'étude de la cinématique des galaxies dans les amas de galaxies montre...		:img:pgal/capt/25/0431.png		astroM1 p78
+la nature de la matière noire est très mal comprise :...		:img:pgal/capt/25/0432.png		astroM1 p78

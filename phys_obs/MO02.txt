@@ -1,0 +1,90 @@
+#
+#	‾ ⁰ ¹ ² ³ ⁴ ⁵ ⁶ ⁷ ⁸ ⁹ α β γ δ ε ζ η θ ι κ λ μ ν ξ ο π ρ ς σ τ φ χ ψ ω Γ Δ Θ Λ Ξ Π Σ Φ Ψ Ω ≃ ∈ ≡ ∃ ⎕
+#	𝔸 𝔹 ℂ 𝔻 𝔼 𝔽 𝔾 ℍ 𝕀 𝕁 𝕂 𝕃 𝕄 ℕ 𝕆 ℙ ℚ ℝ 𝕊 𝕋 𝕌 𝕍 𝕎 𝕏 𝕐 ℤ 𝕒 𝕓 𝕔 𝕕 𝕖 𝕗 𝕘 𝕙 𝕚 𝕛 𝕜 𝕝 𝕞 𝕟 𝕠 𝕡 𝕢 𝕣 𝕤 𝕥 𝕦 𝕧 𝕨 𝕩 𝕪 ⅀ ∏
+#	⊗ ⊙ ⊕ ∞ ⟨ ⟩ ⟪ ⟫ ⟦ ⟧ ❰ ❱ ❮ ❯ ⌈ ⌉ ⌊ ⌋ ⦇ ⦈ - – — ‐ ‚ „ “ ” ‘ ’
+#	†
+#	∇ ∂ ∂∂ ∫ ∙ 𝕩 𝕪
+#	∂𝕪/∂𝕩 ∂𝕩/∂𝕪 𝕩∙ 𝕪∙
+#
+#
+#
+solstice hiver		21 décembre		cours2 p6
+solsite été		21 juin		cours2 p6
+équinoxe printemps		21 mars		cours2 p6
+équinoxe automne		21 septembre		cours2 p6
+période de rotation de la Terre		23h 56min 4sec		cours2 p7
+le point culminant des étoiles		au passage du méridien		cours2 p7
+repère horizontal		deux angles¨¨azimuth : depuis le méridien¨¨hauteur : depuis l'horizon (verticale def par zénith et nadir)¨¨$;montures alt-az;$		cours2 p8
+les coordonnées horizontales sont		locales, dépendent du lieu et du temps¨¨pas absolues		cours2 p10
+le plan équatorial est		perpendiculaire à l'axe polaire		cours2 p11
+le plan de l'écliptique est		le plan du mouvement de la Terre autour du Soleil		cours2 p11
+le point vernal :gamma: est		l'une des deux directions de la droite à l'intersection des plans équatorial et de l'écliptique		cours2 p11
+repère équatorial a deux coordonnées		ascension droite : plan de l'équateur, origine point vernal, croissant vers l'est, notation :alpha:¨¨unité en heures, minutes et secondes¨¨¨¨déclinaison : dans le plan contenant la source et le pôle céleste, orgine équateur¨¨croissant vers le nord¨¨notation :delta:¨¨unité en degrés, minutes, secondes d'angle		cours2 p12
+1 heure en angle		15°		cours2 p12
+1 minute en angle		15', ou minute d'arc		cours2 p12
+1 seconde en angle		15'', ou seconde d'arc		cours2 p12
+l'objet est-il observable ? analyse pour :delta:		si :delta: < latitude - 90° ==> impossible dans l'hémisphère nord¨¨si :delta: ~ latitude, passage au zénith¨¨z£.max.£ (la valeur maximale que prend l'angle zénithal) = formule ?		cours2 p14
+les objets à :alpha: = 0h passent au méridien à ... le ...		minuit local solaire¨¨le 23 septembre (EA)		cours2 p15
+tous les 15 jours		on gagne une heure d'angle¨¨ce sont les :alpha: ==> :alpha: + 1h qui passent au méridien à minuit local solaire		cours2 p15
+comparer l'heure locale à minuit TU		exemple : à 22hh ce sont les objets :alpha: = 4h qui passent au méridien le 23 décembre		cours2 p15
+:alpha: = 0h		méridien à minuit solaire le 23 sept		cours2 p15
+:alpha: = 3h		méridien à minuit solaire le 7 nov		cours2 p15
+:alpha: = 6h		méridien à minuit solaire le 23 dec		cours2 p15
+:alpha: = 9h		méridien à minuit solaire le 7 fév		cours2 p15
+:alpha: = 12h		méridien à minuit solaire le 23 mars		cours2 p15
+:alpha: = 15h		méridien à minuit solaire le 7 mai		cours2 p15
+:alpha: = 18h		méridien à minuit solaire le 23 juin		cours2 p15
+:alpha: = 21h		méridien à minuit solaire le 7 août		cours2 p15
+:alpha: = 24h		méridien à minuit solaire le 23 sept		cours2 p15
+
+les objets qui passeront au méridien plus tard dans la nuit on des :alpha:		plus grands		cours2 p15
+
+méridien à 22h solaire le 23 sept		:alpha: = 22h		cours2 p15
+méridien à 22h solaire le 7 nov		:alpha: = 1h		cours2 p15
+méridien à 22h solaire le 23 dec		:alpha: = 4h		cours2 p15
+méridien à 22h solaire le 7 fév		:alpha: = 7h		cours2 p15
+méridien à 22h solaire le 23 mars		:alpha: = 10h		cours2 p15
+méridien à 22h solaire le 7 mai		:alpha: = 13h		cours2 p15
+méridien à 22h solaire le 23 juin		:alpha: = 16h		cours2 p15
+méridien à 22h solaire le 7 août		:alpha: = 19h		cours2 p15
+méridien à 22h solaire le 23 sept		:alpha: = 22h		cours2 p15
+
+méridien à 2h solaire le 23 sept		:alpha: = 2h		cours2 p15
+méridien à 2h solaire le 7 nov		:alpha: = 5h		cours2 p15
+méridien à 2h solaire le 23 dec		:alpha: = 8h		cours2 p15
+méridien à 2h solaire le 7 fév		:alpha: = 11h		cours2 p15
+méridien à 2h solaire le 23 mars		:alpha: = 14h		cours2 p15
+méridien à 2h solaire le 7 mai		:alpha: = 17h		cours2 p15
+méridien à 2h solaire le 23 juin		:alpha: = 20h		cours2 p15
+méridien à 2h solaire le 7 août		:alpha: = 23h		cours2 p15
+méridien à 2h solaire le 23 sept		:alpha: = 2h		cours2 p15
+:delta: = 83¨¨:lambda: = 26		:lambda: - 90 = -64¨¨observable dans l'hémisphère nord¨¨zmax = ?		cours2 p14
+:delta: = 42¨¨:lambda: = 10		:lambda: - 90 = -80¨¨observable dans l'hémisphère nord¨¨zmax = .		cours2 p14
+:delta: = -41¨¨:lambda: = 8		:lambda: - 90 = -82¨¨observable dans l'hémisphère nord¨¨zmax = ?		cours2 p14
+:delta: = 74¨¨:lambda: = 89		:lambda: - 90 = -1¨¨observable dans l'hémisphère nord¨¨zmax = ?		cours2 p14
+:delta: = -20¨¨:lambda: = 32		:lambda: - 90 = -58¨¨observable dans l'hémisphère nord¨¨zmax = ?		cours2 p14
+:delta: = -36¨¨:lambda: = 64		:lambda: - 90 = -26¨¨$r.non.r$ observable dans l'hémisphère nord¨¨zmax = ?		cours2 p14
+le temps sidéral c'est		l'ascension droite :alpha: des objets qui passent au méridien actuellement		tp speckle doc
+visualiser la déclinaison		:img:_capture/25/0009.png		cours2 p13
+le temps sidéral permet... et il est fonction de...		de savoir quand l'observation d'un objet sera possible durant la nuit¨¨il est fonction de la longitude de l'observatoire et du temps¨¨£.le jour sidéral est plus court que le jour solaire.£ ==> pourquoi ?		cours2 p17
+l'angle horaire vaut		0h au méridien, il est négatif avant le passage au méridien¨¨n'est pas intrinsèque à l'objet		cours2 p18
+on détermine les coordonnées d'un objet		par des mesure relative aux objets connus		cours2 p19
+catalogues fondamentaux		le premier est de Bessel en 1879		cours2 p20
+un référentiel £.absolu.£ nécessite		pas de mouvement relatif ni de rotation globale¨¨on peut utiliser des quasars (ICRS, International Celestial Reference System)		cours2 p21
+définition de la seconde		durée de la période de la transition entre les deux niveaux de structure hyperfine de l'état fondamental de l'atome de césium 133, au repos, à une température de 0K		cours2 p22
+six défintions du temps		temps atomique international : moyenne de 100aine d'horloges atomiques dans plusieurs laboratoires¨¨temps solaire : angle horaire du Soleil¨¨temps terrestre : temps de éphémérides, c'est une conversion ==> TT = TAI + 32.184s¨¨temps universel (UT1) : déterminé à partir de l'angle de rotation de la Terre¨¨temps universel coordonné, UTC : hybride, seconde SI mais maintenu à moins de 0.9s de UT1¨¨temps civil : basé sur UTC, ajout ou soustraction d'heure en suivant la longitude		cours2 p25
+quelles sont les différences entre UT et TAI ?		:img:_capture/25/0010.png		cours2 p26
+si on veut déplacer le téléscope suivant une direction Est-Ouest de l'angle :theta: sur le ciel		:alpha: change de :Delta::alpha: = :theta:/cos :delta:		cours2 p27
+outils coordonnées et infos sur les objets		SIMBAD		cours2 p28
+outils carte de champs		ALADIN		cours2 p28
+outils catalogue		VizieR		ciyrs2 p28
+pour minimiser la turbulence		on peut faciliter la thermalisation en améliorant l'écoulement de l'air autour du téléescope		cours2 p30
+le miroir primaire (M1) définit		et le pouvoir collecteur avec la surface et lé résolution avec le diamètre		cours2 p31
+en monture équatoriale, les axes		sont parallèles et perpendiculaires à la polaire		cours2 p32
+monture équatoriale pro and cons		+ 1 seul axe en mouvement pendant l'observation¨¨+ pas de rotation de champs pendant l'observation¨¨- monture lourde, porte à faux aux failes latitudes		cours2 p32
+monture alt-z pro and cons		+ compact¨¨- deux axes en mouvement pendant l'observation¨¨- rotation de champ à compenser pour chaque intrument, vitesse variable, rapide au zénith		cours2 p32
+photo monture équatoriale		:img:_capture/25/0011.png		cours2 p33
+photo monture alt-z		:img:_capture/25/0012.png		cours2 p33
+étoile circumpolaire si		:delta: > 90° - latitude		correction chap2 question3
+lorsque le moteur du téléescope compense la rotation de la Terre, le téléscope tourne vers		l'ouest		cours2 p35
+les objets avec une ascension directe :alpha: sont aux méridien		à :alpha: heures solaires le 23 septembre		cours2 p36 (correction 3)

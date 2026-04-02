@@ -1,0 +1,82 @@
+#
+#	‾ ⁰ ¹ ² ³ ⁴ ⁵ ⁶ ⁷ ⁸ ⁹ α β γ δ ε ζ η θ ι κ λ μ ν ξ ο π ρ ς σ τ φ χ ψ ω Γ Δ Θ Λ Ξ Π Σ Φ Ψ Ω ≃ ∈ ≡ ∃ ⎕
+#	𝔸 𝔹 ℂ 𝔻 𝔼 𝔽 𝔾 ℍ :I: 𝕁 𝕂 𝕃 𝕄 ℕ 𝕆 ℙ ℚ ℝ 𝕊 𝕋 𝕌 𝕍 𝕎 𝕏 𝕐 ℤ 𝕒 𝕓 𝕔 𝕕 𝕖 𝕗 𝕘 𝕙 𝕚 𝕛 𝕜 𝕝 𝕞 𝕟 𝕠 𝕡 𝕢 𝕣 𝕤 𝕥 𝕦 𝕧 𝕨 𝕩 𝕪 ⅀ ∏
+#	⊗ ⊙ ⊕ ∞ ⟨ ⟩ ⟪ ⟫ ⟦ ⟧ ❰ ❱ ❮ ❯ ⌈ ⌉ ⌊ ⌋ ⦇ ⦈ - – — ‐ ‚ „ “ ” ‘ ’
+#	†
+#	∇ ∂ ∂∂ ∫ ∙ 𝕩 𝕪
+#	∂𝕪/∂𝕩 ∂𝕩/∂𝕪 𝕩∙ 𝕪∙
+#
+#
+#
+COURS 5 PHYSIQUE QUANTIQUE		Structure électronique¨¨Structure rotationnelle et vibrationnelle des molécules¨¨Interaction Onde - Matière		cours5 titre
+les atomes (ions) à		un électron -- Hamiltonien		cours5 p2
+les atomes (ions) à		un électron -- equation sans dimension		cours5 p3
+les atomes (ions) à		un électron -- solution		cours5 p4
+les atomes (ions) à		un électron -- énergie		cours5 p5
+les atomes (ions) à		un électron -- dégénerescence		cours5 p6
+les atomes (ions) à		un électron -- les séries de l'hydrogène		cours5 p7
+exemple de raies de l'hydrogène		étoiles :alpha: Car		cours5 p8
+exemple de raies de l'hydrogène		forêt de Lyman :alpha: (absorption de galaxies invisibles devant le quasar)		cours5 p10
+exemple de raies de l'hydrogène		recombinaison radiative dans le domaine radio		cours5 p13
+deutérieum et ions		hydogénoïdes		cours5 p14
+deutérieum et ions		hydogénoïdes : mesure du rapport D/H interstellaire		cours5 p15
+structure fine de l'atome d'hydrogène		spin et hamiltonien		cours5 p16
+structure fine de l'atome d'hydrogène		correction relativitse		cours5 p17
+structure fine de l'atome d'hydrogène		interaction spin-orbite		cours5 p17
+structure fine de l'atome d'hydrogène		terme de darwin		cours5 p21
+structure fine de l'atome d'hydrogène		correction totale		cours5 p22
+déplacement de Lamb		électrodynamique quantique		cours5 p24
+la stucture fine en		astrophysique		cours5 p25
+les atomes (ions) à deux électrons		Hamiltonien		cours5 p27
+les atomes (ions) à deux électrons		principe d'exclusion de Pauli		cours5 p27
+les atomes (ions) à deux électrons		modèles de sparticules indépendantes		cours5 p29
+les atomes (ions) à deux électrons		correction pour le terme électron-électron		cours5 p31
+les atomes (ions) à deux électrons		niveaux de l'hélium		cours5 p32
+les atomes (ions) à deux électrons		hélium dans le soleil		cours5 p33
+les atomes (ions) à deux électrons		niveaux de l'ion H!-! (très important pour l'opacité stellaire)		cours5 p34
+atomes (ions) à plusieurs électrons		position du problème		cours5 p35
+atomes (ions) à plusieurs électrons		potentiel central		cours5 p36
+atomes (ions) à plusieurs électrons		écrantage du noyau		cours5 p37
+atomes (ions) à plusieurs électrons		séparation des variables		cours5 p38
+atomes (ions) à plusieurs électrons		orbitales		cours5 p38
+atomes (ions) à plusieurs électrons		principe d'exclusion de Pauli		cours5 p40
+atomes (ions) à plusieurs électrons		couplage L-S		cours5 p44
+atomes (ions) à plusieurs électrons		couplage j-j		cours5 p46
+atomes (ions) à plusieurs électrons		couplage intérmédiaire		cours5 p48
+refroidissement ISM		par les raies de stucture fine		cours5 p49
+mesure de la densité électronique		doublet CIII		cours5 p50
+emission dans la nébuleuse solaire		le coronium : FeXIV		cours5 p51
+émission des nébuleuses planétaires		le nébulium : OIII		cours5 p52
+aurores boréales		émissions de l'oxygène neutre		cours5 p53
+structure moléculaire		ordre de grandeur		cours5 p54
+molécule diatomique		hamiltonien		cours5 p55
+molécule diatomique		approximation de Born-Oppenheimer		cours5 p56
+molécule diatomique		energie de rotation		cours5 p57
+molécule diatomique		energie de vibration		cours5 p58
+molécule diatomique		niveaux rotationnels et transitions		cours5 p59
+molécule diatomique		structure électronique(:Sigma: :pi: :Delta: :phi:)		cours5 p60
+molécule diatomique		exemple de l'ion H£.2.£$;+;$		cours5 p60
+molécules polyatomiques		rotation		cours5 p68
+molécules polyatomiques		toupies symétriques		cours5 p69
+molécules polyatomiques		distortion et termes d'ordre supérieurs		cours5 p70
+molécules polyatomiques		modes de vibration		cours5 p70
+molécules polyatomiques		énergie de vibration		cours5 p72
+évolution d'un système quantique		probabilité de transition		cours5 p73
+évolution d'un système quantique		perturbation dépendant du temps		cours5 p73
+évolution d'un système quantique		perturbation au premier ordre		cours5 p73
+évolution d'un système quantique		domaine d'énergie accessible		cours5 p76
+intercation onde-matière		hamiltonien d'interaction		cours5 p78
+intercation onde-matière		variables collectives		cours5 p79
+intercation onde-matière		équation de Bloch		cours5 p85
+intercation onde-matière		coefficient d'Einstein et moment dipolaire		cours5 p86
+règles de sélection		parité de la fonction d'onde		cours5 p87
+règles de sélection		spectre de rotation		cours5 p91
+règles de sélection		spectre de rovibrationnel		cours5 p94
+
+
+
+
+
+
+
+

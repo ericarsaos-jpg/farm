@@ -1,0 +1,43 @@
+
+#	‾ ⁰ ¹ ² ³ ⁴ ⁵ ⁶ ⁷ ⁸ ⁹ α β γ δ ε ζ η θ ι κ λ μ ν ξ ο π ρ ς σ τ φ χ ψ ω Γ Δ Θ Λ Ξ Π Σ Φ Ψ Ω ≃ ∈ ≡ ∃ ⎕
+#	𝔸 𝔹 ℂ 𝔻 𝔼 𝔽 𝔾 ℍ 𝕀 𝕁 𝕂 𝕃 𝕄 ℕ 𝕆 ℙ ℚ ℝ 𝕊 𝕋 𝕌 𝕍 𝕎 𝕏 𝕐 ℤ 𝕒 𝕓 𝕔 𝕕 𝕖 𝕗 𝕘 𝕙 𝕚 𝕛 𝕜 𝕝 𝕞 𝕟 𝕠 𝕡 𝕢 𝕣 𝕤 𝕥 𝕦 𝕧 𝕨 𝕩 𝕪 ⅀ ∏
+#	⊗ ⊙ ⊕ ∞ ⟨ ⟩ ⟪ ⟫ ⟦ ⟧ ❰ ❱ ❮ ❯ ⌈ ⌉ ⌊ ⌋ ⦇ ⦈ - – — ‐ ‚ „ “ ” ‘ ’
+#	†
+#	∇ ∂ ∂∂ ∫ ∙ 𝕩 𝕪
+#	∂𝕪/∂𝕩 ∂𝕩/∂𝕪 𝕩∙ 𝕪∙
+#	Α α Β β Γ γ Δ δ Ε ε Ζ ζ Η η Θ θ Ι ι Κ κ Λ λ Μ μ Ν ν Ξ ξ Ο ο Π π Ρ ρ Σ σ ς Τ τ Υ υ Φ φ Χ χ Ψ ψ Ω ω
+#
+#
+:img:objcomp/capt/25/0476.png		M1_01		poly exoM1
+:img:objcomp/capt/25/0477.png		M1_02		poly exoM1
+:img:objcomp/capt/25/0478.png		M1_03		poly exoM1
+:img:objcomp/capt/25/0479.png		M1_04		poly exoM1
+:img:objcomp/capt/25/0481.png		M1_05		poly exoM1
+:img:objcomp/capt/25/0482.png		M1_06		poly exoM1
+:img:objcomp/capt/25/0483.png		M1_07		poly exoM1
+:img:objcomp/capt/25/0484.png		M1_08		poly exoM1
+:img:objcomp/capt/25/0485.png		M1_09		poly exoM1
+:img:objcomp/capt/25/0486.png		M1_10		poly exoM1
+:img:objcomp/capt/25/0487.png		M1_11		poly exoM1
+:img:objcomp/capt/25/0490.png		M1_12		poly exoM1
+:img:objcomp/capt/25/0491.png		M1_13		poly exoM1
+:img:objcomp/capt/25/0492.png		M1_14		poly exoM1
+:img:objcomp/capt/25/0493.png		M1_15		poly exoM1
+:img:objcomp/capt/25/0496.png		M1_16		poly exoM1
+:img:objcomp/capt/25/0498.png		M1_17		poly exoM1
+:img:objcomp/capt/25/0499.png		M1_18		poly exoM1
+:img:objcomp/capt/25/0500.png		M1_19		poly exoM1
+:img:objcomp/capt/25/0502.png		M1_20		poly exoM1
+:img:objcomp/capt/25/0503.png		M1_21		poly exoM1
+:img:objcomp/capt/25/0504.png		M1_22		poly exoM1
+:img:objcomp/capt/25/0505.png		M1_23		poly exoM1
+:img:objcomp/capt/25/0506.png		M1_24		poly exoM1
+:img:objcomp/capt/25/0507.png		M1_25		poly exoM1
+:img:objcomp/capt/25/0508.png		M1_26		poly exoM1
+:img:objcomp/capt/25/0509.png		M1_27		poly exoM1
+:img:objcomp/capt/25/0510.png		M1_28		poly exoM1
+:img:objcomp/capt/25/0511.png		M1_29		poly exoM1
+:img:objcomp/capt/25/0512.png		M1_30		poly exoM1
+
+
+

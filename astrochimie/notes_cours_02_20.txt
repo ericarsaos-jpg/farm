@@ -1,0 +1,47 @@
+io a un volcanisme		élevé (2.5 W/m!2! ==> ~50 fois le flux terrestre) et actif¨¨dû au forces de marée subies de Jupiter¨¨1 cm/an de dépôt sur toute la surface de io		20/02
+io a perdu tous ces		éléments volatiles (C, ...)		20/02
+les points chauds		apparaissent noirs et sont les centres des volcans -- temp de 1600 K		20/02
+aux températures de 1600K on ne peut pas imaginer		du souffre liquide¨¨==> laves silicatées, mafiques ou ultra-mafiques		20/02
+sur io le gaz qui s'échappe doit être		composé principalement de souffre¨¨eau sur Terre		20/02
+la surface de io est		constamment renouvellée¨¨1 cm/an sur toute la surface		20/02
+l'atm de io ténu		5 à 40 nbar ==> borne sup bien au dessus des volcans¨¨SO2 pression de vapeur saturante à 110K est quelques nbar (Clapeyron)		20/02
+acide surlphurique donne des		pluies acides (~SO2)		20/02
+espèces présentes dans l'atm de io		SO2¨¨SO, moins présent¨¨NaCl, toujours phase gaz¨¨S2 obs au niveau du volcan Pelé mais pas au dessus de Promethée¨¨S obs autour de Pelé mais toujours des proportions faibles		20/02
+il y a sur io un tore		de plasma		20/02
+il a été spéculé que les dépôts rouges sur io proviennent de		S2O¨¨==> simulation thermochimique pour vérifier l'hypothèse¨¨avec les couple S2O/ S2 : permet de contraindre que O/S est entre 1.2 et 2		20/02
+io : la baisse de température favoriserait __¨¨la baisse de pression favoriserait __		S2O¨¨SO		20/02
+SO est le résultat de la __ de __		photochimie de S2O		20/02
+:img:astrochimie/capt/26/1089.png		:img:astrochimie/capt/26/1090.png		20/02
+explication de l'identification de SO2Cl2 au sud du volcan Marduk		..		20/02
+le SO se dismute très rapidement en		3SO --> SO2 + S2O¨¨favorisé par la chute de température		20/02
+S2O se dismute en		2 S2O --> 3 S + SO2¨¨SO2, en phase gaz peut ensuite se polymériser, et S3, S4 sont de couleur rouge (!!)¨¨(S2O transparent)		20/02
+:img:astrochimie/capt/26/1091.png		..		20/02
+etude exp de S2O et oxydes polysoufre, 4 étapes		:img:astrochimie/capt/26/1092.png		20/02
+à propos de la polymérisation de S2O		:img:astrochimie/capt/26/1093.png		20/02
+caractéritiques IR de l'oxyde de polysoufre		:img:astrochimie/capt/26/1094.png		20/02
+deux étapes du mécanisme de polymérisation		initiation¨¨propagation		20/02
+trois paramètres pour la chimie de S2O sur Io		T > 85K¨¨irradiation solaire¨¨accumulation de dépôts¨¨==> S2O est instable à la surface de Io, polymérisation inévitable ne peut pas être à l'origine des dépôts rouges		20/02
+exobiologie/astrobiologie n'est pas __ mais plutôt __		l'étude de la biologie extraterrestre¨¨la recherche ou l'étude de sa possibilité		20/02
+comment on passe de l'inerte au __		vivant¨¨==> chimie prébiotique		20/02
+consensus de définition du vivant¨¨(~3 points clés)		un 'élément' est vivant s'il est limité par une mebrane, qu'il échange échange de la matière et de l'énergie avec l'extérieur et possède un métabolisme, et s'il possède un système de reproduction/réplication (==> le plus difficile à obtenir)		20/02
+où trouve-t-on les organisme extrêmophiles ?		milieux extrêmes¨¨T, P, pH, f(O2) extrêmes¨¨exemple, champ géothermique du Dallol en Ethiopie, où le pH peut atteindre 1 (plus de vie), mais grande acidité où la vie persiste quand même		20/02
+eau très importante par son aspect de		solvant ?¨¨D'autres solvants candidats ?		20/02
+biosignatures ?		pas assez de données pour avoir de modèle¨¨pleins de chemins possibles à la chimie pour obtenir des produits, avec ou sans effet du vivant		20/02
+concept d'habitabilité		==> 'où l'eau $i;liquide;i$ peut exister' (dans le language astro)¨¨$i;zone habitable circumstellaire;i$, il faut l'eau à l'état liquide à la surface et qu'elle reste stable aux échelles de au moins 100aine de milliers d'années		20/02
+P est essentiel		Phosphore¨¨présent dans l'ATP, nottament		20/02
+S est essentiel		Souffre¨¨avec sa capacité de polymériser, pê une structure primordiale en 'chaînes'		20/02
+cations essentiels		Na, Ca, etc...¨¨ions, ~ transfert electrique		20/02
+Fe essentiel		hémoglobine, Fe au milieu		20/02
+l'eau liquide est un		solvant qui permet aux éléments minéraux essentiels et à la MO de se rencontrer¨¨O très électronégatif, barycentre de charge moins plus proche de O¨¨permitivité très élevée, :eps: ~ 80 F/m ==> rend accessibles les ions qui se solvatent		20/02
+le milieu liquide est le __ pour __ la réactivité		'mieux'¨¨favoriser		20/02
+coordonnées du triple point de l'eau		273.16 K¨¨611.66 Pa		20/02
+quelle observation supporte l'hypothèse que l'eau que l'eau est d'origine exogène ?		le rapport D/H, qui n'est pas compatible avec le D/H de la nébuleuse protoplanétaire¨¨==> faire attention au D/H des chondrites puisque contamination de l'eau terrestre avant récolte des échantillons		20/02
+acides :alpha:-aminés ?¨¨énantiomère ?		:img:astrochimie/capt/26/1095.png		20/02
+chiralité		:img:astrochimie/capt/26/1096.png		20/02
+la chiralité induit une		activité optique de la molécule¨¨2 configurations possibles R ou S		20/02
+les configurations différentes et symétriques l'une de l'autre par un miroir plan sont des		énantiomères¨¨pouvoir rotatoires opposés		20/02
+pouvoir rotatoire		lévogyre ==> la lumière tourne à gauche¨¨dextrogyre == > la lumière tourne à droite		20/02
+:img:astrochimie/capt/26/1097.png		tous ces acides aminés sont L mais les :alpha:_D + sont dextrogyres et les :alpha:_D - sont lévogyres		20/02
+:img:astrochimie/capt/26/1098.png		quand on regarde la solubilité de ce phostphate¨¨il est 100 foisp lus soluble que l'apathite ?¨¨s'il est ramené par des astéroïdes il est 'ready' à entrer directement dans les réactions du vivant¨¨résolution de la source du phosphore ??		20/02
+se poser des q? sur les techniques d'analyse du papier principal		prendre du recul depuis le rôle astrophysicien¨¨qu'est-ce que ça apporte sur les grandes questions astrophysiques ?		20/02
+--endofdoc--		--endofdoc--		--endofdoc--

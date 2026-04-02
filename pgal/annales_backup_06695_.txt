@@ -1,0 +1,52 @@
+
+#	‾ ⁰ ¹ ² ³ ⁴ ⁵ ⁶ ⁷ ⁸ ⁹ α β γ δ ε ζ η θ ι κ λ μ ν ξ ο π ρ ς σ τ φ χ ψ ω Γ Δ Θ Λ Ξ Π Σ Φ Ψ Ω ≃ ∈ ≡ ∃ ⎕
+#	𝔸 𝔹 ℂ 𝔻 𝔼 𝔽 𝔾 ℍ 𝕀 𝕁 𝕂 𝕃 𝕄 ℕ 𝕆 ℙ ℚ ℝ 𝕊 𝕋 𝕌 𝕍 𝕎 𝕏 𝕐 ℤ 𝕒 𝕓 𝕔 𝕕 𝕖 𝕗 𝕘 𝕙 𝕚 𝕛 𝕜 𝕝 𝕞 𝕟 𝕠 𝕡 𝕢 𝕣 𝕤 𝕥 𝕦 𝕧 𝕨 𝕩 𝕪 ⅀ ∏
+#	⊗ ⊙ ⊕ ∞ ⟨ ⟩ ⟪ ⟫ ⟦ ⟧ ❰ ❱ ❮ ❯ ⌈ ⌉ ⌊ ⌋ ⦇ ⦈ - – — ‐ ‚ „ “ ” ‘ ’
+#	†
+#	∇ ∂ ∂∂ ∫ ∙ 𝕩 𝕪
+#	∂𝕪/∂𝕩 ∂𝕩/∂𝕪 𝕩∙ 𝕪∙
+#	Α α Β β Γ γ Δ δ Ε ε Ζ ζ Η η Θ θ Ι ι Κ κ Λ λ Μ μ Ν ν Ξ ξ Ο ο Π π Ρ ρ Σ σ ς Τ τ Υ υ Φ φ Χ χ Ψ ψ Ω ω
+#
+#
+:img:pgal/capt/26/0795.png		examen -- 2025 --¨¨I -- Bimodalité des galaxies		pgal exam 2025
+:img:pgal/capt/26/0796.png		examen -- 2025 --¨¨II -- Amas de galaxies		pgal exam 2025
+:img:pgal/capt/26/0797.png		examen -- 2025 --¨¨III -- Galaxies Spirales		pgal exam 2025
+:img:pgal/capt/26/0798.png		examen -- 2025 --¨¨Q1 -- Halo stellaire et galaxies naines		pgal exam 2025
+:img:pgal/capt/26/0799.png		examen -- 2025 --¨¨Q2 -- Disque galactique		pgal exam 2025
+:img:pgal/capt/26/0800.png		examen -- 2025 --¨¨Q3 -- Cinématique des étoiles au voisinage solaire		pgal exam 2025
+:img:pgal/capt/26/0801.png		examen -- 2024 --¨¨Q1 -- Disque galactique et bulbe		pgal exam 2024
+:img:pgal/capt/26/0802.png		examen -- 2024 --¨¨Q2 -- Halo stellaire		pgal exam 2024
+:img:pgal/capt/26/0803.png		examen -- 2024 --¨¨Q1 -- Cartographie chimique de la galaxie		pgal exam 2024
+:img:pgal/capt/26/0804.png		examen -- 2024 --¨¨I -- Formation stellaire dans les galaxies		pgal exam 2024
+:img:pgal/capt/26/0805.png		examen -- 2024 --¨¨II -- Amas de galaxies		pgal exam 2024
+:img:pgal/capt/26/0806.png		examen -- 2024 --¨¨III -- Courbes de rotation		pgal exam 2024
+:img:pgal/capt/26/0807.png		examen -- 2024 --¨¨VI -- Questions bonus		pgal exam 2024
+
+:img:pgal/capt/26/1011.png		:Q:1 disque galactique		VL 2022
+:img:pgal/capt/26/1013.png		:Q:2 satellites de la MW		VL 2022
+:img:pgal/capt/26/1019.png		:Q:3 halo de la voie MW		VL 2022
+
+:img:pgal/capt/26/1020.png		:Q:1		pgal 2020
+:img:pgal/capt/26/1022.png		:Q:2		pgal 2020
+:img:pgal/capt/26/1024.png		:Q:3		pgal 2020
+:img:pgal/capt/26/1025.png		:Q:4		pgal 2020
+:img:pgal/capt/26/1027.png		:Q:4		pgal 2020
+
+:img:pgal/capt/26/1028.png		:Q:1 MW		VL 2021
+:img:pgal/capt/26/1029.png		:Q:2 MW		VL 2021
+:img:pgal/capt/26/1030.png		:Q:3 MW		VL 2021
+:img:pgal/capt/26/1031.png		:Q:4 MW		VL 2021
+:img:pgal/capt/26/1028.png		:Q:5 MW		VL 2021
+:img:pgal/capt/26/1033.png		:Q:3 GP		GP 2021
+:img:pgal/capt/26/1034.png		:Q:4 GP		GP 2021
+
+:img:pgal/capt/26/1035.png		:Q:1		VL 2020
+:img:pgal/capt/26/1036.png		:Q:2		VL 2020
+:img:pgal/capt/26/1037.png		:Q:3		VL 2020
+:img:pgal/capt/26/1038.png		:Q:4		VL 2020
+
+
+
+
+
+

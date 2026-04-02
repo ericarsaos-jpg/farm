@@ -1,0 +1,29 @@
+#
+#	‾ ⁰ ¹ ² ³ ⁴ ⁵ ⁶ ⁷ ⁸ ⁹ α β γ δ ε ζ η θ ι κ λ μ ν ξ ο π ρ ς σ τ φ χ ψ ω Γ Δ Θ Λ Ξ Π Σ Φ Ψ Ω ≃ ∈ ≡ ∃ ⎕
+#	𝔸 𝔹 ℂ 𝔻 𝔼 𝔽 𝔾 ℍ :I: 𝕁 𝕂 𝕃 𝕄 ℕ 𝕆 ℙ ℚ ℝ 𝕊 𝕋 𝕌 𝕍 𝕎 𝕏 𝕐 ℤ 𝕒 𝕓 𝕔 𝕕 𝕖 𝕗 𝕘 𝕙 𝕚 𝕛 𝕜 𝕝 𝕞 𝕟 𝕠 𝕡 𝕢 𝕣 𝕤 𝕥 𝕦 𝕧 𝕨 𝕩 𝕪 ⅀ ∏
+#	⊗ ⊙ ⊕ ∞ ⟨ ⟩ ⟪ ⟫ ⟦ ⟧ ❰ ❱ ❮ ❯ ⌈ ⌉ ⌊ ⌋ ⦇ ⦈ - – — ‐ ‚ „ “ ” ‘ ’
+#	†
+#	∇ ∂ ∂∂ ∫ ∙ 𝕩 𝕪
+#	∂𝕪/∂𝕩 ∂𝕩/∂𝕪 𝕩∙ 𝕪∙
+#
+#
+#
+COURS 3 RAIES SPECTRALES		coefficients et relation d'Einstein¨¨Profils d'élargissement¨¨Courbes de croissance¨¨Exemples d'applications astrophysique		cours3 titre
+:tau:_nu =		:int::kappa:_nu ds		cours3 p51
+raie à 21 cm, typiquement		N£.H.£ ~ 10!2!!1! cm!-!!2!¨¨largeur de profil :delta:_nu ~ 1 MHz --> :phi:(:nu:) ~ 10!-!!6! Hz!-!!1!		cours3 p53
+coefficients d'Einstein		         ==> Probabilité de transition par unité de temps¨¨*/ EM sp ==> A£.ul.£¨¨/* ABS   ==> B£.lu.£ J_nu¨¨*/ EM st ==> B£.ul.£ J_nu		cours3 p5
+à l'ET, on peut déterminer les corfficients d'Einstein		u --> l == l --> u¨¨et par identification avec le rayonnement du corps noir, on obtient¨¨g£.l.£ B£.lu.£ = g£.u.£ B£.ul.£¨¨A£.ul.£ = B£.ul.£ 2 h :nu:£.ul.£!3!/c²	a		cours3 p6
+transistion permises, transition interdites		A£.ul.£ ~ 10!8! s!-!!1!¨¨A£.ul.£ << 1 s!-!!1!		cours3 p7
+emission stimulée cesse d'être négligeable		dans l'approximation de Wien de la loi de Planck ==> hautes fréquences		cours3 p9
+:phi:(:nu:) est le		profil spectral : :int:(0, :infty:)[:phi:(:nu:)] = 1		cours3 p10
+equation de transfert d:I:_nu/ds = :eps:_nu - :kappa:_nu I_nu, avec les coeff d'Einstein ?		:eps:_nu = A£.ul.£ n£.u.£ h:nu:/4/:pi: :phi:(:nu:)¨¨:kappa:_nu = h:nu:/4/:pi: :phi:(:nu:) [B£.lu.£ n£.l.£ - B£.ul.£ n£.u.£]¨¨mais les profils peuevnt être différents pour chaque coeff		cours3 p15
+écrire la fonction source avec les coefficients d'Einstein permet		d'introduire la température d'excitation T£.x.£		cours3 p16
+inversion de population, si n£.u.£ > n£.l.£		exp $;-h :nu:£.ul.£/k/T£.x.£ ;$ > 1 ==> T£.x.£ < 0 ==> :kappa:_nu < 0¨¨amplification parfois très grande des MASERS		cours3 p18
+élargissement spectral		élargissement Doppler thermique¨¨élargissement doppler turbulent¨¨élargissement naturel¨¨élargissement par collisions		cours3 pp22-32
+temps de vie sur niveau excité		:tau:_nu = 1/:Sigma:(:<u)[A£.ul.£ n£.u.£]		cours3 p25
+force de l'oscillateur		B£.lu.£ $;:alpha;$ f£.ul.£ ==> f£.ul.£ < 1		cours3 p28
+profil de Voigt combinaison		:kappa:_nu $;:alpha:;$ f£.ul.£ n£.l.£ (:Delta::nu:£.D.£)!-!!1! H(a, u)		cours3 p33
+fonction de Voigt		H(a, u) = a/:pi: :int:(-:infty:, +:infty:)[e$;-y!2!;$/(a!2! + (u - y)!2!) dy]		cours3 p34
+largeur équivalente		W_nu = :int:(0, :infty:)[(1 - ~:I:_nu)d:nu:]		cours3 p41
+courbe de croissance		W£.:lambda:.£/:lambda£.0.£ en fonction de N£.l.£ f£.ul.£ :lambda:£.0.£		cpirs3 p46
+

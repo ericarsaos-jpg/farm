@@ -1,0 +1,35 @@
+
+#	‾ ⁰ ¹ ² ³ ⁴ ⁵ ⁶ ⁷ ⁸ ⁹ α β γ δ ε ζ η θ ι κ λ μ ν ξ ο π ρ ς σ τ φ χ ψ ω Γ Δ Θ Λ Ξ Π Σ Φ Ψ Ω ≃ ∈ ≡ ∃ ⎕
+#	𝔸 𝔹 ℂ 𝔻 𝔼 𝔽 𝔾 ℍ 𝕀 𝕁 𝕂 𝕃 𝕄 ℕ 𝕆 ℙ ℚ ℝ 𝕊 𝕋 𝕌 𝕍 𝕎 𝕏 𝕐 ℤ 𝕒 𝕓 𝕔 𝕕 𝕖 𝕗 𝕘 𝕙 𝕚 𝕛 𝕜 𝕝 𝕞 𝕟 𝕠 𝕡 𝕢 𝕣 𝕤 𝕥 𝕦 𝕧 𝕨 𝕩 𝕪 ⅀ ∏
+#	⊗ ⊙ ⊕ ∞ ⟨ ⟩ ⟪ ⟫ ⟦ ⟧ ❰ ❱ ❮ ❯ ⌈ ⌉ ⌊ ⌋ ⦇ ⦈ - – — ‐ ‚ „ “ ” ‘ ’
+#	†
+#	∇ ∂ ∂∂ ∫ ∙ 𝕩 𝕪
+#	∂𝕪/∂𝕩 ∂𝕩/∂𝕪 𝕩∙ 𝕪∙
+#	Α α Β β Γ γ Δ δ Ε ε Ζ ζ Η η Θ θ Ι ι Κ κ Λ λ Μ μ Ν ν Ξ ξ Ο ο Π π Ρ ρ Σ σ ς Τ τ Υ υ Φ φ Χ χ Ψ ψ Ω ω
+#	invisible char >>>ㅤ<<<
+#
+spectrométrie de masse de résidus en simulation exp peut donner des		macromolécules > 1000 unités de masse¨¨macro commence à 300		notes 30/01
+en simulation exp on obtient		"tout"¨¨toutes les combinaisons de C, H et O possibles, sans réelle discrimination commme pour la chimie de la vie		notes 30/01
+terminologie correcte pour l'aromatique		"une petite composante" de groupements aromatiques¨¨sauf si toute la molécule est constitué de groupements aromatique seulement		notes 30/01
+C==O¨¨C==C¨¨hybridation ?		sp2¨¨sp2 et sp2¨¨oléfinique car pas aromatique		notes 30/01
+oléfinique veut dire que		les liaisons :pi:, hybridées sp2 du C, ne font pas partie d'un groupe aromatique		notes 30/01
+qu'est-ce que la mésomérie ?		.¨¨rend la molécule plus stable		notes 30/01
+aliphatique ?		?		notes 30/01
+ligne 3.4 µm, que dire ?		?¨¨$y.==>.y$ par rapport à l'eau, non ?		notes 30/01
+Hexaméthylènetétramine, formule		(CH2)6N4¨¨très présent dans les simu exp mais pas dans le MIS¨¨==> problème de modélisation, de compréhension		notes 30/01
+l'eau a un rôle important de ___		matrice¨¨qui est mal compris¨¨==> Dworkin et al.		notes 30/01
+les matériaux réticulé sont		insolubles¨¨ils doivent être macromoléculaires¨¨les molécules de solvant ne peuvent pas entourer complétement la molécule pour la dissoudre¨¨ce sont les seuls matériaux totalement insolubles		notes 30/01
+les seuls matériaux insolubles sont		les matériaux réticulés¨¨"si je tire sur l'un je tire sur tout"¨¨quel rapport avec les IOM ?		notes 30/01
+:img:astrochimie/capt/26/0979.png		schéma de principe d'une molécule réticulaire¨¨pas suffisante car en 2D¨¨il faudrait être en 3D pour en représenter une fidèlement		notes 30/01
+:img:astrochimie/capt/26/0980.png		convolution à gauche pour retrouver la présence de chaque molécule		notes 30/01
+l'adsroption sur la surface des poussières		joue rôle de catalyseur (de surface)¨¨et diminue l'énergie d'activation		notes 30/01
+plasma, hydrocarbure se réfère à		Ferini et al.		notes 30/01
+HAP		Hydrocarbures Aromatiques Polycycliques¨¨HexHex¨¨¨¨  HexHex¨¨HexHex¨¨¨¨...		notes 30/01
+fullerènes, formules		C60, C70¨¨espèces apolaires car "billes"¨¨détectables par ro-vibrationnel		notes 30/01
+spectroscopie rotationnelle, qu'en dire ?		?		notes 30/01
+ex radical insaturé		:dot:C===C--C===C--C===C--C===C--H		notes 30/01
+quelques exemples types de réaction en phase gaz¨¨CR : Cosmic rays		:img:astrochimie/capt/26/0981.png		notes 30/01
+formation de H2, que dire ?		la désorption n'est pas triviale, il faut une petite pichenette¨¨$y.==>.y$ mais c'est bien en rapport avec la catalyse par les poussières ?		notes 30/01
+que dire du fractionnement isotopique ?		?		notes 30/01
+D/H primordial		ou cosmique¨¨~10!-!!5!		notes 30/01
+pour faire du fractionnement isotopique, càd ___ il faut		modification des rapports isotopiques primordiaux¨¨des basses températures (toujours ?)¨¨ce qui peut être trace d'une chimie hors disque proto-planétaire (héritage)		notes 30/01

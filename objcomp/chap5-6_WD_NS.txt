@@ -1,0 +1,42 @@
+
+#	‾ ⁰ ¹ ² ³ ⁴ ⁵ ⁶ ⁷ ⁸ ⁹ α β γ δ ε ζ η θ ι κ λ μ ν ξ ο π ρ ς σ τ φ χ ψ ω Γ Δ Θ Λ Ξ Π Σ Φ Ψ Ω ≃ ∈ ≡ ∃ ⎕
+#	𝔸 𝔹 ℂ 𝔻 𝔼 𝔽 𝔾 ℍ 𝕀 𝕁 𝕂 𝕃 𝕄 ℕ 𝕆 ℙ ℚ ℝ 𝕊 𝕋 𝕌 𝕍 𝕎 𝕏 𝕐 ℤ 𝕒 𝕓 𝕔 𝕕 𝕖 𝕗 𝕘 𝕙 𝕚 𝕛 𝕜 𝕝 𝕞 𝕟 𝕠 𝕡 𝕢 𝕣 𝕤 𝕥 𝕦 𝕧 𝕨 𝕩 𝕪 ⅀ ∏
+#	⊗ ⊙ ⊕ ∞ ⟨ ⟩ ⟪ ⟫ ⟦ ⟧ ❰ ❱ ❮ ❯ ⌈ ⌉ ⌊ ⌋ ⦇ ⦈ - – — ‐ ‚ „ “ ” ‘ ’
+#	†
+#	∇ ∂ ∂∂ ∫ ∙ 𝕩 𝕪
+#	∂𝕪/∂𝕩 ∂𝕩/∂𝕪 𝕩∙ 𝕪∙
+#	Α α Β β Γ γ Δ δ Ε ε Ζ ζ Η η Θ θ Ι ι Κ κ Λ λ Μ μ Ν ν Ξ ξ Ο ο Π π Ρ ρ Σ σ ς Τ τ Υ υ Φ φ Χ χ Ψ ψ Ω ω
+#
+#
+vitesse de rotation maximale d'une étoile		:img:objcomp/capt/25/0266.png		poly chap6 p99
+équation d'état d'un gaz parfait constitué d'un mélange de neutrons, de protons et d'électrons à température nulle		:img:objcomp/capt/25/0267.png		poly chap6 p103
+
+quel intervalle de masse pour les étoiles qui deviennent des NS ?		:img:objcomp/capt/26/0745.png		poly p97
+historique de l'EOS des NS		:img:objcomp/capt/26/0746.png		poly p98
+table, période et dérivée de la période des pulsars du Crabe et de Vela¨¨f£.cent.£ et f£.grav.£ pour la vitesse de rotationb max d'une étoile		:img:objcomp/capt/26/0747.png		poly p99
+quelle séparation pour une période de 1s et deux NS de 1.4 M:sol: ?		:img:objcomp/capt/26/0748.png		poly p99
+comment contraindre la masse volumique à partir de la vitesse de rotation ?		:img:objcomp/capt/26/0749.png		poly p99
+figure, comparaison entre la structure newtonienne ou relativiste d'une naine blanche¨¨quelles sont les deux asymptoptes importantes et comment les nommer ?		:img:objcomp/capt/26/0750.png		poly p100
+figure, comparaison entre la structure newtonienne ou relativiste d'une étoile à neutrons¨¨quelles sont les deux asymptoptes importantes et comment les nommer ?¨¨sont-ce toujours des asymptotes ?		:img:objcomp/capt/26/0751.png		poly p101
+quelles sont les équations de la structure stellaires applicables aux NS ? (trois réponses)		:img:objcomp/capt/26/0752.png		poly p101
+quel ODG pour le rayonnement thermique d'une NS ?		:img:objcomp/capt/26/0753.png		poly p101
+en supposant un gaz parfait de neutrons, électrons et protons à température nulle, quelle est l'expression de la masse volumique ?		:img:objcomp/capt/26/0754.png		poly p102
+en supposant un gaz parfait de neutrons, électrons et protons à température nulle,¨¨comment, en partant d'une égalité sur les potentiels chimique, arrive-t-on à une relation entre les densité ?		:img:objcomp/capt/26/0755.png		poly p102
+figure, équation d'état d'un gaz parfait constitué d'un mélange de neutrons, protons et électrons à température nulle¨¨à quelle pression a-t-on plus d'une moitié de neutron ?		:img:objcomp/capt/26/0756.png		poly p103
+figure, équation d'état d'un gaz parfait constitué d'un mélange de neutrons, protons et électrons à température nulle¨¨quelle expression pour gamma ?		:img:objcomp/capt/26/0756.png		poly p103
+figure, incertitudes sur l'équation d'état des étoiles à neutrons¨¨quelle sont les deux zones d'exclusions ?		:img:objcomp/capt/26/0757.png		poly p104
+:rho:£.neutron drip.£ =		~ 4 10$;14;$ kg m!-!!3!		poly p103
+incertitudes sur l'équation d'état de la matière $i;ultra-dense;i$		:img:objcomp/capt/26/0758.png		poly p103
+selon le premier principe, en adiabatique, formule simple pour la pression		P = - d(u/n)/d(1/n)		poly p104
+comment estimer le rapport de pression nucléaire sur pression de dégénérescence des neutrons ?		:img:objcomp/capt/26/0759.png		poly p104
+figure, structure schématique d'une NS		:img:objcomp/capt/26/0760.png		poly p105
+de quoi dépendent le tenseur de Ricci et le scalaire de courbure ?		:img:objcomp/capt/26/0761.png		poly p105
+équation d'Einstein, forme simple		G£.µ:nu:.£ = :kappa: T£.µ:nu:.£¨¨avec :kappa: = 8:pi:G /c!4!		poly p105
+comment écrire T£.µ:nu:.£ pour un fluide parfait ?		:img:objcomp/capt/26/0762.png		poly p105
+figure, structure interne d'une étoile homogène : comparaison des solutions newtonienne et relativiste¨¨quelle est la valeur de :Ksi: pour la solution relativitse critique ?		:img:objcomp/capt/26/0763.png		poly p108
+que se passe-t-il à la compacité maximale ?		:img:objcomp/capt/26/0764.png		poly p108
+about masse maximale d'une NS		:img:objcomp/capt/26/0765.png		poly p109
+figure, structure d'étoile à neutrons "polytropiques"¨¨trois valeurs de gamma -- lesquelles ?		:img:objcomp/capt/26/0766.png		poly p109
+quelle fourchette donner à la masse maximale d'une NS ?		:img:objcomp/capt/26/0767.png		poly p109
+figure, masse maximale des étoiles à neutrons pour 14 équations d'état "réalistes" différentes¨¨what are the x labels (2 answers)		:img:objcomp/capt/26/0768.png		poly p110
+décalage gravitationnel vers le rouge -- autrement dit effet ... -- en fonction de :Ksi:		:img:objcomp/capt/26/0769.png		poly p110

@@ -1,0 +1,40 @@
+qu'est-ce que l'hypothèse non-collisionnel ?		:img:dgal/capt/26/1108.png		c3 p4
+quelle est l'équation de continuité pour l'espace des phases ?		:img:dgal/capt/26/1109.png		c3 p6
+écrire l'équation de Poisson en faisant apparâitre la fonction de distribution		:img:dgal/capt/26/1110.png		c3 p8
+l'équation de Boltzmann sans collision décrit généralement l'évolution de		:img:dgal/capt/26/1111.png		c3 p9
+les équations de Jeans sont des équations du moment, i.e.		:img:dgal/capt/26/1112.png		c3 p15
+équation de Jeans de moment d'ordre 1		:img:dgal/capt/26/1113.png		c3 p20
+quel rapport entre le nombre de potentiel gravitationnels et le nombre de fonctions de distributions ?		:img:dgal/capt/26/1114.png		c3 p21
+écrire l'action et citer le principe de Hamilton		:img:dgal/capt/26/1115.png		c3 p25
+écrire l'équation d'Euler-Lagrange		:img:dgal/capt/26/1116.png		c3 p26
+:img:dgal/capt/26/1117.png		:img:dgal/capt/26/1118.png		c3 p28
+écrire l'hamiltonien en fonction des coordonnées généralisées, des moments génralisés et du Lagrangien		:img:dgal/capt/26/1119.png		c3 p32
+équations canoniques de Hamilton (au nombre de trois)		:img:dgal/capt/26/1120.png		c3 p33
+dH/dt =¨¨(appliquer les équation de H pour trouver une expression simple)		:66:H/:66:t		c3 p36
+écrire l'équation scphérique de Jeans¨¨:beta: === 1 - (:sigma:£.:theta:.£!2! + :sigma:£.:phi:.£!2!)/(2 :sigma:£.r.£!2!) le paramètre d'anisotropie		:img:dgal/capt/26/1121.png		c3 p45
+trois régimes de valeurs pour :beta:, le paramètre d'anisotropie¨¨et une note sur la dépendance de :beta:		:img:dgal/capt/26/1122.png		c3 p47
+si un système est à symétrie sphérique et que nous connaissons l'anisotropie, que pouvont nous faire ?		:img:dgal/capt/26/1123.png		c3 p48
+amas de Coma, à ~100Mpc		:img:dgal/capt/26/1124.jpg		c3 p51
+quelle est la caractéritique essentielle de la friction dynamique ?		:img:dgal/capt/26/1125.png		c5 p15
+:img:dgal/capt/26/1126.png		:img:dgal/capt/26/1127.png		c5 p18
+trois considérations sur la DF		:img:dgal/capt/26/1128.png		c5 p29
+deux galaxies sur orbites paraboliques fusionnent grâce à _ en une échelle de temps de _		:img:dgal/capt/26/1129.png		c5 p31
+il y a deux types d'effet de marée		:img:dgal/capt/26/1130.png		c5 p35
+réécrire ~r:dot::dot: dans un référrentiel tournant en faisant apparaître trois forces		:img:dgal/capt/26/1131.png		c5 p39
+propriété incroyable de l'intégrale de Jacobi dans un référentiel tournant		:img:dgal/capt/26/1132.png		c5 p42
+que sont les surfaces E£.J.£ = :Phi:£.eff.£ ?		:img:dgal/capt/26/1133.png		c5 p44
+quel est le point de Lagrange le plus important pour l'étude des marée ? (le nom ou un schéma sont valides)		:img:dgal/capt/26/1134.png		c5 p50
+condition pour qu'un corps explore le potentiel au delà de son rayon de marée		:img:dgal/capt/26/1135.png		c5 p51
+que peut on dire de l'effet des forces de marée sur la densité d'un satellite ?		:img:dgal/capt/26/1136.png		c5 p54
+validité du modèle Kuzmin		:img:dgal/capt/26/1137.png		c4 p13
+:img:dgal/capt/26/1138.Png		:img:dgal/capt/26/1139.png		c4 p18
+trois hypothèses dans l'étude des orbites de nos étoiles		:img:dgal/capt/26/1140.png		c4 p27
+qu'est-ce qu'une intégrale de mouvement ?		:img:dgal/capt/26/1141.png		c4 p33
+dans un potentiel à symétrie sphérique, combien d'intégrales du mouvement a-t-on, au minimum ?		:img:dgal/capt/26/1142.png		c4 p34
+si I£.i.£ des intégrales du mouvement, que dire de f({I£.i.£}) ?		:img:dgal/capt/26/1143.png		c4 p37
+qu'est-ce que le plan méridien ?		:img:dgal/capt/26/1144.png		c4 p41
+une fois résolues les équations dans le plan méridien, que faire pour obtenir la variation temporelle de :phi: ?		:img:dgal/capt/26/1145.png		c5 p42
+qu'est-ce que la courbe de vitesse nulle ?		:img:dgal/capt/26/1146.png		c5 p49
+recap 1		:img:dgal/capt/26/1147.png		c4 p82
+recap 2		:img:dgal/capt/26/1148.png		c4 p82
+recap 3		:img:dgal/capt/26/1149.png		c4 p82

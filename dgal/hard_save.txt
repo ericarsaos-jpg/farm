@@ -1,0 +1,8 @@
+.		.		.
+.		.		.
+pour :rho:(r) = :rho:£.0.£ jusqu'à R¨¨nommer le potentiel faire trois remarques pour r<R, et écrire :¨¨:Phi:/(r)¨¨v£.cric.£(r)¨¨t£.dyn.£(r)		:img:dgal/capt/26/0715.png		cours1 p50
+écrire :E::dot: pour :E: = T + V		:img:dgal/capt/26/0728.png		cours1 p71
+trois potentiels :¨¨keplerien, Plummer, isochrone		:img:dgal/capt/26/0716.png		cours1 p53
+réecrire l'équation de continuité pour obtenir l'équation de Boltzmann non-collisionnelle		:img:dgal/capt/26/0917.png		cours2 p71
+écrire :rho:(r) et :Phi:'r) dans un potentiel homogène		:img:dgal/capt/26/0902.png		cours2 p19
+énergie et moment angulaire dans un potentiel homogène		:img:dgal/capt/26/0900.png		cours2 p25

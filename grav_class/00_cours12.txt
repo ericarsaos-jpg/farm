@@ -1,0 +1,44 @@
+#
+#	!-! ⁰ !1! ² !3! ⁴ ⁵ ⁶ ⁷ ⁸ ⁹ :alpha: :beta: :gamma: :delta: ε ζ η :Theta: ι κ :Lambda: μ ν ξ ο π ρ ς σ τ :phi: χ ψ :omega: :gamma: :delta: :Theta: :Lambda: Ξ Π Σ :phi: Ψ :omega: ≃ :belong: ≡ ∃ ⎕
+#	:A: 𝔹 ℂ 𝔻 :E: 𝔽 𝔾 :H: :I: :J: 𝕂 :L: :M: ℕ :O: :P: :Q: :R: 𝕊 𝕋 𝕌 𝕍 𝕎 𝕏 𝕐 ℤ 𝕒 𝕓 𝕔 𝕕 𝕖 𝕗 𝕘 𝕙 𝕚 𝕛 𝕜 𝕝 𝕞 𝕟 𝕠 :p: :q: :r: 𝕤 𝕥 𝕦 𝕧 𝕨 :x: :y: :Sigma: ∏
+#	⊗ ⊙ ⊕ ∞ ⟨ ⟩ ⟪ ⟫ [ ] ❰ ❱ ❮ ❯ ⌈ ⌉ ⌊ ⌋ ⦇ ⦈ - – — ‐ ‚ „ “ ” ‘ ’
+#	:dague:
+#	∇ :66: :66::66: :int: :dot: :x: :y:
+#	:66::y:/:66::x: :66::x:/:66::y: :x::dot: :y::dot:
+#
+#
+#
+equations d'Euler-Lagrange		(d/dt)[:66::L:/:66::q:i:dot:] - :66::L:/:66::q:i = ~0, pour tout i  ¨¨pour :L:(:q:i, :q:i:dot:) ou :L:(:r:i, ~vi), i = 1,..., N ; ou N est le nombre de particules ou masses		notes1 p2
+chemin $b.:gamma:.b$ : :R: --> :R:!3! ; t --> :x:(t) ; action :		S($b.:gamma:.b$) = :int:{t0, t1}[:L:($b.:gamma:.b$, $b.:gamma::dot:.b$, t)dt]		notes1  p4
+pour $b.:gamma:.b$', chemin au voisinage de $b.:gamma:.b$, S($b.:gamma:.b$') =		:int:{t0, t1}[:L:(:x:, :x::dot:, t) + :66::L:/:66::x:.:delta::x: + :66::L:/:66::x::dot:.:delta::x::dot:]dt ¨¨donc :delta:S = :int:{t0, t1}[:66::L:/:66::x:.:delta::x: + :66::L:/:66::x::dot:.:delta::x::dot:]dt = [.] + :int:{t0, t1}[EEL.:delta::x:]dt = 0 ==> on trouve les EEL		notes1 p5
+non unicite du Lagrangien :		si :L:' = :L: + (d/dt)[f(:x:, t)] alors :delta:S reste inchange ¨¨de meme si :L:' = :alpha:.:L:, :delta:S reste inchange		notes1 p6
+les coord generalisées sont		un ensemble de variables indépendantes :q: :belong: :R:m et permettant de decrire la config du système		notes1 p7
+ddl :		nombre minimal de coord généralisées necessaires pour décrire la configuration du systeme, t vaut 1/2 ddl		notes1 p8
+nb ddl pour :L:(:q:, :q::dot:)  /=  :L:(:q:, :q::dot:, t) :		n (systeme autonome)  /=  n+1/2		notes1 p8
+vitesse gene  /=  espace de config  /=  espace des etats  /=  espace des phases		:q::dot: :belong: :R:m  /=  l'ensemble des {:q: :belong: :R:m}  /=  l'ensemble des {(:q:, :q::dot:) :belong: :R:2m} (voire :R:(2m+1) si non autonome)  /=  l'ensemble des {(:p:, :q:) :belong: :R:2m}¨¨m nb de ddl		notes1 p8 et notes1 p11
+moment generalise def		:p: = :66::L:/:66::q::dot:  ¨¨si :q: coord cartesienne quelle homo a :p: ? de meme si :q: angles ?		notes1 p9
+Hamiltonien def		transformee de Legendre du Lagrangien ===> :H: = :p:.:q::dot: - :L:		notes1 p9
+d:H: =		d:p:.:q::dot: + :p:.d:q::dot: - d:L:  ===>  :66::H:/:66::p: = :q::dot:  /=  -:66::H:/:66::q: = :p::dot:		notes1 p10
+les couples de variables (:p:, :q:) qui verifient les equations canoniques de Hamilton sont		des couples de variables conjuguees ou canoniques		notes1 p10
+T (energie cinétique) est une		fonction homogene de degre 2 en :q::dot: ===> :q::dot:.:66:T/:66::q::dot: = 2T et donc :H: = E_mecanique		notes1 p12
+si :H: ne depend pas de q_j, alors		q_j est une variable cyclique et p_j:dot: = -:66::H:/:66:q_j = 0 ==> p_j est un parametre du probleme		notes1 p14
+revoir espace des phases etendu		jist : S (moment conjugue de la coord généralisée du temps) compense la variation de :H:, dimension espace des phases étendu 2m+2, n+1 dll		notes1 p14
+cas OH ==> :L:(x, x:dot:) =  /=  :H:(px, x) =  /=  px:dot: =  /=  x:dot: =		1/2.m.x:dot:^2 - 1/2.k.(x-lo)^2  /=  ...  /=  -k(x-lo)  /=  p/m		notes1 p17
+cas pendule simple ==> T  /=  U		T = 1/2.m.(l.:Theta::dot:)^2  /=  U = -m.g.l.cos(:Theta:)		notes1 p18
+structure symplectique :		:x: = (:p:, :q:) et :x::dot: = :J:.:66::H:/:66::x: avec :J: = [[:O: -:I:][:I: :O:]]		notes1 p20
+equations de Hamilton en matriciel :		(d/dt)[(:p:, :q:)] = :J:.(:66::H:/:66::p:, :66::H:/:66::q:)		cours2 p22
+champ de vecteur X_:H: associé à l'hamiltonien :H: est def		X_:H: = :J:.:66::H:/:66::x: et donc :x::dot: = X_:H:(:x:)		cours2 p22
+le changement de variable :x: |-> :y: est canonique ou symplectique ssi		:J: = :M: :J: :M: :dague: où :M: = :66::y:/:66::x: et :y::dot: = :M::x::dot: et :66::H:/:66::x: = :M::dague: :66::H:/:66::y: ¨¨:M: est dite symplectique		cours2 p22
+si :M: vérifie :M: :J: :M::dague: alors		:M: vérifie aussi :M::dague: :J: :M:		cours2 p23
+1-forme extérieure :		:phi: : :E: |-> :R: tq :phi:(:x:) = :Sigma:{i}[:phi:_i.x_i] :belong: :R:		notes2 (solange) p2
+propriétés essentielles de la 2-forme :		bilinéarité : (a.:alpha: + b.:beta:):Lambda::gamma: = a.(:alpha::Lambda::gamma:) + b.(:beta::Lambda::gamma:)¨¨antisymétrie : :alpha::Lambda::beta: = (- :beta:):Lambda::alpha: donc :alpha::Lambda::alpha: = 0		gpt forme symplectique et produit ext
+crochets de Poisson, pour deux fonctions réelles f(:p:, :q:) et g(:p:, :q:) ; {f, g} =		:Sigma:{i=1, m}[:66:f/:66:pi.:66:g/:66:qi - :66:f/:66:qi/:66:g/:66:pi]¨¨ils sont reliés à la structure symplectique avec la relation : {f, g} = :omega:(X_f, X_g) = :omega:(:66:f/:66::x:, :66:g/:66::x:)		cours2 p24
+propriétés des crochets de Poisson :		{f + g, h} = {f, h} + {g, h}¨¨{f, g} = -{g, f}¨¨{fg, h} = f{g, h} + g{f, h}¨¨Identité de Jacobi¨¨{f o g, h} = f' o g {g, h}		cours2 p25
+partant de {pi, pj} = 0, {qi, qj} = 0 et {pi, qj} = delta_ij, pour tout i,j on peut définir un critète de symplecticité pour un changement de variable :		pour (:p:, :q:) |-> (:P:(:p:, :q:), :Q:(:p:, :q:)), le changement est symplecitique $b.ssi.b$ {Pi, Pj} = 0, {Qi, Qj} = 0 et {Pi, Qj} = delta_ij, pour tout i,j		cours2 p25
+slick trick :66:/:66::r:(1/r) =		:66:/:66::r:(:r:.:r:)^(-1/2) = (-1/2).(2:r:).(:r:.:r:)^(-3/2) = - :r:/r^3		cours2 p31
+changement de variable linéaire :		si :Q: = :A::q: où :A: est une matrice mxm à coefficients constants, alors si :P: = (:A:!-!!1!):dague::Q:, (:p:, :q:) |-> (:P:, :Q:) est un changement de variables canoniques		cours p26
+coordonnées de Jacobi def		~v0 = ~u0 pour ~u0 la position inertielle du barycentre ; ~vi = ~ri - [m0~r0 + ... + m_i-1.~r_i-1]/[m0 + ... m_i-1] ¨¨revoir la définition des moments		cours2 p29
+l'idée des coordonnées de Jacobi c'est		que chaque corps est repréré par rapport au barycentre des corps situés à l'intérieur de son orbite		cours2 exo 11 p32
+--endofdoc--		--endofdoc--		--endofdoc--
+
+

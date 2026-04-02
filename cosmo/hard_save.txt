@@ -1,0 +1,10 @@
+.		.		.
+.		.		.
+(...) from the definition of cosmological redshift, write a relation between a and z		:img:cosmo/capt/26/0618.png		poly p14
+BR exercice 12.4		:img:cosmo/capt/25/0325.png		BR 358
+BR exercice 2.1		:img:cosmo/capt/25/0345.png		BR p45
+BR exercice 2.4		:img:cosmo/capt/25/0348.png		BR p45
+BR exercice 12.2		:img:cosmo/capt/25/0323.png		BR 358
+what is the velocity of light through comoving coordinates		:chi::dot: = c/R¨¨where R is the scale factor		paper miscon
+BR exercice 2.2		:img:cosmo/capt/25/0346.png		BR p45
+why does the particle horizon can be larger than the __ horizon?		event¨¨==> because even though we cannot see $i;events;i$ that occur beyond our event horizon, we can see objects that are beyond our current event horizon by the light they emitted a long time ago		p99 -96

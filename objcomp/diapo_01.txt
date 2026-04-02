@@ -1,0 +1,124 @@
+
+#	‾ ⁰ ¹ ² ³ ⁴ ⁵ ⁶ ⁷ ⁸ ⁹ α β γ δ ε ζ η θ ι κ λ μ ν ξ ο π ρ ς σ τ φ χ ψ ω Γ Δ Θ Λ Ξ Π Σ Φ Ψ Ω ≃ ∈ ≡ ∃ ⎕
+#	𝔸 𝔹 ℂ 𝔻 𝔼 𝔽 𝔾 ℍ 𝕀 𝕁 𝕂 𝕃 𝕄 ℕ 𝕆 ℙ ℚ ℝ 𝕊 𝕋 𝕌 𝕍 𝕎 𝕏 𝕐 ℤ 𝕒 𝕓 𝕔 𝕕 𝕖 𝕗 𝕘 𝕙 𝕚 𝕛 𝕜 𝕝 𝕞 𝕟 𝕠 𝕡 𝕢 𝕣 𝕤 𝕥 𝕦 𝕧 𝕨 𝕩 𝕪 ⅀ ∏
+#	⊗ ⊙ ⊕ ∞ ⟨ ⟩ ⟪ ⟫ ⟦ ⟧ ❰ ❱ ❮ ❯ ⌈ ⌉ ⌊ ⌋ ⦇ ⦈ - – — ‐ ‚ „ “ ” ‘ ’
+#	†
+#	∇ ∂ ∂∂ ∫ ∙ 𝕩 𝕪
+#	∂𝕪/∂𝕩 ∂𝕩/∂𝕪 𝕩∙ 𝕪∙
+#	Α α Β β Γ γ Δ δ Ε ε Ζ ζ Η η Θ θ Ι ι Κ κ Λ λ Μ μ Ν ν Ξ ξ Ο ο Π π Ρ ρ Σ σ ς Τ τ Υ υ Φ φ Χ χ Ψ ψ Ω ω
+#
+#
+paramètre de compacité		:img:objcomp/capt/25/0140.png		diapo intro
+4 correspondance du paramètre de compacité		:img:objcomp/capt/25/0141.png		diapo intro
+masse naine blanche ?		:img:objcomp/capt/25/0142.png		diapo intro
+compacité étoie à neutron		:img:objcomp/capt/25/0142.png		diapo intro
+rayon trou noir stellaire		:img:objcomp/capt/25/0142.png		diapo intro
+contrepoids étoile à neutron		:img:objcomp/capt/25/0143.png		diapo intro
+contrepoids naine blanche		:img:objcomp/capt/25/0143.png		diapo intro
+densité moyenne		:img:objcomp/capt/25/0144.png		diapo intro
+conservation des grandeurs par collapse		:img:objcomp/capt/25/0145.png		diapo intro
+:Delta:E£.collapse.£ =		:img:objcomp/capt/25/0146.png		diapo intro
+L£.acc.£ =		:img:objcomp/capt/25/0147.png		diapo intro
+limite, ou luminosité d'Eddington		:img:objcomp/capt/25/0148.png		diapo intro
+quel est le domaine spectral de l'émission du flot d'accrétion ?		dépend de l'épaisseur caractéristique du disque		diapo intro
+k T£.épais.£		:img:objcomp/capt/25/0207.png		diapo intro
+k T£.mince.£		:img:objcomp/capt/25/0208.png		diapo intro
+valeurs limite de Roche pour WD, NS, BH, SMBH		:img:objcomp/capt/25/0149.png		diapo intro
+réservoir d'énergie cinétique de rotation		:img:objcomp/capt/25/0150.png		diapo intro
+causalité		:img:objcomp/capt/25/0151.png		diapo intro
+
+la région du centre galactique en rayons X		:img:objcomp/capt/25/0152.png		diapo hemm
+la région du centre galactique dans le domaine $u.radio.u$		:img:objcomp/capt/25/0153.png		diapo hemm
+le spectre du rayonnement cosmique		:img:objcomp/capt/25/0154.png		diapo hemm
+un objet compact de masse stellaire possède une densité		très élevée¨¨matière ordinaire ==> 1g/cm!3!¨¨WD .6 M:sun: ==> 0.4 tonnes/cm!3!¨¨WD 1.3 M:sun: = 20 tonnes/cm!3!¨¨matière nucléaire 260 Mtonnes/cm!3!¨¨étoile à neutrons 700 Mtonnes/cm!3!		diapo eso
+densité d'énergie interne		:img:objcomp/capt/25/0155.png		diapo eso
+dans la majorité des milieux astrophysiques, y compris étoiles et WD, que peut-on dire de u£.kin.£ et de u£.inter.£ ?		u£.kin.£ >> u£.inter.£		diapo eso
+l'agitation quantique est dominante à		très haute densité ==> pression de fermions dégénérés		diapo eso
+dans les étoiles à neutron, que peut-on dire de u£.kin.£ et de u£.inter.£ ?		u£.kin.£ << u£.inter.£ ==> le milieu n'est plus un gaz parfait, la pression dominante n'est plus cinétique !		diapo eso
+premier principe de la thermodynamique		:img:objcomp/capt/25/0156.png		diapo eso
+la pression en fonction de la densité d'énergie interne et de la densité de particule		:img:objcomp/capt/25/0157.png		diapo eso
+théorie cinétique des gaz, expression générale de la pression cinétique		:img:objcomp/capt/25/0159.png		diapo eso
+limite NR, :gamma: et P		:img:objcomp/capt/25/0160.png		diapo eso
+limite UR, :gamma: et P		:img:objcomp/capt/25/0161.png		diapo eso
+
+EOS (1)¨¨P = ?		gaz de photon à l'équilibre thermique¨¨P = u/3		diapo eso
+EOS (2A)¨¨P = ?		fermions/bosons non-dégénérés, non-relativistes¨¨P = 2u/3		diaop eso
+EOS (2B)¨¨P = ?		fermions/bosons non-dégénérés, ultra-relativistes¨¨P = u/3		diapo eso
+EOS (3A)¨¨P = ?		fermions dégénérés non-relativistes¨¨P = 2u/3		diapo eso
+EOS (3B)¨¨P = ?		fermions dégénérés ultra-relativistes¨¨P = u/3		diapo eso
+
+EOS gaz de photon à l'équilibre thermique¨¨terme sous-domiant, quel régime ?¨¨terme dominant, quel régime ?		:img:objcomp/capt/26/0982.png		diapo eso
+EOS gaz de photon à l'équilibre thermique¨¨E =		:img:objcomp/capt/26/0982.png		diapo eso
+EOS gaz de photon à l'équilibre thermique¨¨dn/dE =		:img:objcomp/capt/26/0982.png		diapo eso
+EOS gaz de photon à l'équilibre thermique¨¨n =		:img:objcomp/capt/26/0982.png		diapo eso
+EOS gaz de photon à l'équilibre thermique¨¨u =		:img:objcomp/capt/26/0982.png		diapo eso
+EOS gaz de photon à l'équilibre thermique¨¨a en fonction de :sigma:		:img:objcomp/capt/26/0982.png		diapo eso
+EOS gaz de photon à l'équilibre thermique¨¨P =		:img:objcomp/capt/26/0982.png		diapo eso
+
+EOS fermions/bosons ND, NR¨¨terme dominant, quel régime ?		:img:objcomp/capt/26/0983.png		diapo eso
+EOS fermions/bosons ND, NR¨¨e£.k.£ =		:img:objcomp/capt/26/0983.png		diapo eso
+EOS fermions/bosons ND, NR¨¨dn/de£.k.£ =		:img:objcomp/capt/26/0983.png		diapo eso
+EOS fermions/bosons ND, NR¨¨n =		:img:objcomp/capt/26/0983.png		diapo eso
+EOS fermions/bosons ND, NR¨¨u =		:img:objcomp/capt/26/0983.png		diapo eso
+EOS fermions/bosons ND, NR¨¨<e£.k.£> =		:img:objcomp/capt/26/0983.png		diapo eso
+EOS fermions/bosons ND, NR¨¨P =		:img:objcomp/capt/26/0983.png		diapo eso
+EOS fermions/bosons ND, NR¨¨... << kT << ...		:img:objcomp/capt/26/0983.png		diapo eso
+
+EOS fermions/bosons ND, UR¨¨terme dominant, quel régime ?		:img:objcomp/capt/26/0984.png		diapo eso
+EOS fermions/bosons ND, UR¨¨E =		:img:objcomp/capt/26/0984.png		diapo eso
+EOS fermions/bosons ND, UR¨¨dn/dE =		:img:objcomp/capt/26/0984.png		diapo eso
+EOS fermions/bosons ND, UR¨¨n =		:img:objcomp/capt/26/0984.png		diapo eso
+EOS fermions/bosons ND, UR¨¨u =		:img:objcomp/capt/26/0984.png		diapo eso
+EOS fermions/bosons ND, UR¨¨<E> =		:img:objcomp/capt/26/0984.png		diapo eso
+EOS fermions/bosons ND, UR¨¨P =		:img:objcomp/capt/26/0984.png		diapo eso
+EOS fermions/bosons ND, UR¨¨... << kT << ...		:img:objcomp/capt/26/0984.png		diapo eso
+
+EOS fermions dégénérés¨¨terme dominant, quel régime ?¨¨terme sous-dominant, quel régime ?		:img:objcomp/capt/26/0985.png		diapo eso
+EOS fermions dégénérés¨¨E =		:img:objcomp/capt/26/0985.png		diapo eso
+EOS fermions dégénérés¨¨E£.F.£ =		:img:objcomp/capt/26/0985.png		diapo eso
+EOS fermions dégénérés¨¨dn/dp = ... , pour ...		:img:objcomp/capt/26/0985.png		diapo eso
+EOS fermions dégénérés¨¨n =		:img:objcomp/capt/26/0985.png		diapo eso
+EOS fermions dégénérés¨¨u = ... (expression intégrale)		:img:objcomp/capt/26/0985.png		diapo eso
+EOS fermions dégénérés¨¨p£.F.£ =		:img:objcomp/capt/26/0985.png		diapo eso
+EOS fermions dégénérés¨¨x£.F.£ =		:img:objcomp/capt/26/0985.png		diapo eso
+EOS fermions dégénérés¨¨P = ... (expression intégrale)		:img:objcomp/capt/26/0985.png		diapo eso
+EOS fermions dégénérés¨¨kT << ...		:img:objcomp/capt/26/0985.png		diapo eso
+
+EOS fermions dégénérés, NR¨¨terme dominant, quel régime ?¨¨terme sous-dominant, quel régime ?		:img:objcomp/capt/26/0986.png		diapo eso
+EOS fermions dégénérés, NR¨¨F£.P.£ ~=¨¨F£.u.£ ~=		:img:objcomp/capt/26/0986.png		diapo eso
+EOS fermions dégénérés, NR¨¨k T£.F.£ =		:img:objcomp/capt/26/0986.png		diapo eso
+EOS fermions dégénérés, NR¨¨dn/dp = ... , pour ...		:img:objcomp/capt/26/0986.png		diapo eso
+EOS fermions dégénérés, NR¨¨n =		:img:objcomp/capt/26/0986.png		diapo eso
+EOS fermions dégénérés, NR¨¨p£.F.£ =		:img:objcomp/capt/26/0986.png		diapo eso
+EOS fermions dégénérés, NR¨¨x£.F.£ =¨¨x£.F.£ << ...		:img:objcomp/capt/26/0986.png		diapo eso
+EOS fermions dégénérés, NR¨¨P =		:img:objcomp/capt/26/0986.png		diapo eso
+EOS fermions dégénérés, NR¨¨kT << ...		:img:objcomp/capt/26/0986.png		diapo eso
+
+EOS fermions dégénérés, UR¨¨terme dominant, quel régime ?		:img:objcomp/capt/26/0987.png		diapo eso
+EOS fermions dégénérés, UR¨¨F£.P.£ ~=¨¨F£.u.£ ~=		:img:objcomp/capt/26/0987.png		diapo eso
+EOS fermions dégénérés, UR¨¨k T£.F.£ =		:img:objcomp/capt/26/0987.png		diapo eso
+EOS fermions dégénérés, UR¨¨dn/dp = ... , pour ...		:img:objcomp/capt/26/0987.png		diapo eso
+EOS fermions dégénérés, UR¨¨u =		:img:objcomp/capt/26/0987.png		diapo eso
+EOS fermions dégénérés, UR¨¨p£.F.£ =		:img:objcomp/capt/26/0987.png		diapo eso
+EOS fermions dégénérés, UR¨¨x£.F.£ =¨¨x£.F.£ >> ...		:img:objcomp/capt/26/0987.png		diapo eso
+EOS fermions dégénérés, UR¨¨P =		:img:objcomp/capt/26/0987.png		diapo eso
+EOS fermions dégénérés, UR¨¨kT << ...		:img:objcomp/capt/26/0987.png		diapo eso
+
+
+
+pression cinétique : résumé¨¨plan ... vs ...		:img:objcomp/capt/25/0162.png		diapo eso
+pression cinétique : résumé¨¨trois limites, leur pente ?		:img:objcomp/capt/25/0162.png		diapo eso
+pression cinétique : résumé¨¨cinq régions, à quoi correspondent elles ?		:img:objcomp/capt/25/0162.png		diapo eso
+pression cinétique : résumé¨¨dessiner le plan		:img:objcomp/capt/25/0162.png		diapo eso
+pression cinétique : résumé¨¨région supérieure, P =		:img:objcomp/capt/25/0162.png		diapo eso
+pression cinétique : résumé¨¨région du milieu, P =		:img:objcomp/capt/25/0162.png		diapo eso
+pression cinétique : résumé¨¨région complètement inférieure, droite, P :alpha:		:img:objcomp/capt/25/0162.png		diapo eso
+
+
+potentiel de Yukawa explicité		:img:objcomp/capt/25/0163.png		diapo eso
+courbe du poteniel de Yukawa		:img:objcomp/capt/25/0210.png		diapo eso
+pour construire l'expression de la pression d'interaction, on		part de l'expression générale : P = (:gamma: - 1)u¨¨et il faut connaître u£.nuc.£		diapo eso
+densité totale de particules ==> quelle EOS ?		:img:objcomp/capt/25/0164.png		diapo eso
+densité d'électrons ==> quelle EOS ?		:img:objcomp/capt/25/0165.png		diapo eso
+µ et µ£.e.£ ont-elles une dimension ?		:img:objcomp/capt/25/0166.png		diapo eso
+

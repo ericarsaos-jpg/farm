@@ -1,0 +1,24 @@
+
+#	‾ ⁰ ¹ ² ³ ⁴ ⁵ ⁶ ⁷ ⁸ ⁹ α β γ δ ε ζ η θ ι κ λ μ ν ξ ο π ρ ς σ τ φ χ ψ ω Γ Δ Θ Λ Ξ Π Σ Φ Ψ Ω ≃ ∈ ≡ ∃ ⎕
+#	𝔸 𝔹 ℂ 𝔻 𝔼 𝔽 𝔾 ℍ 𝕀 𝕁 𝕂 𝕃 𝕄 ℕ 𝕆 ℙ ℚ ℝ 𝕊 𝕋 𝕌 𝕍 𝕎 𝕏 𝕐 ℤ 𝕒 𝕓 𝕔 𝕕 𝕖 𝕗 𝕘 𝕙 𝕚 𝕛 𝕜 𝕝 𝕞 𝕟 𝕠 𝕡 𝕢 𝕣 𝕤 𝕥 𝕦 𝕧 𝕨 𝕩 𝕪 ⅀ ∏
+#	⊗ ⊙ ⊕ ∞ ⟨ ⟩ ⟪ ⟫ ⟦ ⟧ ❰ ❱ ❮ ❯ ⌈ ⌉ ⌊ ⌋ ⦇ ⦈ - – — ‐ ‚ „ “ ” ‘ ’
+#	†
+#	∇ ∂ ∂∂ ∫ ∙ 𝕩 𝕪
+#	∂𝕪/∂𝕩 ∂𝕩/∂𝕪 𝕩∙ 𝕪∙
+#	Α α Β β Γ γ Δ δ Ε ε Ζ ζ Η η Θ θ Ι ι Κ κ Λ λ Μ μ Ν ν Ξ ξ Ο ο Π π Ρ ρ Σ σ ς Τ τ Υ υ Φ φ Χ χ Ψ ψ Ω ω
+#
+#
+1.		La compacité		poly p6
+2.		Evolution stellaire : devenir des étoiles en fonction de leur masse		poly p6
+3.		Introduction aux phénomènes explosifs : novae, kilonovae, supernovae		poly p6
+4.		Populations d'objets compacts		poly p7
+5.		Naines blanches		poly p7
+6.		Etoiles à neutron et pulsars		poly p7
+7.		Trous noirs		poly p8
+8.		Accrétion sur un objet compact		poly p8
+9.		Ejections par un objet compact accrétant		poly p8
+10.		Phénomènes explosifs thermonucléaires liés à l'accrétion		poly p9
+11.		Supernovae gravitationnelles		poly p9
+12.		Le rayonnement cosmique : sources, accélération et propagation		poly p10
+13.		Sursauts gamma		poly p10
+14.		Coalescence d'un système binaire de deux objets compacts		poly p10

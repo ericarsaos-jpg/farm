@@ -1,0 +1,45 @@
+
+#	‾ ⁰ ¹ ² ³ ⁴ ⁵ ⁶ ⁷ ⁸ ⁹ α β γ δ ε ζ η θ ι κ λ μ ν ξ ο π ρ ς σ τ φ χ ψ ω Γ Δ Θ Λ Ξ Π Σ Φ Ψ Ω ≃ ∈ ≡ ∃ ⎕
+#	𝔸 𝔹 ℂ 𝔻 𝔼 𝔽 𝔾 ℍ 𝕀 𝕁 𝕂 𝕃 𝕄 ℕ 𝕆 ℙ ℚ ℝ 𝕊 𝕋 𝕌 𝕍 𝕎 𝕏 𝕐 ℤ 𝕒 𝕓 𝕔 𝕕 𝕖 𝕗 𝕘 𝕙 𝕚 𝕛 𝕜 𝕝 𝕞 𝕟 𝕠 𝕡 𝕢 𝕣 𝕤 𝕥 𝕦 𝕧 𝕨 𝕩 𝕪 ⅀ ∏
+#	⊗ ⊙ ⊕ ∞ ⟨ ⟩ ⟪ ⟫ ⟦ ⟧ ❰ ❱ ❮ ❯ ⌈ ⌉ ⌊ ⌋ ⦇ ⦈ - – — ‐ ‚ „ “ ” ‘ ’
+#	†
+#	∇ ∂ ∂∂ ∫ ∙ 𝕩 𝕪
+#	∂𝕪/∂𝕩 ∂𝕩/∂𝕪 𝕩∙ 𝕪∙
+#	Α α Β β Γ γ Δ δ Ε ε Ζ ζ Η η Θ θ Ι ι Κ κ Λ λ Μ μ Ν ν Ξ ξ Ο ο Π π Ρ ρ Σ σ ς Τ τ Υ υ Φ φ Χ χ Ψ ψ Ω ω
+#	invisible char >>>ㅤ<<<
+#
+COURS 2 EQUILIBRE THERMIQUE		lois de Krichhoff, Planck, Stefan¨¨Lois de Maxwell, Boltzmann, Saha¨¨Ecarts à l'équilibre		cours2 titre
+equilibre thermodynamique, fresque générale		collisions inélastiques, échange d'énergie¨¨ET global, paramètres intensif homogènes dans le système¨¨ET local, variations spatialles et temporelles lentes des paramètres		cours2 p2
+le corps noir est un		thermostat pour un gaz de photons¨¨eq entre matière et rayonnement¨¨opaque à toutes les fréquences		cours2 p3
+loi de Kirchhoff		pour deux enceintes de même température et de forme arbitraires, si les :I:_nu sont différents :ilE: une configuration avec transfert d'E, en contradiction avec le second principe de la ThD¨¨il est nécessaire que :B:_nu(T) = :I:_nu		cours2 p5
+dans un coprs noir, S_nu =		:eps:_nu/:kappa:_nu = :B:_nu(T)		cours2 p6
+Loi de Planck, nombre d'états accessibles à une fréquence donnée		dN = $c.2.c$ d!3!~k/:delta:!3!~k¨¨   = $c.2.c$ V/8/:pi: k²dk d:Omega:¨¨   = ...¨¨   = 2V :nu:²/c!3! d:nu: d:Omega:		cours2 p8
+densité d'état :rho:(:nu:) =		dN/V/d:nu:/d:Omega: = $c.2.c$ :nu:²/c!3!		cours2 p9
+l'énergie moyenne par état vaut		E[E] = :Sigma:(n=0, :infty:)[E£.n.£ exp$;-:beta; E£.n.£;$]/:Sigma:(n=0, :infty:)[exp$;-:beta; E£.n.£;$]¨¨     = ...¨¨     = h:nu:/(exp$;:beta: h :nu:;$ - 1)		cours2 p9
+densité volumqiue de photons, Intensité spécifique (pour dériver :B:_nu(T))		N_nu = :rho:(:nu:) n_nu	où n_nu = E[E]/h/:nu:¨¨:I:_nu = N_nu h :nu: c		cours2 p10
+explicite, :B:_nu(T) =		$c.2.c$ h :nu:!3!/c!2! 1/(exp$;:beta: h :nu:;$ - 1)		cours2 p11
+courbes de Planck	effet quand la température augmente ?	aire sous la courbe, fréquence du max		en toute fréquence, la courbe est au dessus pour une température plus élevée, le maximum est à une fréquence plus élevée		cours2 p14
+Loi de Wienn		maximum de la fonction de Planck est proportiennelle à la température¨¨revient à résoudre (pour la fréquence) :66:[x!3!/(exp$;x;$ - 1)] = 1 ==> une seule solution¨¨:nu:£.max.£/T = 5.88 10!1!!0! Hz/K¨¨:lambda:£.max.£ T = 2.88 10!-!!3! K.m		cours2 p17
+revoir cours2 p19 car subtilité		:img:rayonnement/capt/26/0988.png		cours2 p19
+flux total d'un corps noir		F = :int:(0, :infty:)[F+_nu d:nu:]¨¨  = :pi: :int:(0, :infty:)[:B:_nu(T) d:nu:]¨¨  = ...¨¨  = :sigma: T!4!	avec :sigma: la constante de Stefan		cours2 p21
+corps noir, densité d'énergie		u = :int:(0, :infty:)[u_nu d:nu:]¨¨  = ...¨¨  = 4 :sigma:/c T!4!		cours2 p22
+corps noir, pression de radiation		p = :int:(0, :infty:)[p_nu d:nu:]¨¨  = ...¨¨  = 4 :sigma:/3/c T!4!		cours2 p22
+corps noir, entropie, différentielle		dS = V/T du/dT dT + 4u/3/T dV		cours2 p23
+corps noir, énergie intensive¨¨$y.==>.y$ intégrée sur toutes les fréquences		u = a T!4!¨¨a = 4:sigma:/c		cours2 p24
+constante de Stefan, [:sigma:] =		::M:: ::T::!-!!3! ::K::!-!!4!¨¨W.m!-!!2!.K!-!!4!		cours2 p21
+corps noir, entropie		S = 16:sigma:/3/c V T!3!		cours2 p25
+loi de Rayleigh-Jeans sur la fonction de Planck		limite des basses fréquences		cours2 p26
+loi de Wien sur la fonction de Planck		limite des hautes fréquences		cours2 p27
+température de brillance, radiative, effective		:I:_nu = :B:_nu(T£.b.£)¨¨J_nu = :B:_nu(T£.r.£)	==>	T£.r.£ = T£.b.£ si isotrope¨¨F = :sigma: T£.eff.£!4!		cours2 p30
+température des grains interstellaires		à l'équilibre	4:pi: :int::kappa:_nu J_nu d:nu: = 4:pi: :int: :B:_nu(T£.d.£) d:nu:¨¨             	£.absoption.£	£.émission.£¨¨voir aussi efficacité d'absorption		cours2 63
+objet plantétaire, principe de base		P£.r.£ = P£.e.£		cours2 p42
+objet planétaire, effet de serre		on introduit une approximation semi-isotrope		cours2 p46
+loi de maxwell, vitesses caractéritiques¨¨$y.==>.y$ un ODG 'rond' à avoir en tête		hydrogène à 100K --> 1 km/s (!)		cours2 p50
+loi de boltzmann, distribution des population		         n£.j,ET.£   g£.j.£     $;  E£.j.£ - E£.i.£;$¨¨à l'ET   :dash::dash::dash::dash:  = :dash:  exp $;- :dash::dash::dash::dash::dash::dash: ;$¨¨         n£.i,ET.£   g£.i.£     $;    kT   ;$¨¨¨¨            n£.j.£   g£.j.£     $;  E£.j.£ - E£.i.£;$¨¨hors ET     :dash:  = :dash:  exp $;- :dash::dash::dash::dash::dash::dash: ;$¨¨            n£.i.£   g£.i.£     $;    kT£.x.£  ;$		cours2p51
+loi de Saha, valable à l'ETL¨¨$y.==>.y$ expliquer avec des mot		donne le rapport des populations entre l'ion r+1 fois ionisé et l'ion r fois ionisé en fonction¨¨du rapport des fonctions de partition¨¨de la densité électronique¨¨et de la température		cours2 p54
+loi de Saha, applications		gaz d'hydrogène¨¨plasma primordial		cours2 p55
+loi de Saha, équation, avec suppositioons pour gaz d'hydrogène		conservation de la matière : n = n£.0.£ + n£.1.£¨¨neutralité éléctronique : n£.e.£ = n£.1.£¨¨degré d'ionisation y = n£.1.£/n¨¨y!2!/(y - 1) $;:alpha:;$ T!3!/!2! n!-!!1! exp $;-:chi:£...£/T);$		cours2 p56
+intérieur stellaire		caractérisé par une grande épaisseur optique ==> la fonction source tend vers la fonction de Planck : S_nu --> :B:_nu(T) ==> les photons diffusent selon une marche aléatoire		cours2 p59
+flux sortant des étoiles		l'anisotropie, même très faible, est nécessaire pour un flux sortant		cours2 p61
+opacités moyennes de Rosseland, de Planck		pour les étoiles ?¨¨pour les grains interstellaires		couurs 2 p62
+équation fondamentale de la physique stellaire		L = -64:pi::sigma:/3/:kappa:£.R.£ r² T!3! dT/dr	où :kappa:£.R.£ est l'opacité moyenne de Rosseland		cours2 p63

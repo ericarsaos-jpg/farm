@@ -1,0 +1,38 @@
+
+#	‾ ⁰ ¹ ² ³ ⁴ ⁵ ⁶ ⁷ ⁸ ⁹ α β γ δ ε ζ η θ ι κ λ μ ν ξ ο π ρ ς σ τ φ χ ψ ω Γ Δ Θ Λ Ξ Π Σ Φ Ψ Ω ≃ ∈ ≡ ∃ ⎕
+#	𝔸 𝔹 ℂ 𝔻 𝔼 𝔽 𝔾 ℍ 𝕀 𝕁 𝕂 𝕃 𝕄 ℕ 𝕆 ℙ ℚ ℝ 𝕊 𝕋 𝕌 𝕍 𝕎 𝕏 𝕐 ℤ 𝕒 𝕓 𝕔 𝕕 𝕖 𝕗 𝕘 𝕙 𝕚 𝕛 𝕜 𝕝 𝕞 𝕟 𝕠 𝕡 𝕢 𝕣 𝕤 𝕥 𝕦 𝕧 𝕨 𝕩 𝕪 ⅀ ∏
+#	⊗ ⊙ ⊕ ∞ ⟨ ⟩ ⟪ ⟫ ⟦ ⟧ ❰ ❱ ❮ ❯ ⌈ ⌉ ⌊ ⌋ ⦇ ⦈ - – — ‐ ‚ „ “ ” ‘ ’
+#	†
+#	∇ ∂ ∂∂ ∫ ∙ 𝕩 𝕪
+#	∂𝕪/∂𝕩 ∂𝕩/∂𝕪 𝕩∙ 𝕪∙
+#	Α α Β β Γ γ Δ δ Ε ε Ζ ζ Η η Θ θ Ι ι Κ κ Λ λ Μ μ Ν ν Ξ ξ Ο ο Π π Ρ ρ Σ σ ς Τ τ Υ υ Φ φ Χ χ Ψ ψ Ω ω
+#
+#
+quel lien faire entre luminosité d'accrétion et luminosité d'Eddington ?		:img:objcomp/capt/26/0692.png		poly p157
+comment estimer le domaine spectral de l'énergie libérée par accrétion ? (T£.épais.£)		:img:objcomp/capt/26/0694.png		poly p157
+comment estimer le domaine spectral de l'énergie libérée par accrétion ? (T£.mince.£)		:img:objcomp/capt/26/0695.png		poly p157
+écrire une relation de contrainte entre k.T£.épais.£ et k.T£.mince.£		:img:objcomp/capt/26/0696.png		poly p157
+population d'objets compacts accrétants¨¨variables cataclysmiques		:img:objcomp/capt/26/0697.png		poly p158
+population d'objets compacts accrétants¨¨binaires X		:img:objcomp/capt/26/0698.png		poly p158
+population d'objets compacts accrétants¨¨AGN		:img:objcomp/capt/26/0699.png		poly p158
+point critique, rayon critique		:img:objcomp/capt/26/0700.png		poly p161
+equation de bernouilli permet de simplifier les équartions d'accrétion		:img:objcomp/capt/26/0701.png		poly p161
+figure, les six familles de solution d'un écoulement sphérique stationnaire pour :gamma: = 4/3		:img:objcomp/capt/26/0702.png		poly p162
+flux de masse accrété, m:dot: =		:img:objcomp/capt/26/0703.png		poly p163
+rayon d'accrétion		:img:objcomp/capt/26/0704.png		poly p163
+que dire du problème de roche ?¨¨si nous nous plaçons dans le référentiel en corotation avec le mouvement orbital (vitesse angulaire :Omega: = 2:pi:/T, vecteur rotation :Omega: ~u£.z.£ où ~u£.z.£ est un...		:img:objcomp/capt/26/0706.png		poly p166
+figure, rayons caractéritiques du problème de Roche		:img:objcomp/capt/26/0707.png		poly p166
+figure, le potentiel de Roche au voisinage du point de Lagrange L1		:img:objcomp/capt/26/0708.png		poly p167
+figure, le flot de mantière au passage du point de Lagrange L1		:img:objcomp/capt/26/0709.png		poly p167
+trajectoire dans le lobe de roche de l'objet compact¨¨le flot est ... et on peut faire une approximation ...		:img:objcomp/capt/26/0710.png		poly p167
+rayon de circularisation dans le lobe de Roche de l'objet compact		:img:objcomp/capt/26/0711.png		poly p168
+figure, le flot de matière après le passage au point de Lagrange L1		:img:objcomp/capt/26/0712.png		poly p168
+
+si un SMBH n'est pas un AGN alors il est		quiescent		notes 13/01
+pour un gaz parfait, la vitesse du son ne dépent que de la		température		notes 13/01
+calcul approché du rayon d'accrétion		GM/R£.acc.£ ~ 1/2 c£.s, :infty:.£²¨¨R£.acc.£ = ...		notes 13/01
+première approximation de m:dot:, accrétion		m:dot: = 4:pi: R£.acc.£² :rho: c£.s, :infty:.£¨¨   = 4:pi: (2GM)² :rho: /c£.s!3!.£		notes 13/01
+
+deux masses¨¨q =¨¨M =¨¨q/(1 + q) =¨¨1/(1 + q) =		.		notes 13/01
+Kepler : T²/a!3! = 4:pi: /G /M		.		notes 13/01
+le L1 d'un système binaire est		un point selle		notes 13/01

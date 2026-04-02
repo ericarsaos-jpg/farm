@@ -1,0 +1,61 @@
+
+#	‾ ⁰ ¹ ² ³ ⁴ ⁵ ⁶ ⁷ ⁸ ⁹ α β γ δ ε ζ η θ ι κ λ μ ν ξ ο π ρ ς σ τ φ χ ψ ω Γ Δ Θ Λ Ξ Π Σ Φ Ψ Ω ≃ ∈ ≡ ∃ ⎕
+#	𝔸 𝔹 ℂ 𝔻 𝔼 𝔽 𝔾 ℍ 𝕀 𝕁 𝕂 𝕃 𝕄 ℕ 𝕆 ℙ ℚ ℝ 𝕊 𝕋 𝕌 𝕍 𝕎 𝕏 𝕐 ℤ 𝕒 𝕓 𝕔 𝕕 𝕖 𝕗 𝕘 𝕙 𝕚 𝕛 𝕜 𝕝 𝕞 𝕟 𝕠 𝕡 𝕢 𝕣 𝕤 𝕥 𝕦 𝕧 𝕨 𝕩 𝕪 ⅀ ∏
+#	⊗ ⊙ ⊕ ∞ ⟨ ⟩ ⟪ ⟫ ⟦ ⟧ ❰ ❱ ❮ ❯ ⌈ ⌉ ⌊ ⌋ ⦇ ⦈ - – — ‐ ‚ „ “ ” ‘ ’
+#	†
+#	∇ ∂ ∂∂ ∫ :dot: 𝕩 𝕪
+#	∂𝕪/∂𝕩 ∂𝕩/∂𝕪 𝕩:dot: 𝕪:dot:
+#	Α α Β β Γ γ Δ δ Ε ε Ζ ζ Η η Θ θ Ι ι Κ κ Λ λ Μ μ Ν ν Ξ ξ Ο ο Π π Ρ ρ Σ σ ς Τ τ Υ υ Φ φ Χ χ Ψ ψ Ω ω
+#
+#
+géodésiques radiales des photons dans l'ET d'un Sch BH, figure		:img:objcomp/capt/26/0567.png		poly chap7 p136
+géodésiques dans l'ET de Sch : dérivées partielles du Lagrangien, table		:img:objcomp/capt/26/0568.png		poly chap7 p138
+chute libre d'une particule matérielle vers un Sch BH, figure		:img:objcomp/capt/26/0569.png		poly chap7 p140
+effondrement gravitationnel : le modèle d'Oppenheiler et Snyder, figure		:img:objcomp/capt/26/0570.png		poly chap7 p141
+potentiel effectif V(r) d'une particule de masse m > 0 dans l'ET du Sch BH pour différentes valeurs de son moment cinétique, figure		:img:objcomp/capt/26/0571.png		poly chap7 p142
+quelques trajectoires de particules matérielles autour d'un trou noir sans rotation, figure¨¨moment cinétique faible		:img:objcomp/capt/26/0572.png		poly chap7 p143
+quelques trajectoires de particules matérielles autour d'un trou noir sans rotation, figure¨¨moment cinétique intermédiaire		:img:objcomp/capt/26/0573.png		poly chap7 p143
+quelques trajectoires de particules matérielles autour d'un trou noir sans rotation, figure¨¨moment cinétique élevé		:img:objcomp/capt/26/0575.png		poly chap7 p143
+potentiel effectif d'un photon dans l'ET d'un Sch BH, figure		:img:objcomp/capt/26/0576.png		poly chap7 p145
+trajectoires des photons autour du trou noir sans rotation, figure		:img:objcomp/capt/26/0577.png		poly chap7 p145
+capture des photons par un trou noir sans rotation, figure		:img:objcomp/capt/26/0578.png		poly chap7 p146
+ergosphère d'un trou noir de Kerr, figure		:img:objcomp/capt/26/0579.png		poly chap7 p148
+masse de l'objet compact dans un échantillon de binaires X, figure		:img:objcomp/capt/26/0580.png		poly chap7 p150
+luminosité des binaires X en quiescence en fonction de leur période orbitale, figure		:img:objcomp/capt/26/0581.png		poly chap7 p151
+observation du mouvement d'un point chaud au voisinage immédiat du trou noir SgrA* par GRAVITY, figure		:img:objcomp/capt/26/0582.png		poly chap7 p152
+observation du trou noir central de M87 (M87*) par l'Event Horizon Telescope		:img:objcomp/capt/26/0583.png		poly chap7 p153
+
+dans le modèle simplifié du pulsar, l'hypothèse centrale est		E£.rot.£:dot: = - E£.em.£:dot:		notes 6/01 p3
+E£.rot.£ =		1/2 I :Omega:²		notes 6/01 p3
+E£.rot.£:dot: =		  I :Omega: :Omega::dot:¨¨= - I (2:pi:)² P:dot:/P!3!		notes 6/01 p3
+E£.mag.£ =		:int::int::int:[B² /2 /µ£.0.£ dV]		notes 6/01 p6
+le diagramme PP:dot: est		aux NS ce que le diagramme HR est aux étoiles		notes 6/01 p6
+cylindre de lumière, relation		R:Omega: = c		notes 6/01 p6
+comment obtenir la limite de la calotte polaire du pulsar ?		.		notes 6/01 p6
+candidats trou noir est l'expression		rigoureuse		notes 6/01 p7
+pour un Sch BH, il y a ... paramètre(s) :		1¨¨la masse		notes 6/01 p7
+quick math, rayon de Sch, R£.S.£ =		2GM /c²		notes 6/01 p7
+le dt dans la métrique de Sch est		le temps mesuré par l'observateur à l':infty:, là où la métrique se réduit à une minkowskienne		notes 6/01 p7
+1 + z = (4 réponses)		= :lambda:£.obs.£/:lambda:£.0.£¨¨= :nu:£.0.£/:nu:£.em.£¨¨= dt/d:tau:¨¨= :Delta:T£.obs.£/:Delta:T£.0.£		notes 6/01 p7
+si :Ksi: << 1, que peut-on dire de z ?		z ~ :Ksi:		notes 6/01 p7
+en terme de singularité pour un Sch BH, que peut-on dire pour r = R£.S.£ et r = 0		singularité de coordonnée¨¨¨vraie singularité		notes 6/01 p8
+pour des photons, ds² =		0		notes 6/01 p8
+horizon des évènements, autre expression		horizon causal		notes 6/01 p9
+expression générale, l =		r² d:phi:/dt		notes 6/01 p9
+en sphérique, si d:theta: = 0, comment décomposer 1/2 v² ?		1/2 v² = 1/2 (dr/dt)² + 1/2 l²/r²		notes 6/01 p9
+pour une orbite circulaire, l£.K.£ =		sqrt(GMR)		notes 6/01 p9
+lestrajectoires sur des potentiels en 1/r^n, pour n > ... sont ...		2¨¨ouvertes		notes 6/01 p9
+dernier rayon marginalement stable, solution pour ..., valeur ...		l/R£.S.£ 1/c = sqrt(3)¨¨R = sqrt(3) R£.S.£		notes 6/01 p9
+que penser des forces non inertielles dans un référentiel non inertiel ?		force centrifure¨¨force de coriolis¨¨...?		notes 6/01 p10
+
+limite statique du trou noir Kerr (aussi nommée ...)		:img:objcomp/capt/26/0687.png		poly p148
+comportement de l'espace-temps dans l'ergosphère		:img:objcomp/capt/26/0688.png		poly p148
+rayonnement de corps noir d'un trou noir		:img:objcomp/capt/26/0689.png		poly p149
+mise en évidence d'un horizon de trou noir		:img:objcomp/capt/26/0690.png		poly p151
+trou noir de Kerr --¨¨R£.g.£ =		:img:objcomp/capt/26/0691.png		poly p147
+trou noir de Kerr --¨¨a = ...		:img:objcomp/capt/26/0691.png		poly p147
+trou noir de Kerr --¨¨il est ...¨¨à symmétrie ... car ...¨¨Pour |J| > 0, les termes...		:img:objcomp/capt/26/0691.png		poly p147
+
+silhouette des BH¨¨b£.c.£ = ...¨¨R£.circ.£ = ...		3/2 sqrt(3) R£.S.£¨¨3/2 R£.S.£		notes 13/01
+Kerr rajoute le		moment cinétique		notes 13/01
+dans l'ergosphère, les termes ... et ... sont ...		a, d:phi:, sont de même signe¨¨donc on tourne dans le même sens que le trou noir		notes 13/01

@@ -1,0 +1,20 @@
+#
+#	‾ ⁰ ¹ ² ³ ⁴ ⁵ ⁶ ⁷ ⁸ ⁹ α β γ δ ε ζ η :Theta: ι κ λ μ ν ξ ο π ρ ς σ τ :phi: χ ψ ω Γ Δ :Theta: Λ Ξ Π Σ :phi: Ψ Ω ≃ ∈ ≡ ∃ ⎕
+#	𝔸 𝔹 ℂ 𝔻 𝔼 𝔽 𝔾 ℍ 𝕀 :J: 𝕂 :L: 𝕄 ℕ 𝕆 ℙ ℚ :R: 𝕊 𝕋 𝕌 𝕍 𝕎 𝕏 𝕐 ℤ 𝕒 𝕓 𝕔 𝕕 𝕖 𝕗 𝕘 𝕙 𝕚 𝕛 𝕜 𝕝 𝕞 𝕟 𝕠 :p: :q: 𝕣 𝕤 𝕥 𝕦 𝕧 𝕨 :x: 𝕪 ⅀ ∏
+#	⊗ ⊙ ⊕ ∞ ⟨ ⟩ ⟪ ⟫ ⟦ ⟧ ❰ ❱ ❮ ❯ ⌈ ⌉ ⌊ ⌋ ⦇ ⦈ - – — ‐ ‚ „ “ ” ‘ ’
+#	†
+#	∇ :66: :66::66: ∫ ∙ :x: 𝕪
+#	:66:𝕪/:66::x: :66::x:/:66:𝕪 :x:∙ 𝕪∙
+#
+#
+#
+X_H(:x:) est		le champs de vecteur d'un système Hamiltonien, = :J::del:_:x:H		notes3 p1
+flot : :x:_t =		:phi:^F_t(:x:_0), exemple : H(~I, ~:Theta:) = ~w.~I ==> :phi:^H_t : (~I, ~:Theta:) |-> (~I, ~:Theta: + ~w.t)		notes3 p2
+(d/dt)[:phi:^H_t(:x:)] =		X_H[:phi:^H_t(:x:)]		notes3 p3
+X_H = :J:.:66:H/:66::x: :: DX_H =		:J:.S où S matrice Hessienne de H : Sij = :66:2H/:66:xi:66:xj :: S est symétrique		notes3 p6
+M:dot: =		DX_H.M		notes3 p5
+le flot est une application		symplectique		notes3 p7
+dérivée de :L:ie est		la dérivée le long du flot de f def: :L:_f[g] def= {f, g}		notes3 p7
+(d/dt)[f(:p:, :q:, t)] =		{H, f} + :66:f/:66:t ==> df/dt = :L:_H[f] + :66:f/:66:t		notes3 p8
+un developpement de Taylor nous donne que f(:phi:^H_t(:x:)) =		e^{t.:L:_H}[f](:x:) :: indice (dn/dtn)[f(:phi:^H_t(:x:)] = ...		notes3 p9
+

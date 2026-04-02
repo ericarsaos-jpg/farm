@@ -1,0 +1,29 @@
+
+#	‾ ⁰ ¹ ² ³ ⁴ ⁵ ⁶ ⁷ ⁸ ⁹ α β γ δ ε ζ η θ ι κ λ μ ν ξ ο π ρ ς σ τ φ χ ψ ω Γ Δ Θ Λ Ξ Π Σ Φ Ψ Ω ≃ ∈ ≡ ∃ ⎕
+#	𝔸 𝔹 ℂ 𝔻 𝔼 𝔽 𝔾 ℍ 𝕀 𝕁 𝕂 𝕃 𝕄 ℕ 𝕆 ℙ ℚ ℝ 𝕊 𝕋 𝕌 𝕍 𝕎 𝕏 𝕐 ℤ 𝕒 𝕓 𝕔 𝕕 𝕖 𝕗 𝕘 𝕙 𝕚 𝕛 𝕜 𝕝 𝕞 𝕟 𝕠 𝕡 𝕢 𝕣 𝕤 𝕥 𝕦 𝕧 𝕨 𝕩 𝕪 ⅀ ∏
+#	⊗ ⊙ ⊕ ∞ ⟨ ⟩ ⟪ ⟫ ⟦ ⟧ ❰ ❱ ❮ ❯ ⌈ ⌉ ⌊ ⌋ ⦇ ⦈ - – — ‐ ‚ „ “ ” ‘ ’
+#	†
+#	∇ ∂ ∂∂ ∫ ∙ 𝕩 𝕪
+#	∂𝕪/∂𝕩 ∂𝕩/∂𝕪 𝕩∙ 𝕪∙
+#	Α α Β β Γ γ Δ δ Ε ε Ζ ζ Η η Θ θ Ι ι Κ κ Λ λ Μ μ Ν ν Ξ ξ Ο ο Π π Ρ ρ Σ σ ς Τ τ Υ υ Φ φ Χ χ Ψ ψ Ω ω
+#
+#
+cody¨¨figure, A 2D 13C contour plot of Murchison IOM obtained via the MAT experiment...		:img:astrochimie/capt/26/0880.png		cody p2
+cody¨¨figure, extracted chemical shielding powder pattern spectra obtained via the MAT experiemnt.		:img:astrochimie/capt/26/0881.png		cody p3
+cody¨¨figure, schematic representation of reactions that lead from formaldehyde to formaldehyde polymer		:img:astrochimie/capt/26/0882.png		cody p3
+cody¨¨figure, 13C CPMAS NMR of the as synthesized formose polymer (F50)...		:img:astrochimie/capt/26/0883.png		cody p4
+cody¨¨figure, C-XANES spectra of organic matter from IOM from Murchison		:img:astrochimie/capt/26/0884.png		cody p5
+cody¨¨figure, SEM images of typical organic micro- and nanospherules that spontaneously form during the formose reaction in an aqueous medium		:img:astrochimie/capt/26/0885.png		cody p5
+cody¨¨abstract¨¨Multidimensional solid-state NMR spectroscopy is used to refine the identification and abundance determinantion of...		:img:astrochimie/capt/26/0886.png		cody p1
+cody¨¨the predominant form of organic matter in primitive solar system bodies [e.g. ...] exists as a $i;refractory;i$ solid phase.		:img:astrochimie/capt/26/0887.png		cody p1
+cody¨¨In this paper we apply advanced 13C solid-state NMR and carbon (1s) X-ray absorption near edge structure...		:img:astrochimie/capt/26/0888.png		cody p2
+cody¨¨IOM :def:		:img:astrochimie/capt/26/0889.png		cody p1
+cody¨¨-- Results and Discussion¨¨¤¤¤¤Refining the Molecular Structure of Primitive IOM		:img:astrochimie/capt/26/0890.png		cody p2
+cody¨¨-- Comparison of Formaldehyde-Derived Polymer with Chondritic IOM		:img:astrochimie/capt/26/0891.png		cody p3
+cody¨¨-- Comparison of Organic Solids from Comet...		:img:astrochimie/capt/26/0892.png		cody p3
+cody¨¨-- Formation of Microshperules		:img:astrochimie/capt/26/0893.png		cody p5
+cody¨¨-- Conclusions		:img:astrochimie/capt/26/0894.png		cody p6
+cody¨¨-- Materials and Methods		:img:astrochimie/capt/26/0895.png		cody p6
+cody¨¨what remains to be determined?		:img:astrochimie/capt/26/0896.png		cody p6
+cody¨¨where is consensus absent?		:img:astrochimie/capt/26/0897.png		cody p1
+cody¨¨PAHs		polycylic aromatic hydrocarbons		cody p1

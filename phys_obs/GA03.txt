@@ -1,0 +1,64 @@
+#
+#	‾ ⁰ ¹ ² ³ ⁴ ⁵ ⁶ ⁷ ⁸ ⁹ α β γ δ ε ζ η θ ι κ λ μ ν ξ ο π ρ ς σ τ φ χ ψ ω Γ Δ Θ Λ Ξ Π Σ Φ Ψ Ω ≃ ∈ ≡ ∃ ⎕
+#	𝔸 𝔹 ℂ 𝔻 𝔼 𝔽 𝔾 ℍ 𝕀 𝕁 𝕂 𝕃 𝕄 ℕ 𝕆 ℙ ℚ ℝ 𝕊 𝕋 𝕌 𝕍 𝕎 𝕏 𝕐 ℤ 𝕒 𝕓 𝕔 𝕕 𝕖 𝕗 𝕘 𝕙 𝕚 𝕛 𝕜 𝕝 𝕞 𝕟 𝕠 𝕡 𝕢 𝕣 𝕤 𝕥 𝕦 𝕧 𝕨 𝕩 𝕪 ⅀ ∏
+#	⊗ ⊙ ⊕ ∞ ⟨ ⟩ ⟪ ⟫ ⟦ ⟧ ❰ ❱ ❮ ❯ ⌈ ⌉ ⌊ ⌋ ⦇ ⦈ - – — ‐ ‚ „ “ ” ‘ ’
+#	†
+#	∇ ∂ ∂∂ ∫ ∙ 𝕩 𝕪
+#	∂𝕪/∂𝕩 ∂𝕩/∂𝕪 𝕩∙ 𝕪∙
+#	Α α Β β Γ γ Δ δ Ε ε Ζ ζ Η η Θ θ Ι ι Κ κ Λ λ Μ μ Ν ν Ξ ξ Ο ο Π π Ρ ρ Σ σ ς Τ τ Υ υ Φ φ Χ χ Ψ ψ Ω ω
+#
+#
+SCOA hors axe		:img:_capture/25/0111.png		coursG3 p4
+LGS		Laser Guide Star		coursG3 p6
+1 étoile naturelle est		toujours mieux qu'une LGS		coursG3 p6
+LTAO		Laser Tomography Adaptive Optics		coursG3 p8
+LTAO, principe		plusieurs LGS ou NGS, chacune associée à un analyseur de surface d'onde¨¨tomographie : reconstruction 3D de la turbulence¨¨1 seul mirroir déformable		coursG3 p8
+LTAO, schéma		:img:_capture/25/0112.png		coursG3 p8
+GLAO		Ground Layer Adaptive Otpics		coursG3 p10
+GLAO, force		angle large, amélioration du seeing d'un facteur 2-3 dans tout le champ, un seul miroir		coursG3 p10
+GLAO, schéma		:img:_capture/25/0113.png		coursG3 p10
+MCAO		Multi-conjugated Adaptive Optics		coursG3 p12
+MCAO, différence avec SCAO		correction de la phase à plusieurs altitude ==> plusieurs miroirs déformables¨¨mais même correction que SCAO dans tout le champ		coursG3 p12
+MCAO, schéma		:img:_capture/25/0114.png		coursG3 p12
+DM		Deformable Mirror		coursG3 p12
+MOAO, schéma		:img:_capture/25/0115.png		coursG3 p15
+MOAO		Multi-Object Adaptive Optics¨¨correction de la phase dans quelques directions¨¨1 DM par direction d'intérêt¨¨==> même correction que SCAO dans quelques directions		coursG p15
+comparaison MOAO, SCAO, GLAO		:img:_capture/25/0116.png		coursG3 p19
+objectif de l'imagerie haute dynamique		faire image d'objets ténus à côté d'objets très brillants¨¨spération fraction de seconde d'angle¨¨rapport de luminosité : 10!4! à 10!1!!0!		coursG3 p21
+citer des exemple de cas d'utilisation de l'imagerie haute dynamique		:img:_capture/25/0117.png		coursG3 p22
+idée du coronographe		créer une éclipse artificielle		coursG3 p24
+principe d'un coronographe stellaire		:img:_capture/25/0118.png		coursG3 p29
+questions à poser en mise d'un coronographe stellaire		quelle apodisation ?¨¨quel masque en plan focal ?¨¨quel diaphragme de Lyot ?		coursG3 p31
+coronographe étoile seule, éq		:img:_capture/25/0119.png		coursG3 p36
+coronographe étoile et planète, éq		:img:_capture/25/0120.png		coursG3 p36
+combien de coronographe existe-t-il ?		des dizaines		coursG3 p41
+le coronographe n'aime pas		les aberrations optiques		coursG3 p46
+coronographe si atmosphère		:img:_capture/25/0121.png		coursG3 p48
+imagerie différentielle		on peut extraire ce qui nous intéresse dans une image brute en soustrayant une image similaire qui n'a pas cette caractéritique d'intérêt¨¨ex : IM1 une planète autour d'une étoile¨¨     IM2 une étoile sans planète¨¨     IM1 - IM2 = image de la planète		coursG3 p50
+ADI		Angular Differential Imagery		coursG3 p54
+ADI, schéma		:img:_capture/25/0122.png		coursG3 p54
+RDI		imagerie différentielle de référence		coursG3 p52
+SDI		imagerie différentielle spectrale		coursG3 p56
+PDI		imagerie différentielle de polarisation¨¨si lumière du compagnon partiellement polarisée et lumière de l'étoile non polarisée¨¨==> limitation, hypothèse sur la polarisation de la lumière planétaire		coursG3 p58
+CDI		imagerie différentielle de cohérence¨¨la lumière du compagnon et de l'étoile sont incohérentes		coursG3 p60
+CDI pros and cons		+ permet de sonder très proche de l'étoile en théorie¨¨- besoin de développements ou d'une meileure optique adaptative		coursg3 p61
+comparaison raw, RDI, ADI, PDI		:img:_capture/25/0123.png		coursG3 p62
+limites de l'imagerie différentielle		les biais !¨¨gain de contratse de 100 au mieux		coursG3 p62
+contraste pour le coronographe		:img:_capture/25/0124.png		coursG3 p40
+correction dark hole		:img:_capture/25/0125.png		coursG3 p71
+exemple du dark hole + RDI sur HR 4796		:img:_capture/25/0126.png		coursG3 p75
+conclusion dark hole		:img:_capture/25/0127.png		coursG3 p79
+tableau récap SCAO et OA multi-conjuguées		:img:_capture/25/0128.png		coursG3 p80
+
+k£.B.£ = _.381 10!-!!2!!3! kg m!2! s!-!!2! K!-!!1!		1		fondamentaux
+k£.B.£ = 1._81 10!-!!2!!3! kg m!2! s!-!!2! K!-!!1!		3		fondamentaux
+k£.B.£ = 1.3_1 10!-!!2!!3! kg m!2! s!-!!2! K!-!!1!		8		fondamentaux
+k£.B.£ = 1.38_ 10!-!!2!!3! kg m!2! s!-!!2! K!-!!1!		1		fondamentaux
+k£.B.£ = 1.__1 10!-!!2!!3! kg m!2! s!-!!2! K!-!!1!		38		fondamentaux
+k£.B.£ = 1.3__ 10!-!!2!!3! kg m!2! s!-!!2! K!-!!1!		81		fondamentaux
+k£.B.£ = _._81 10!-!!2!!3! kg m!2! s!-!!2! K!-!!1!		1.3		fondamentaux
+k£.B.£ = 1.381 10!-!_!3! kg m!2! s!-!!2! K!-!!1!		!2!		fondamentaux
+k£.B.£ = 1.381 10!-!!2!_ kg m!2! s!-!!2! K!-!!1!		!3!		fondamentaux
+k£.B.£ = 1.381 10_ kg m!2! s!-!!2! K!-!!1!		!-!!2!!3!		fondamentaux
+k£.B.£ = 1.___ 10!-!!2!!3! kg m!2! s!-!!2! K!-!!1!		381		fondamentaux
+k£.B.£ = _.___ 10!-!!2!!3! kg m!2! s!-!!2! K!-!!1!		1.381		fondamentaux

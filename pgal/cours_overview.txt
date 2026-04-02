@@ -1,0 +1,19 @@
+
+#	‾ ⁰ ¹ ² ³ ⁴ ⁵ ⁶ ⁷ ⁸ ⁹ α β γ δ ε ζ η θ ι κ λ μ ν ξ ο π ρ ς σ τ φ χ ψ ω Γ Δ Θ Λ Ξ Π Σ Φ Ψ Ω ≃ ∈ ≡ ∃ ⎕
+#	𝔸 𝔹 ℂ 𝔻 𝔼 𝔽 𝔾 ℍ 𝕀 𝕁 𝕂 𝕃 𝕄 ℕ 𝕆 ℙ ℚ ℝ 𝕊 𝕋 𝕌 𝕍 𝕎 𝕏 𝕐 ℤ 𝕒 𝕓 𝕔 𝕕 𝕖 𝕗 𝕘 𝕙 𝕚 𝕛 𝕜 𝕝 𝕞 𝕟 𝕠 𝕡 𝕢 𝕣 𝕤 𝕥 𝕦 𝕧 𝕨 𝕩 𝕪 ⅀ ∏
+#	⊗ ⊙ ⊕ ∞ ⟨ ⟩ ⟪ ⟫ ⟦ ⟧ ❰ ❱ ❮ ❯ ⌈ ⌉ ⌊ ⌋ ⦇ ⦈ - – — ‐ ‚ „ “ ” ‘ ’
+#	†
+#	∇ ∂ ∂∂ ∫ ∙ 𝕩 𝕪
+#	∂𝕪/∂𝕩 ∂𝕩/∂𝕪 𝕩∙ 𝕪∙
+#	Α α Β β Γ γ Δ δ Ε ε Ζ ζ Η η Θ θ Ι ι Κ κ Λ λ Μ μ Ν ν Ξ ξ Ο ο Π π Ρ ρ Σ σ ς Τ τ Υ υ Φ φ Χ χ Ψ ψ Ω ω
+#
+#
+Partie I.1		La Galaxie et le Groupe Local¨¨¤¤Introduction au cours¨¨¤¤Le disque mince et épais de la Voie Lactée¨¨¤¤Processus de formation et d'évolution¨¨¤¤accrétion de satellites/évolution séculaire¨¨¤¤évolution chimique¨¨¤¤courbe de rotation et matière noire		moodle
+Partie I.2		La Galaxie et le Groupe Local¨¨¤¤La barre et le bulbe dans les kiloparsecs internes¨¨¤¤Processus de formation et d'évolution¨¨¤¤Propriétés morpho-cinématiques¨¨¤¤Du bulbe au halo¨¨¤¤Les amas globulaires		moodle
+Partie I.3		La Galaxie et le Groupe Local¨¨¤¤Le halo stellaire de la Voie Lactée¨¨¤¤Courants stellaires¨¨¤¤Processus de formation et d'évolution¨¨¤¤Réchauffement cinématique du disque, étoiles accrétées, leur distribution et cinématique¨¨¤¤Collapse monolithique		moodle
+Partie I.4		La Galaxie et le Groupe Local¨¨¤¤Le Groupe Local : satellites de la Voie Lactée dans la toile cosmique¨¨¤¤Les Nuages de Magellan et la galaxie naine du Sagittaire¨¨¤¤La Galaxie d'Andromède et son système de satellites		moodle
+
+Partie II.1		Propriétés et évolution des galaxies distantes¨¨¤¤Contexte et grandes structures¨¨¤¤Faits observationnels¨¨¤¤Grands relevés : les grandes structures de l'Univers, les amas de galaxie		moodle
+Partie II.2		Propriétés et évolution des galaxies distantes¨¨¤¤Classification des galaxies¨¨¤¤Les galaxies spirales et elliptiques¨¨¤¤Les galaxies actives¨¨¤¤Les galaxies primordiales¨¨¤¤Les proto-amas		moodle
+Partie II.3		Propriétés et évolution des galaxies distantes¨¨¤¤La formation d'étoiles, croissance des galaxies¨¨¤¤Bimodalités¨¨¤¤Milieu interstellaire¨¨¤¤La rétro-action des étoiles et des AGNs		moodle
+Partie II.4		Propriétés et évolution des galaxies distantes¨¨¤¤Evolution des galaxies¨¨¤¤Interactions, effets de l'environnement¨¨¤¤Les modèles numériques¨¨¤¤L'ère des données massives, les instruments à venir		moodle

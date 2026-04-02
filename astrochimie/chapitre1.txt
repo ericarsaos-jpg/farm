@@ -1,0 +1,69 @@
+
+#	‾ ⁰ ¹ ² ³ ⁴ ⁵ ⁶ ⁷ ⁸ ⁹ α β γ δ ε ζ η θ ι κ λ μ ν ξ ο π ρ ς σ τ φ χ ψ ω Γ Δ Θ Λ Ξ Π Σ Φ Ψ Ω ≃ ∈ ≡ ∃ ⎕
+#	𝔸 𝔹 ℂ 𝔻 𝔼 𝔽 𝔾 ℍ 𝕀 𝕁 𝕂 𝕃 𝕄 ℕ 𝕆 ℙ ℚ ℝ 𝕊 𝕋 𝕌 𝕍 𝕎 𝕏 𝕐 ℤ 𝕒 𝕓 𝕔 𝕕 𝕖 𝕗 𝕘 𝕙 𝕚 𝕛 𝕜 𝕝 𝕞 𝕟 𝕠 𝕡 𝕢 𝕣 𝕤 𝕥 𝕦 𝕧 𝕨 𝕩 𝕪 ⅀ ∏
+#	⊗ ⊙ ⊕ ∞ ⟨ ⟩ ⟪ ⟫ ⟦ ⟧ ❰ ❱ ❮ ❯ ⌈ ⌉ ⌊ ⌋ ⦇ ⦈ - – — ‐ ‚ „ “ ” ‘ ’
+#	†
+#	∇ ∂ ∂∂ ∫ ∙ 𝕩 𝕪
+#	∂𝕪/∂𝕩 ∂𝕩/∂𝕪 𝕩∙ 𝕪∙
+#	Α α Β β Γ γ Δ δ Ε ε Ζ ζ Η η Θ θ Ι ι Κ κ Λ λ Μ μ Ν ν Ξ ξ Ο ο Π π Ρ ρ Σ σ ς Τ τ Υ υ Φ φ Χ χ Ψ ψ Ω ω
+#
+#
+after dense cloud ==> ...		:img:astrochimie/capt/26/0643.png		chap1 p3
+after accretion disc ==> ...		:img:astrochimie/capt/26/0643.png		chap1 p3
+after stellar system ==> ...		:img:astrochimie/capt/26/0643.png		chap1 p3
+after mass loss ==> ...		:img:astrochimie/capt/26/0643.png		chap1 p3
+after diffuse cloud ==> ...		:img:astrochimie/capt/26/0643.png		chap1 p3
+astrochimie débute dans les années		60		notes 9/01
+pour les chimies exotiques, faire attention aux réflexes		phase aqueuse¨¨chimie organique, chaines carbonnées		notes 9/01
+la simulation expérimentale essaye de		simuler certains phénomènes astrophysiques en laboratoire		notes 9/01
+les premières analyses des météorites datent de		la fin du XIXe siècle		notes 9/01
+trois milieux d'étude en astrochimie		dust¨¨glace¨¨phase gaz		notes 9/01
+on peut faire de la spectroscopie de masse sur		la chevelure des comètes, par exemple		notes 9/01
+résultats de la nucléosynthèse primordiale		H, D, He, Li¨¨le reste étant quasiment entièrement issu de la nucléosynthèse stellaire		notes 9/01
+les génates rouges transforment l'He en		C, O		notes 9/01
+si l'étoile est très massive (ie M > ...), alors T > ... et ... --> ...		20 M:sol:¨¨.5 10!9! K¨¨C, O --> Mg, Si		notes 9/01
+si pour l'étoile T > ... alors ... --> ...		1 10!9! K¨¨tout le reste --> jusqu'au Fe		notes 9/01
+comment produit-on les éléments au delà du Fe ?		:img:astrochimie/capt/26/0644.png		chap1 4
+gaz parfait, à ne pas confondre avec		gaz $i;rare;i$ ou gaz $i;noble;i$		notes 9/01
+les abondances et origines déterminées en		:img:astrochimie/capt/26/0645.png		chap1 p5
+en plus de la synthèse humaine, quelles sont les origines ... des éléments chimiques (6 réponses)		:img:astrochimie/capt/26/0646.jpg		chap1 p5
+que sont les alcalins ?		:img:astrochimie/capt/26/0647.png		chap1 p6
+que sont les alcalino-terreux ?		:img:astrochimie/capt/26/0647.png		chap1 p6
+que sont les métaux de transition ?		:img:astrochimie/capt/26/0647.png		chap1 p6
+que sont les halogènes ?		:img:astrochimie/capt/26/0647.png		chap1 p6
+que sont les gaz nobles ?		:img:astrochimie/capt/26/0647.png		chap1 p6
+numéro atomique du Fe ?		:img:astrochimie/capt/26/0647.png		chap1 p6
+les 4 blocs du tableau périodique des éléments		:img:astrochimie/capt/26/0648.png		chap1 p6
+au delà de Be, l'abondance des éléments est plus élevée lorsque...¨¨qu'est-ce que l'effet Oddo-Harkins ?		:img:astrochimie/capt/26/0649.png		chap1 p7
+que détermine le premier principe de la thermodynamique		:img:astrochimie/capt/26/0650.png		chap1 p8
+que régit le second principe de la thermodynamique		:img:astrochimie/capt/26/0651.png		chap1 p8
+qu'est-ce que la cinétique chimique ?		:img:astrochimie/capt/26/0652.png		chap1 p8
+quel lien entre l'avancement d'une réaction et l'avancement élémentaire d'une récation ?		:img:astrochimie/capt/26/0653.png		chap1 p9
+soit X une fonction d'état extensive définie sur ce système chimique en évolution (ex :...) ...		:img:astrochimie/capt/26/0654.png		chap1 p10
+soit X une fonction d'état extensive définie sur ce système chimique en évolution (ex :...)¨¨dX =...		:img:astrochimie/capt/26/0654.png		chap1 p10
+soit X une fonction d'état extensive définie sur ce système chimique en évolution (ex :...)¨¨X£.i.£ = ...¨¨X£.i.£ est ....		:img:astrochimie/capt/26/0654.png		chap1 p10
+comment obtient-on les :Delta:£.r.£X, pour X une fonction d'état extensive ?		:img:astrochimie/capt/26/0655.png		chap1 p11
+:Delta:£.r.£X est ..., ..., ..., ... ; pour X une fonction d'état extensive ?		:img:astrochimie/capt/26/0655.png		chap1 p11
+comment écrire dX en fonction de :Delta:£.r.£X ; pour X une fonction d'état extensive ?		:img:astrochimie/capt/26/0655.png		chap1 p11
+pour G (...) la grandeur molaire partielle correspondante est appelée...		:img:astrochimie/capt/26/0656.png		chap1 p12
+dU =		:img:astrochimie/capt/26/0656.png		chap1 p12
+deux relations de Maxwell :		:img:astrochimie/capt/26/0656.png		chap1 p12
+comme les fonctions d'états ne dépendent pas...		:img:astrochimie/capt/26/0657.png		chap1 p13
+critère d'évolution d'une réaction chimique		:img:astrochimie/capt/26/0658.png		chap1 p14
+T :delta: S£.....£ en fonction de :¨¨l'écart à l'équilibre thermique avec l'extérieur¨¨l'écart à léquilibre mécanique avec l'extérieur¨¨l'écart à l'équilibre chimique		:img:astrochimie/capt/26/0659.png		chap1 p14
+écrire les entropie d'échange et entropie de création placées dans les équations du premier et second principe		:img:astrochimie/capt/26/0660.png		chap1 p14
+:Sigma:(i)[µ£.i.£ dn£.i.£] ==>		=def= :Delta:£.r.£G d:ksi:¨¨< 0 ==> irréversible¨¨= 0 réversible, ou équilibre, en d'autres termes¨¨critère d'évolution du système		chap1 p15
+le système évolue spontanément de façon à ce que ... et cette évolution est...		:Sigma:(i)[µ£.i.£ dn£.i.£] < 0¨¨irréversible		chap1 p15
+le critère d'évolution peut aussi s'écrire sous la forme...¨¨puis trois cas permettent de prédire le sens d'évolution de la réaction		:img:astrochimie/capt/26/0661.png		chap1 p17
+vitesse d'avancement de la réaction :nu: =		1/V d:ksi:/dt¨¨liée par les coeff stoechiométriques à la vitesse d'apparition ou de disparition des espèces impliquées		chap1 p17
+lois de vitesse, forme (:nu: en fonction de trois termes _, _ et _)		:img:astrochimie/capt/26/0662.png		chap1 p17
+la plupart du temps, il faut arriver à déterminer le mécanisme de...		:img:astrochimie/capt/26/0663.png		chap1 p18
+pour les $i;réactions élémentaires;i$, l'équation de $i;loi de vitesse;i$ est valable...		:img:astrochimie/capt/26/0664.png		chap1 p18
+écrire la loi d'Arrhenius (empirique)		:img:astrochimie/capt/26/0665.png		chap1 p18
+dépendance de k (dans le cadre de la loi d'Arrhenius), coefficient de vitesse,¨¨deux variables¨¨une constante¨¨un facteur		k = A e$;-E /R /T;$¨¨où A est le facteur préexponentiel¨¨E est l'énergie d'activation¨¨R est la constante des gaz parfait¨¨T est la température		chap1 p18
+quelles limites et éclaircissement pour la loi d'Arrhenius ?		:img:astrochimie/capt/26/0666.png		chap1 p19
+pour le :sol:, que vaut O/C		~2		chap1 p20
+quels sont les trois éléments qui façonnent en grande partie l'astrochimie ?		C, O, Si¨¨plus précisément leurs abondances relatives		chap1 p20
+apparement olivine est aussi présente ici		:img:astrochimie/capt/26/0667.png		chap1 p20
+
+:delta:Q en fonction de l'entropie ...¨¨(d'échange ou de création ?)		:delta:Q = T£.extérieur.£ dS£.échange.£		chap 1 p14

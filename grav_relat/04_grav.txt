@@ -1,0 +1,24 @@
+#
+#	!-! ⁰ !1! ² !3! !4! ⁵ ⁶ ⁷ ⁸ ⁹ :alpha: β γ δ ε ζ θ ι κ λ μ ν ξ π ρ ς σ τ φ ψ ω :G: Δ Θ Λ Ξ Π Σ Φ Ψ Ω ≃ ∈ ≡ ∃ ⎕
+#	𝔸 𝔹 ℂ 𝔻 𝔼 𝔽 :G: ℍ 𝕀 𝕁 𝕂 𝕃 𝕄 ℕ 𝕆 ℙ ℚ ℝ 𝕊 𝕋 𝕌 :V: 𝕎 𝕏 𝕐 ℤ 𝕒 𝕓 𝕔 𝕕 𝕖 𝕗 𝕘 𝕙 𝕚 𝕛 𝕜 𝕝 𝕞 𝕟 𝕠 𝕡 𝕢 𝕣 𝕤 𝕥 𝕦 𝕧 𝕨 𝕩 𝕪 ⅀ ∏
+#	⊗ ⊙ ⊕ ∞ ⟨ ⟩ ⟪ ⟫ ⟦ ⟧ ❰ ❱ ❮ ❯ ⌈ ⌉ ⌊ ⌋ ⦇ ⦈ - – — ‐ ‚ „ “ ” ‘ ’
+#	†
+#	∇ ∂ ∂∂ ∫ ∙ 𝕩 𝕪
+#	∂𝕪/∂𝕩 ∂𝕩/∂𝕪 𝕩∙ 𝕪∙
+#
+#	
+#
+l'équation des géodésiques peut donc s'écrire sous la forme :		d²x$;:alpha:;$/d:tau:² + :G:$;:alpha:;$£.:beta::rho:.£ dx$;:beta:;$/d:tau: dx$;:rho:;$/d:tau: = 0		cours 4 p43
+les géodésiques sont des courbes de l'ET		1. lignes droites dans l'ET : les vecteurs tangents à tout évènement ont la même direction :: 2. les lignes d'univers de genre temps qui maximisent le temps propre entre deux évènements donnés		cours4 p1
+dT£.:alpha:.£/d:tau: =		1/2 :g:£.µ:nu:,:alpha:.£ T$;µ;$ T$;:nu:;$		cours4 p43
+on obtient le tenseur de courbure en		étudiant le transport parallèle d'un quadrivecteur sur une courbe fermée, et en regardant s'il est identique lorsqu'il revient au même endroit. Cela revient à calculer la différence des doubles dérivées covariantes (celle dans un sens et l'autre dans l'autre) : :del:£.:rho:.£ :del:£.:beta:.£ v£.:alpha:.£ = R$;:sigma:;$£.:alpha::beta::rho:.£		cours4 p6
+si l'on contracte le tenseur de courbure		plus précisément le premier et le dernier indice, on obtient le tenseur de Ricci : R$;:sigma:;$£.:alpha::beta::sigma:.£ = R£.:alpha::beta:.£ -- ce tenseur est symétrique		cours4 p7
+si l'on contracte le tenseur de Ricci		on obtient le scalaire de courbure R, R = :g:$;:alpha::beta:;$ R£.:alpha::beta:.£ = R$;:alpha:;$£.:alpha:.£		cours4 p7
+the metric-compatible, torsion-free connection is uniquely the levi-civita connection		torsion free :G:$;:lambda:;$£.µ:nu:.£ = :G:$;:lambda:;$£.:nu:µ.£	::	metric ompatibility :del:£.µ.£ :g:£.:alpha::beta:.£ = 0		gpt covariant derivative explanation
+tenseur d'Einstein		G$;:alpha::beta:;$ = R$;:alpha::beta:;$ -1/2 :g:$;:alpha::beta: R	::	:del:£.:alpha:.£ G$;:alpha::beta:;$ = 0		cours4 p7
+tenseur énergie impulsion		distribution de particule éléctriquement neutres de masse volumique propre :rho: et de quadrivitesse :V:. Alors T$;:alpha::beta:;$ = :rho: V$;:alpha:;$ V$;:beta:;$	::	T$;00;$ = :gamma:²c²:rho:, densité d'énergie des particules	T$;0i;$ = :gamma:²:rho:cv$;i;$ est le flux d'énergie dans la direction i divisé par c	T$;ij;$ = :gamma:²:rho:v$;i;$v$;j;$ est le flux de la composante i de l'impulsion dans la direction j		cours4 p7
+si le système isolé, il est possible d'obtenir une relation efficace avec le tenseur énergie impulsion		:del:£.:alpha:.£ T$;:alpha::beta:;$ = 0		cours4 p8
+Equation d'Einstein		R$;:alpha::beta:;$ -1/2 :g:$;:alpha::beta:;$ R = -:kappa: T$;:alpha::beta:;$		cours4 p8
+couplage entre matiètre, énergie et géométrie de l'espace-temps		:kappa: = 8:pi:G/c!4! ~ 10!-!!4!!3! N!-!!1!	::	très faible couplage		cours4 p9
+--endofdoc--		--endofdoc--		--endofdoc--
+

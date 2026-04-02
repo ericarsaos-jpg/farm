@@ -1,0 +1,13 @@
+:img:grav_class/capt/26/1407.png		:img:grav_class/capt/26/1406.png		chap3
+:img:grav_class/capt/26/1408.png		:img:grav_class/capt/26/1415.png		chap3
+:img:grav_class/capt/26/1415.png		:img:grav_class/capt/26/1412.png		chap3
+:img:grav_class/capt/26/1419.png		:img:grav_class/capt/26/1416.png		chap3
+:img:grav_class/capt/26/1421.png		:img:grav_class/capt/26/1420.png		chap3
+:img:grav_class/capt/26/1423.png		:img:grav_class/capt/26/1422.png		chap3
+:img:grav_class/capt/26/1425.png		:img:grav_class/capt/26/1424.png		chap3
+:img:grav_class/capt/26/1427.png		:img:grav_class/capt/26/1426.png		chap3
+:img:grav_class/capt/26/1429.png		:img:grav_class/capt/26/1428.png		chap3
+:img:grav_class/capt/26/1431.png		:img:grav_class/capt/26/1430.png		chap3
+:img:grav_class/capt/26/1433.png		:img:grav_class/capt/26/1432.png		chap3
+:img:grav_class/capt/26/1435.png		:img:grav_class/capt/26/1434.png		chap3
+:img:grav_class/capt/26/1437.png		:img:grav_class/capt/26/1436.png		chap3

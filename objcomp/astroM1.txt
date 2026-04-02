@@ -1,0 +1,50 @@
+
+#	‾ ⁰ ¹ ² ³ ⁴ ⁵ ⁶ ⁷ ⁸ ⁹ α β γ δ ε ζ η θ ι κ λ μ ν ξ ο π ρ ς σ τ φ χ ψ ω Γ Δ Θ Λ Ξ Π Σ Φ Ψ Ω ≃ ∈ ≡ ∃ ⎕
+#	𝔸 𝔹 ℂ 𝔻 𝔼 𝔽 𝔾 ℍ 𝕀 𝕁 𝕂 𝕃 𝕄 ℕ 𝕆 ℙ ℚ ℝ 𝕊 𝕋 𝕌 𝕍 𝕎 𝕏 𝕐 ℤ 𝕒 𝕓 𝕔 𝕕 𝕖 𝕗 𝕘 𝕙 𝕚 𝕛 𝕜 𝕝 𝕞 𝕟 𝕠 𝕡 𝕢 𝕣 𝕤 𝕥 𝕦 𝕧 𝕨 𝕩 𝕪 ⅀ ∏
+#	⊗ ⊙ ⊕ ∞ ⟨ ⟩ ⟪ ⟫ ⟦ ⟧ ❰ ❱ ❮ ❯ ⌈ ⌉ ⌊ ⌋ ⦇ ⦈ - – — ‐ ‚ „ “ ” ‘ ’
+#	†
+#	∇ ∂ ∂∂ ∫ ∙ 𝕩 𝕪
+#	∂𝕪/∂𝕩 ∂𝕩/∂𝕪 𝕩∙ 𝕪∙
+#	Α α Β β Γ γ Δ δ Ε ε Ζ ζ Η η Θ θ Ι ι Κ κ Λ λ Μ μ Ν ν Ξ ξ Ο ο Π π Ρ ρ Σ σ ς Τ τ Υ υ Φ φ Χ χ Ψ ψ Ω ω
+#
+#
+on distingue l'émission thermique de l'émission non thermiques		1. associée aux particules du milieu émetteur qui sont distribuées selon les lois de l'équilibre thermodynamique¨¨2. due à des particules en dehors de l'équilibre thermodynamique, le plus souvent des particules de haute énergie, éventuellement en présence d'un champ magnétique (tel le raynnement synchrotron)		astrM1 p5
+loi de Stefan ... = 4:pi: R!2! :sigma: T!4!		L		astroM1 p5
+loi de Stefan L = 4:pi: ... :sigma: T!4!		R!2!		astroM1 p5
+loi de Stefan L = 4:pi: R!2! :sigma: ...		T!4!		astroM1 p5
+le corps noir, table		:img:objcomp/capt/25/0362.png		astroM1 p6
+les photons du corps noir suivent la statistique de ... avec un potentiel chimique ...		Bose-Einstein¨¨nul, µ = 0		astroM1 p6
+corps noir, densité d'énergie		:img:objcomp/capt/25/0363.png		astroM1 p6
+corps noir, desnité de photons		:img:objcomp/capt/25/0364.png		astroM1 p6
+corps noir, densité totale d'énergie		:img:objcomp/capt/25/0365.png		astroM1 p6
+corps noir densité totale de photons		:img:objcomp/capt/25/0366.png		astroM1 p6
+corps noir, formule pour calculer les intégrales		:img:objcomp/capt/25/0367.png		astroM1 p6
+mesure de la température d'un corps noir, figure		:img:objcomp/capt/25/0368.png		astroM1 p8
+la mesure des masses est encore plus difficile à effectuer que celle de la distance (& démo)		:img:objcomp/capt/25/0369.png		astroM1 p10
+différence de couleur est une fonction de ... uniquement		:img:objcomp/capt/25/0370.png		astroM1 p11
+digramme HR, philosophie		:img:objcomp/capt/25/0371.png		astroM1 p11
+les vingt étoiles les plus brillantes du ciel, table		:img:objcomp/capt/25/0372.png		astroM1 p12
+comparaison HR observationnel/théorique, figure		:img:objcomp/capt/25/0373.png		astroM1 p13
+relation masse-rayon et masse-luminosité des étoiles de la séquence principle, figure		:img:objcomp/capt/25/0374.png		astroM1 p14
+:rho: en fonction de µ		:rho: = µ n m£.p.£¨¨:rho: masse volumique (::M:: ::L::!-!!3!)¨¨µ, nombre de masse atomique moyen par particule (1)¨¨n densité de particules (::L::!-!!3!)¨¨m£.p.£ unité de masse atomique (::M::)		astroM1 p15
+:rho: en fonction de µ£.e.£		:rho: = µ£.e.£ n£.e.£ m£.p.£¨¨:rho: masse volumique (::M:: ::L::!-!!3!)¨¨µ£.e.£, nombre de masse atomique moyen par éléctron (1)¨¨n£.e.£ densité d'électrons $i;libres;i$ (::L::!-!!3!)¨¨m£.p.£ unité de masse atomique (::M::)		astroM1 p15
+d'après la définition du nombre d'Avogrado, µ et µ£.e.£ sont aussi		la masse molaire moyenne (par particule) et la masse molaire moyenne par électron du mélange, en g.mol!-!!1!		astroM1 p15
+à l'échelle microscopique, la pression peut avoir deux origines		l'agitation des particules, $i;pression cinétique;i$¨¨l'interaction des particules		astroM1 p15
+un gaz est dit parfait quand		le terme de pression d'interaction est négligeable		astroM1 p15
+dans les étoiles à neutrons, l'hypothèse du gaz parfait n'est plus bonne		la force nucléaire entre les neutrons est le temre dominant, il s'agit d'une pression d'interaction		astroM1 p15
+P = 1/3 n <pv>, démonstration		:img:objcomp/capt/25/0375.png		astroM1 p15
+pression d'un gaz parfait de température T¨¨P = nkT¨¨  = :rho:kT/µm£.p.£¨¨$i;justification;i$		:img:objcomp/capt/25/0376.png		astroM1 p17
+pression d'un gaz de photons à T¨¨P = 1/3 a T!4!¨¨$i;justification;i$		:img:objcomp/capt/25/0377.png		astroM1 p17
+pression d'un gaz dégénéré de fermions non-relativistes¨¨P :alpha: hbar²/m n!5!/!3!¨¨$i;justification;i$		:img:objcomp/capt/25/0378.png		astroM1 p17
+pression d'un gaz dégénéré de fermions relativistes¨¨P :alpha: (hbar c) n!4!/!3!¨¨$i;justification;i$		:img:objcomp/capt/25/0378.png		astroM1 p17
+condition pour la dénégérescence		:img:objcomp/capt/25/0379.png		astroM1 p18
+cas réaliste d'une équation d'état		:img:objcomp/capt/25/0380.png		astroM1 p18
+lien entre :alpha:_nu :sigma:_nu, :kappa:_nu et l_nu		:img:objcomp/capt/25/0381.png		astroM1 p19
+à grande densité, l'opacité Thomson n'est plus valable. Nouveau régime :		:img:objcomp/capt/25/0382.png		astroM1 p20
+exemple important de fonction source : rayonnement thermique		:img:objcomp/capt/25/0383.png		astroM1 p21
+transport radiatof dans les étoiles		:img:objcomp/capt/25/0384.png		astroM1 p22
+théorème de conservation de l'énergie mécanique		dE£.c.£/dt + dE£.grav.£/dt = 0		astroM1 p23
+quelles sont les situations intéressantes pour le théorème du viriel ?		I.. = 0		astroM1 p23
+théorème du viriel, N particules, full explanation		:img:objcomp/capt/25/0385.png		astroM1 p23
+théorème du viriel, gaz autogravitant en équilibre hydrostatique		:img:objcomp/capt/25/0386.png		astroM1 p23
+démonstration théorème du viriel à partir de l'équation de l'équilibre hydrostatique		:img:objcomp/capt/25/0387.png		astroM1 p24

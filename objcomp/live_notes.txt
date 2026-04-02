@@ -1,0 +1,19 @@
+
+#	‾ ⁰ ¹ ² ³ ⁴ ⁵ ⁶ ⁷ ⁸ ⁹ α β γ δ ε ζ η θ ι κ λ μ ν ξ ο π ρ ς σ τ φ χ ψ ω Γ Δ Θ Λ Ξ Π Σ Φ Ψ Ω ≃ ∈ ≡ ∃ ⎕
+#	𝔸 𝔹 ℂ 𝔻 𝔼 𝔽 𝔾 ℍ 𝕀 𝕁 𝕂 𝕃 𝕄 ℕ 𝕆 ℙ ℚ ℝ 𝕊 𝕋 𝕌 𝕍 𝕎 𝕏 𝕐 ℤ 𝕒 𝕓 𝕔 𝕕 𝕖 𝕗 𝕘 𝕙 𝕚 𝕛 𝕜 𝕝 𝕞 𝕟 𝕠 𝕡 𝕢 𝕣 𝕤 𝕥 𝕦 𝕧 𝕨 𝕩 𝕪 ⅀ ∏
+#	⊗ ⊙ ⊕ ∞ ⟨ ⟩ ⟪ ⟫ ⟦ ⟧ ❰ ❱ ❮ ❯ ⌈ ⌉ ⌊ ⌋ ⦇ ⦈ - – — ‐ ‚ „ “ ” ‘ ’
+#	†
+#	∇ ∂ ∂∂ ∫ ∙ 𝕩 𝕪
+#	∂𝕪/∂𝕩 ∂𝕩/∂𝕪 𝕩∙ 𝕪∙
+#	Α α Β β Γ γ Δ δ Ε ε Ζ ζ Η η Θ θ Ι ι Κ κ Λ λ Μ μ Ν ν Ξ ξ Ο ο Π π Ρ ρ Σ σ ς Τ τ Υ υ Φ φ Χ χ Ψ ψ Ω ω
+#
+#
+WD ODG		masse d'une étoile dans une lune		16/12
+la masse de Chandrasekar est		la limite UR		16/12
+µ£.e.£ en fonction de Y£.e.£		= 1/Y£.e.£		16/12
+dans une WD, Y£.e.£ = ..., car		0.5, car il y a un électron pour 2 nucléons, £.as a constant.£¨¨==> même masse moyenne		notes 16/12
+si T < T£.F.£ alors		il y a dégénérescence		notes 16/12
+si x£.F.£ >> 1 alors		on est en régime UR		notes 16/12
+l'histogramme des WD permet de trouver		l'âge de la galaxie		notes 16/12
+quelle que soit l'EOS, il existe		une masse, une compacité maximale		notes 16/12
+polytrope		P = K :gamma:$;n;$		notes 16/12

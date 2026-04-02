@@ -1,0 +1,94 @@
+
+#	‾ ⁰ ¹ ² ³ ⁴ ⁵ ⁶ ⁷ ⁸ ⁹ α β γ δ ε ζ η θ ι κ λ μ ν ξ ο π ρ ς σ τ φ χ ψ ω Γ Δ Θ Λ Ξ Π Σ Φ Ψ Ω ≃ ∈ ≡ ∃ ⎕
+#	𝔸 𝔹 ℂ 𝔻 𝔼 𝔽 𝔾 ℍ 𝕀 𝕁 𝕂 𝕃 𝕄 ℕ 𝕆 ℙ ℚ ℝ 𝕊 𝕋 𝕌 𝕍 𝕎 𝕏 𝕐 ℤ 𝕒 𝕓 𝕔 𝕕 𝕖 𝕗 𝕘 𝕙 𝕚 𝕛 𝕜 𝕝 𝕞 𝕟 𝕠 𝕡 𝕢 𝕣 𝕤 𝕥 𝕦 𝕧 𝕨 𝕩 𝕪 ⅀ ∏
+#	⊗ ⊙ ⊕ ∞ ⟨ ⟩ ⟪ ⟫ ⟦ ⟧ ❰ ❱ ❮ ❯ ⌈ ⌉ ⌊ ⌋ ⦇ ⦈ - – — ‐ ‚ „ “ ” ‘ ’
+#	†
+#	∇ ∂ ∂∂ ∫ ∙ 𝕩 𝕪
+#	∂𝕪/∂𝕩 ∂𝕩/∂𝕪 𝕩∙ 𝕪∙
+#	Α α Β β Γ γ Δ δ Ε ε Ζ ζ Η η Θ θ Ι ι Κ κ Λ λ Μ μ Ν ν Ξ ξ Ο ο Π π Ρ ρ Σ σ ς Τ τ Υ υ Φ φ Χ χ Ψ ψ Ω ω
+#
+#
+history of the universe -- 		:img:pgal/capt/26/0808.png		slides 12
+structure formation		:img:pgal/capt/26/0809.png		slides 14
+statistical properties -- what are x and y labels ?		:img:pgal/capt/26/0810.png		slides 15
+spectra of galaxies		:img:pgal/capt/26/0811.png		slides 22
+luminosity, magnitude -- about absolute magnitude		:img:pgal/capt/26/0812.png		slides 23
+luminosity, magnitude -- about surface brightness and colour index		:img:pgal/capt/26/0813.png		slides 25
+NGC 1566 with HST and JWST		:img:pgal/capt/26/0814.jpg		slides 27
+what is the surface brightness profile of spiral galaxies?		:img:pgal/capt/26/0815.png		slides 33
+write the mass surface density		:img:pgal/capt/26/0816.png		slides 34
+more luminous galaxies on average : _ (two answers)		:img:pgal/capt/26/0817.png		slides 35
+four methods to obtain LOS velocities		:img:pgal/capt/26/0818.png		clides 36
+write the circular velocity of test particle in disc plane¨¨(here ~F is to be understood as specific force)		:img:pgal/capt/26/0819.png		slides 37
+if we have identified several distinct sources of gravitational potential :Phi:£.i.£, how can we write :Phi:£.tot.£		:Phi:£.tot.£ = :Sigma: :Phi:£.i.£		slides 37
+what is the degeneracy problem?		:img:pgal/capt/26/0820.png		slides 38
+figure, the rotation curve of NGC 2403¨¨==> illustrates the degeneracy problem		:img:pgal/capt/26/0821.png		slides 39
+figure, hyperfine splitting of the 1s ground state of atomic _		:img:pgal/capt/26/0822.png		slides 40
+figure, NGC 2403 -- four images, what are they?		:img:pgal/capt/26/0823.png		slide 40
+image, flocculent spiral galaxy¨¨$i;two c one l;$		:img:pgal/capt/26/0824.png		slides 42
+image, grand-design spiral galaxy		:img:pgal/capt/26/0825.jpg		slides 43
+image, spiral arms : "intermediate-scale" spiral galaxy		:img:pgal/capt/26/0826.png		slides 44
+the arms of grand design may often be due to		on-going interactions with other galaxies		slides 45
+spiral arms can be :¨¨(two possibilities)		:img:pgal/capt/26/0827.png		slides 45
+what is the winding problem and can it explain something?		:img:pgal/capt/26/0828.png		slides 46
+what happens when gas and dust travel through a spiral arm?		:img:pgal/capt/26/0829.png		slides 47
+[SFR]		M:sol:/yr		slides 48
+range of SFR		~ a few M:sol:/yr¨¨if >~ 100 M:sol:/yr we're talking about $i;starburst galaxies;i$		slides 48
+how to estimates SFR¨¨three ways		:img:pgal/capt/26/0830.png		slides 48
+HI structure¨¨-- how many transition families?		:img:pgal/capt/26/0831.png		slides 49
+HI structure¨¨-- picture H:alpha: in your head		:img:pgal/capt/26/0831.png		slides 49
+HI structure¨¨-- what is a common property of Lyman transitions?		:img:pgal/capt/26/0831.png		slides 49
+HI structure¨¨-- what is a common property of Balmer transitions?		:img:pgal/capt/26/0831.png		slides 49
+HI structure¨¨-- ODG :lambda: Lyman		:img:pgal/capt/26/0831.png		slides 49
+HI structure¨¨-- ODG :lambda: Balmer		:img:pgal/capt/26/0831.png		slides 49
+HI structure¨¨-- ODG :lambda: Paschen		:img:pgal/capt/26/0831.png		slides 49
+what is the KS law?		:img:pgal/capt/26/0832.png		slides 50
+SF at sub-galactic scales		:img:pgal/capt/26/0833.png		slides 51
+what to say about H£.2.£		:img:pgal/capt/26/0834.png		slides 52
+how is f£.g.£ correlated with galaxy age?		:img:pgal/capt/26/0835.png		slides 53
+image, bars		:img:pgal/capt/26/0836.jpg		slides 54
+figure, bars boxy structure		:img:pgal/capt/26/0837.png		slides 55
+figure, Tullly-Fischer relation in the _ band¨¨what is shown?		:img:pgal/capt/26/0838.png		slides 56
+the Tully-Fischer relation in words		relation between luminosity of disc galaxies and their maximal rotation velocity		slide 56
+knowing that L£.X.£ :alpha: V$;:alpha:X;$£.max.£ -- let the _ relation¨¨what can it be used for?		:img:pgal/capt/26/0839.png		slides 56
+what is the Sersic index?		:img:pgal/capt/26/0840.png		slides 57
+scaling relations for elliptical galaxies		:img:pgal/capt/26/0841.png		slides 58
+do ellipticals have rotation?		:img:pgal/capt/26/0842.png		slides 60
+fundamental plane of elliptical		:img:pgal/capt/26/0843.png		slides 61
+a log :sigma:£.0.£ + b log I£.e.£ + constant = _¨¨what are :sigma:£.0.£ and I£.e.£		log R£.e.£¨¨¨¨R£.e.£ being the radius in kpc¨¨I£.e.£ being a measure of surface brightness¨¨:sigma:£.0.£ being the central velocity dispersion		slides 61
+what is the gas content of ellipticals		:img:pgal/capt/26/0844.png		slides 62
+image, interacting galaxies, HST		:img:pgal/capt/26/0845.png		slides 63
+dynamical friction or the braking of ...		:img:pgal/capt/26/0846.png		slides 64
+figure, simulation of tidal tails		:img:pgal/capt/26/0847.png		slides 66
+tidal stripping : ...¨¨tidal _ : ...		:img:pgal/capt/26/0848.png		slides 67
+when galaxies interact, what can we say about SFR?		:img:pgal/capt/26/0849.png		slides 68
+starburst galaxies -- what is t£.dep.£ and ways to compute it		:img:pgal/capt/26/0850.png		slides 70
+figure, spectral energy distribution of starburst galaxies, four contributions		:img:pgal/capt/26/0851.png		slides 72
+what are galaxy clusters		:img:pgal/capt/26/0852.png		slides 73
+ICM meaning		IntraCluster Medium		slides 73
+transformation of galaxies in clusters¨¨-- four keywords		:img:pgal/capt/26/0853.png		slides 74
+galaxy cannibalism		:img:pgal/capt/26/0853.png		slides 74
+ram-pressure stripping		:img:pgal/capt/26/0853.png		slides 74
+strangulation		:img:pgal/capt/26/0853.png		slides 74
+jellyfish galaxies are		subject to ram-pressure stripping from the hot intercluster medium gas		slides 75
+figure, jellyfish galaxy		:img:pgal/capt/26/0854.png		slides 75
+
+figure, the morphology-density relation		:img:pgal/capt/26/0921.png		slides 76
+impact of environnment of spirals, lenticulars, ellipticals		:img:pgal/capt/26/0922.png		slides 76
+figure, morphology dependence of the galaxy luminosity finction		:img:pgal/capt/26/0923.png		slides 77
+figure, illsutration of a merger tree		:img:pgal/capt/26/0924.png		slides 78
+two merging spirals are likely to form _ expect if _		an elliptical galaxy¨¨mass ratio larger than 3 or 4, then only the bulge mass of the more massive galaxy is increased		slides 79
+figure, accretion gas, outflows, recycling gas, diffuse gas		:img:pgal/capt/26/0925.png		slides 80
+what can supernovae do to the SFR?		:img:pgal/capt/26/0926.png		slides 81
+gas content of ellipticals and spirals		:img:pgal/capt/26/0927.png		slides 82
+SDSS map		:img:pgal/capt/26/0928.png		slides 83
+are mergers more frequent in groups or in clusters -- why?		:img:pgal/capt/26/0929.png		slides 84
+cooling functions for primoridal gas and gases with some metallicities¨¨what happens at large T?		:img:pgal/capt/26/0930.png		slides 85
+what if t£.ff.£ >> t£.cool.£ ?		:img:pgal/capt/26/0931.png		slides 87
+AGN defined to be... (four points)¨¨SMBH mass range		:img:pgal/capt/26/0933.png		slides 89
+write the max luminosity for a black hole¨¨what typical efficiency?		:img:pgal/capt/26/0934.png		slides 90
+various terminologies for active galaxies (6), and their local number density (what range and what unit?)		:img:pgal/capt/26/0935.png		slides 91
+figure, Seyfert galaxy spectrum¨¨H:alpha:, H:beta: -- [OII], [OIII]...		:img:pgal/capt/26/0936.png		slides 92
+figure, history of star formation¨¨at high redshift...¨¨at low redshift		:img:pgal/capt/26/0937.png		slides 96
+figure, schematic diagram of galaxy evolution across the colour-mass plane		:img:pgal/capt/26/0938.png		slides 97
+a few problems and questions in physics of galaxies -- 4 points		:img:pgal/capt/26/0939.png		slides 98

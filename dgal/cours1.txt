@@ -1,0 +1,55 @@
+
+#	‾ ⁰ ¹ ² ³ ⁴ ⁵ ⁶ ⁷ ⁸ ⁹ α β γ δ ε ζ η θ ι κ λ μ ν ξ ο π ρ ς σ τ φ χ ψ ω Γ Δ Θ Λ Ξ Π Σ Φ Ψ Ω ≃ ∈ ≡ ∃ ⎕
+#	𝔸 𝔹 ℂ 𝔻 𝔼 𝔽 𝔾 ℍ 𝕀 𝕁 𝕂 𝕃 𝕄 ℕ 𝕆 ℙ ℚ ℝ 𝕊 𝕋 𝕌 𝕍 𝕎 𝕏 𝕐 ℤ 𝕒 𝕓 𝕔 𝕕 𝕖 𝕗 𝕘 𝕙 𝕚 𝕛 𝕜 𝕝 𝕞 𝕟 𝕠 𝕡 𝕢 𝕣 𝕤 𝕥 𝕦 𝕧 𝕨 𝕩 𝕪 ⅀ ∏
+#	⊗ ⊙ ⊕ ∞ ⟨ ⟩ ⟪ ⟫ ⟦ ⟧ ❰ ❱ ❮ ❯ ⌈ ⌉ ⌊ ⌋ ⦇ ⦈ - – — ‐ ‚ „ “ ” ‘ ’
+#	†
+#	∇ ∂ ∂∂ ∫ ∙ 𝕩 𝕪
+#	∂𝕪/∂𝕩 ∂𝕩/∂𝕪 𝕩∙ 𝕪∙
+#	Α α Β β Γ γ Δ δ Ε ε Ζ ζ Η η Θ θ Ι ι Κ κ Λ λ Μ μ Ν ν Ξ ξ Ο ο Π π Ρ ρ Σ σ ς Τ τ Υ υ Φ φ Χ χ Ψ ψ Ω ω
+#	invisible char >>>ㅤ<<<
+#
+équation de Poisson		:img:dgal/capt/26/0676.png		cours1 p21
+F grav en fonction du potentiel grav		:img:dgal/capt/26/0676.png		cours1 p21
+:Phi: =		:img:dgal/capt/26/0676.png		cours1 p21
+le laplacien est (en mots)		la divergence du gradient		cours1 p24
+donnée un fonction scalire, le gradient indique...		:img:dgal/capt/26/0677.png		cours1 p25
+la divergence révèle dans quelle mesure un champ...		:img:dgal/capt/26/0678.png		cours1 p25
+pour r > 0, :del:² (1/r) =		= :66:²/:66:r² (1/r) + 2/r :66:/:66:r (1/r)¨¨= 2/r - 2/r¨¨= 0		cours1 p27
+que peut-on dire si l'on a deux solutions de l'équaiton de Poisson ?		:img:dgal/capt/26/0679.png		cours1 p29
+si disc, bulbe et DM, :Phi:£.TOT.£ =		:Phi:£.disc.£ + :Phi:£.bulbe.£ + :Phi:£.DM.£		cours1 p31
+d'après F grav en fonction du potentiel grav et F selon la 2eme loi de Newton, écrire l'accélération en fonction du potentiel		- :del::Phi: = ~a		cours1 p32
+premier théorème de Newton		:img:dgal/capt/26/0680.png		cours1 p35
+premier théorème de Newton, conséquence :		le potentiel gravitationnel à l'intérieur d'une coquille sphérique de densité uniforme est constant		cours1 p35
+deuxième théorème de Newton		:img:dgal/capt/26/0681.png		cours1 p37
+conséquence des deux théorèmes de Newton		:img:dgal/capt/26/0682.png		cours1 p40
+écrire :Phi:(r), où r est la distance au centre d'une distribution de masse M(r)		:Phi:(r) = -4:pi:G [ 1/r :int:(0, r)(dr':rho:(r')r'²) + :int:(r, :infty:)(dr':rho:(r')r') ]		cours1 p41
+une distribution de masse M(r) peut être représentée par une séquence de coquilles de rayon croissant -- donc :		:img:dgal/capt/26/0683.png		cours1 p41
+écrire la force gravitationnelle exercée sur un corps m à distance r du centre d'une distribution de masse à symétrie sphérqiue¨¨(une typo, la retrouver)		:img:dgal/capt/26/0684.png		cours1 p42
+pour une distribution de masse à symétrie sphérique, la masse située à l'extérieur du...		rayon actuel d'un corps n'a aucune influence sur le mouvement de ce corps (à l'instant présent)¨¨en particulier que dire d'un corps en orbite circulaire ?		cours1 p43
+théorème de gauss, approche pour prouver le premier théorème de Newton		:img:dgal/capt/26/0685.png		cours1 p44
+écrire la vitesse circulaire		:img:dgal/capt/26/0686.png		cours1 p47
+on peut écrire G comme : ¨¨G = _ (100 km/s)² (10!1!!0! M:sol:)!-!!1!		4301 pc¨¨(à vérifier pc ou kpc)		cours1 p48
+temps dynamique et application avec l'expression de v£.circ.£, t£.dyn.£ =		  2:pi: r/v£.circ.£¨¨= 2:pi: r (r /G /M(<r))!1!/!2!¨¨= (3 :pi: /G /<:rho:>)!1!/!2!		cours1 p49
+le temps dynamique est fonction de		(G <:rho:>)!-!!1!/!2!		cours1 p49
+pour :rho:(r) = M:delta:(r)¨¨nommer le potentiel et écrire :¨¨:Phi:/(r)¨¨v£.cric.£(r)¨¨t£.dyn.£(r)¨¨quel remarque sur la dernière expression ?		:img:dgal/capt/26/0714.png		cours1 p50
+pour :rho:(r) = :rho:£.0.£ jusqu'à R¨¨nommer le potentiel faire trois remarques pour r<R, et écrire :¨¨:Phi:/(r)¨¨v£.cric.£(r)¨¨t£.dyn.£(r)		:img:dgal/capt/26/0715.png		cours1 p50
+trois potentiels :¨¨keplerien, Plummer, isochrone		:img:dgal/capt/26/0716.png		cours1 p53
+pour le potentiel de plummer, écrire :Phi:, :rho: et M		:img:dgal/capt/26/0717.png		cours1 p54
+utilisation du potentiel de plummer		:img:dgal/capt/26/0718.png		cours1 p55
+r£.f.£, rayon contenant une fraction f de la masse d'une sphère de Plummer :		:img:dgal/capt/26/0720.png		cours1 p55
+écrire :Phi: pour le modèle isochrone		:img:dgal/capt/26/0721.png		cours1 p56
+figure, profils de vitesse circulaire pour 4 potentiels (lesquels ?)		:img:dgal/capt/26/0722.png		cours1 p59
+pour une loi de puissance, écrire :rho:(r)		:rho:(r) = :rho:£.0.£ (r£.0.£ /r)$;:alpha:;$		cours1 p60
+la masse associée à une loi de puissance est ... pour r --> ..., seulement si ... > ...		:img:dgal/capt/26/0723.png		cours1 p60
+pour une loi de puissance, quelle dépendance en r pour :Phi:(r) ?		:img:dgal/capt/26/0724.png		cours1 p61
+dans un potentiel logarithmique, la ... est constante ==> pratique dans quel contexte ?¨¨quelle forme à :rho:(r) ?		:img:dgal/capt/26/0725.png		cours1 p62
+écrire une two-power density model		:rho:(r) = :rho:£.0.£ a$;:alpha:;$ /(r$;:alpha:;$ (1+r/:alpha:)$;:beta:-:alpha:;$)		cours1 p63
+figure, Hernquist model et Navarro-Frenk-White model		:img:dgal/capt/26/0727.png		cours1 p65
+écrire l'expression (très) simple de :Phi:(r) pour le modèle de Hernquist		:Phi:(r) = -GM /(r + a)¨¨M = 2:pi::rho:£.0.£a!3!		cours1 p66
+quel profil décrit bien les profils de densité des halos de DM ?		le NFW dans les simu cosmo¨¨profil e Hernquist sert autant pour les DMH et profils de mase de galaxie elliptique et des bulbes		cours1 p67
+écrire :E::dot: pour :E: = T + V		:img:dgal/capt/26/0728.png		cours1 p71
+écrire la deuxième loi de Newton dans un potentiel à symétrie sphérique¨¨(coord sphériques)		~r:dot::dot: = -d/dr :Phi:(r) ~e£.r.£		cours1 p73
+écrire le potentiel effectif à partir de l'expression de l'énergie spécifique		:img:dgal/capt/26/0729.png		cours1 p75
+qu'est-ce que la période radiale ?		:img:dgal/capt/26/0737.png		cours1 p84
+qu'est-ce que la période azimuthale ?		:img:dgal/capt/26/0737.png		cours1 p84
+accélération centripète ~a£.c.£ =		- v²/r ^r		cours1 p47

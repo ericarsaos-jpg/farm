@@ -1,0 +1,10 @@
+.		.		.
+.		.		.
+what is self-shielding in GMC		52/100		live 14/01
+emission line of neutral gas HI		slide 40/100		live 14/01
+figure, hyperfine splitting of the 1s ground state of atomic _		:img:pgal/capt/26/0822.png		slides 40
+examen -- 2025 --¨¨III -- Galaxies Spirales		:img:pgal/capt/26/0797.png		pgal exam 2025
+examen -- 2025 --¨¨II -- Amas de galaxies		:img:pgal/capt/26/0796.png		pgal exam 2025
+write the circular velocity of test particle in disc plane¨¨(here ~F is to be understood as specific force)		:img:pgal/capt/26/0819.png		slides 37
+examen -- 2025 --¨¨Q3 -- Cinématique des étoiles au voisinage solaire		:img:pgal/capt/26/0800.png		pgal exam 2025
+examen -- 2024 --¨¨Q2 -- Halo stellaire		:img:pgal/capt/26/0802.png		pgal exam 2024

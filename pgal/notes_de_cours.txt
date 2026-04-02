@@ -1,0 +1,95 @@
+
+#	‾ ⁰ ¹ ² ³ ⁴ ⁵ ⁶ ⁷ ⁸ ⁹ α β γ δ ε ζ η θ ι κ λ μ ν ξ ο π ρ ς σ τ φ χ ψ ω Γ Δ Θ Λ Ξ Π Σ Φ Ψ Ω ≃ ∈ ≡ ∃ ⎕
+#	𝔸 𝔹 ℂ 𝔻 𝔼 𝔽 𝔾 ℍ 𝕀 𝕁 𝕂 𝕃 𝕄 ℕ 𝕆 ℙ ℚ ℝ 𝕊 𝕋 𝕌 𝕍 𝕎 𝕏 𝕐 ℤ 𝕒 𝕓 𝕔 𝕕 𝕖 𝕗 𝕘 𝕙 𝕚 𝕛 𝕜 𝕝 𝕞 𝕟 𝕠 𝕡 𝕢 𝕣 𝕤 𝕥 𝕦 𝕧 𝕨 𝕩 𝕪 ⅀ ∏
+#	⊗ ⊙ ⊕ ∞ ⟨ ⟩ ⟪ ⟫ ⟦ ⟧ ❰ ❱ ❮ ❯ ⌈ ⌉ ⌊ ⌋ ⦇ ⦈ - – — ‐ ‚ „ “ ” ‘ ’
+#	†
+#	∇ ∂ ∂∂ ∫ ∙ 𝕩 𝕪
+#	∂𝕪/∂𝕩 ∂𝕩/∂𝕪 𝕩∙ 𝕪∙
+#	Α α Β β Γ γ Δ δ Ε ε Ζ ζ Η η Θ θ Ι ι Κ κ Λ λ Μ μ Ν ν Ξ ξ Ο ο Π π Ρ ρ Σ σ ς Τ τ Υ υ Φ φ Χ χ Ψ ψ Ω ω
+#	invisible char >>>ㅤ<<<
+#
+les formes des galaxies		elliptiques¨¨spirales¨¨lenticulaires ==> elliptiques avec bulbe¨¨irrégulières		notes 7/01
+ODG de taile d'un jet de SMBH		~100 kpc		notes 7/01
+size of groups¨¨size of clusters		10th of galaxies¨¨100ds of galaxies		notes 7/01
+définition du galaxies ?		gravitationnally bound stars with some gas plus some DM¨¨$i;tentation de définition;i$		notes 7/01
+céphéides, D :alpha:		1/F² ?		notes 7/01
+étudier la formation des étoiles permets de déterminer le ... d'une galaxie		contenu¨¨qu'est-ce que le $i;feedback;i$		notes 7/01
+for the classification, Hubble		tuning fork		notes 7/01
+elliptical are which type?¨¨spirals are which type?		$i;early;i$ type¨¨$i;late;i$ type		notes 7/01
+le diapason de Hubble n'est pas une séquence		évolutive, contrairement à la manière dont on l'a construite initialement		notes 7/01
+(+ - - -) FLWR metric, ds² =		c²dt² - a(t)²[1/(1 - Kr²)dr² + r²d:theta:² + r²sin(:theta:)²d:phi:²]		notes 7/01
+1/a =		1 + z¨¨1 étant le facteur d'échelle aujourd'hui¨¨a étant le facteur d'échelle dans le passé		notes 7/01
+G£.µ:nu:.£ - :Lambda: g£.µ:nu:.£ =		8:pi:G/c!4! T£.µ:nu:.£		notes 7/01
+8:pi:G/c!4! T£.µ:nu:.£ =		G£.µ:nu:.£ - :Lambda: g£.µ:nu:.£		notes 7/01
+(+ - - -) FLWR metric, (a:dot:/a)² =		8:pi:G:rho:/3 - Kc²/a² + :Lambda:c²/3		notes 7/01
+:rho:£.m.£ as a function of :rho:£.0,m.£		:rho:£.m.£ = :rho:£.0,m.£ (a£.0.£/a)!3!		notes 7/01
+:rho:£.r.£ as a function of :rho:£.0,r.£		:rho:£.r.£ = :rho:£.0,r.£ (a£.0.£/a)!4!		notes 7/01
+:rho:£.crit.£(t) =		3H(t)²/(8:pi:G)¨¨if K = 0, i.e. no curvature		notes 7/01
+H(t) = H(a(t), a(t):dot:) =		a:dot:/a		notes 7/01
+observationnaly, :Omega:£.m,0.£ and :Omega:£.:Lambda:,0.£		~.3¨¨~.7¨¨:Omega:£.m.£ is baryonic matter plus dark matter		notes 7/01
+:Omega:(t) =		:Sigma:(X)[:Omega:£.X.£(t)]¨¨with X being matter, radiation or cosmological constant		notes 7/01
+dark ages		400k --> 100M yr¨¨$i;neutral;i$¨¨what is :rho:£.r.£?		notes 7/01
+reionization period		100M --> 1G yr¨¨$i;formation of first stars;i$		notes 7/01
+formation hiérarchique, also ""		"bottom-up"		notes 7/01
+DM is required so that structures have		time to grow		notes 7/01
+comparaison low density/high density gazes		between galaxies ==> ionized¨¨inside galaxies ==> neutral once again		notes 7/01
+what is ... and ... accretion ?		hot and cold		notes 7/01
+bimodality is the ... vs ... plane		color vs mass		notes 7/01
+young stars tend to be ... and emit ...		massive and short-lived¨¨in UV		notes 7/01
+old stars tend to be ... and emit ...		less massive and long-lived¨¨in IR		notes 7/01
+on peut estimer ... d'une galaxie avec ... de ses étoiles		l'âge d'une galaxie¨¨la couleur de ses étoiles		notes 7/01
+the green ... is mostly made of ...		valley¨¨red quenched spirals?		notes 7/01
+early type ==>¨¨late type ==>		~ old galaxies¨¨~ young galaxies		notes 7/01
+volume comobile est ... à grand z mais la ...		plus petit¨¨quantité de matière reste ~ constante		notes 7/01
+z = 2, looking back time :		10Gyr		notes 7/01
+SFR		Star Foramtion Rate		notes 7/01
+AGN		Active Galactic Nuclei:¨¨An Active Galactic Nucleus (AGN) is the core of a galaxy powered by accretion onto a super-massive black hole (SMBH). The resulting energy output is distributed over a wide range of the electro-magnetic spectrum, from Radio to IR, UV up to X-ray and Gamma-Ray bands.		esa 7/01
+SF indications		UV, emission lines like H:alpha:		notes 7/01
+la raie à 21cm est produite parle gaz		HI¨¨($i;"h un";i$)		notes 7/01
+1 erg =		10!-!!7! J		notes 7/01
+isophotal contours		contours of constant surface brightness		notes 7/01
+half-life radius¨¨$y.==>.y$ half-light radius		coutours that contains half of the source flux		notes 7/01
+what to say about dust in UV and in IR		UV : absorbs¨¨IR : emits		notes 7/01
+... dust-to-gas mass ratio for high metallicity		high		notes 7/01
+.  pb, où commence la galaxie  		.  où commence les amas globulaires  		live 14/01
+.  dichotomie, dans le plan masse-couleur  		.  entre les étoiles "bleue" et "rouge"  		live 14/01
+.  1 + z =  		= a(t£.obs.£)/a(t£.em.£)  		live 14/01
+.  UV light traces SF because  		.  emitted by massive and short-lived stars  		live 14/01
+.  si l'on regarde dans l'IR, on regarde  		.  lé étoiles vieilles, et donc la distribution de matière la plus représentative d'une galaxie  		live 14/01
+formation de disque		gas is dissipative : loses energy through radiation¨¨gas collapses...¨¨...		live 14/01
+surface brightness		:img:pgal/capt/26/0713.png		part1 22/98
+les vitesses circulaires s'ajoutent de manière		quadratique¨¨car les potentiels s'ajoutent additivement		live 14/01
+puisque en général le rapport Masse sur Luminosité comporte une part		d'incertitude importante, la fraction de DM nécessaire pour expliquer la rotation peut varier de manière importante		live 14/01 (39/100)
+gaz neutre est très utile notamment pour		obtenir les courbes de rotation		live 14/01
+galaxie floculante		?		live 14/01
+bras spiraux dans les grand-design		ondes de densité¨¨made of different material as time goes by¨¨compression avec ondes de densité¨¨H:alpha:...		live 14/01
+bras spiraux peuvent-être des bras dits		matériaux, ~constitués de la même matière ==> flocculent¨¨regions of SF stretched by differential rotation likely short-lived bc carac time shorter than galaxy life		live 14/01
+winding problem		:Omega:(r, t) decreases with r		live 14/01
+la vitesse angulaire de rotation du gaz peut être différente de		la vitesse angulaire des bras spiraux		live 14/01
+SFR expressed in¨¨(ODG)		M:sol: per year¨¨a few M:sol:/yr¨¨some local galxies "starburst galaxies" 100 M:sol::yr		live 14/01
+SFR can be estimated from		UV rad, récente <10!8!yr ; M > 5M:sol:¨¨gas emission lines (H:alpha: ==> recombinaison of gas recently ionised by UV), très récente <2 10!7!yr ; M > 10M:sol:¨¨far infrared continuum (light reemitted by dust)		live 14/01
+surfacic density		:Sigma:£.SFR.£ :alpha: :Sigma:$;1.4;$£.gas.£¨¨1.4 +- 0.15¨¨$i;Kennicut-Schmidt law;i$ 1998		live 14/01
+GMC		Giant Molecular Clouds¨¨mass 10!5! -- 10!6! M:sol:¨¨density 100-500 cm!-!!3!¨¨T = 10K¨¨tpical lifetime ~ 10Myr¨¨SFR low, regulated by turbulence		live 14/01
+what is self-shielding in GMC		Dissociated by UV radiation background but can self-shield : H2 molecules at the edge of a cloud absorb all photons at certain wavelengths, so that molecules deeper in the cloud 'see' virtually no photons at all, and are not dissociated.		live 14/01
+baryonic mass fraction of cold and warm in spirals		f£.g.£ = M£.g.£/(M£.g.£ + M*)¨¨with M£.g.£ gas mass of cold ~10-100K to warm 10!4!K¨¨M* stellar mass¨¨f£.g.£ ~5% to 25%		live 14/01
+bars detected in ~		2/3 of small redshift galaxies¨¨althought JWST changes our decriptions of higher z galaxies		live 14/01
+Tully-Fisher relation		relation between luminosity of disc galaxies and their maximal rotation velocity¨¨L£.X.£ :alpha: V$;:alpha:X;$£.max.£¨¨:alpha:X depending on the band¨¨ex, :alpha:£.I.£ = 3.44		live 14/01
+Tully Fisher exponent range		:alpha:£.X.£ from 2.5 in B to 4 in...		live 14/01
+surface brightness profiles of elliptical galaxies		Sersic¨¨R dans l'exponentielle est élevé à une puissance 1/n, n allant de 1 à 4		live 14/01
+mag absolue, M est une mesure de		la masse stellaire		live 14/01
+isophotes for elliptical are typically		boxy for massive¨¨disky for less massive		live 14/01
+elliptical have in general, about rotation		little rotation		live 14/01
+elliptical, relation between what (3 variables)		kinematics ==> through central velocity dispersion¨¨surface brightness¨¨and size (R£.e.£)¨¨==> plan fondamental		live 14/01
+elliptical, have gas that is ... and ... form stars		hot, 10!7! K, ionized and emitting in X-ray¨¨can barely form stars		live 14/01
+galaxies merge because of		dynamical friction¨¨massive body attract less massive in their path, then less massive attract back the most massive body, hence drag, hence clumping¨¨decceleration :alpha: M, darg force :alpha: M!2!¨¨can cause orbital decay		live 14/01
+tides depends on the mass ... of the ...		distribution¨¨companion¨¨can strech galaxies		live 14/01
+tidal tails		thin tails of gas and stars formed by tiddal stretching of "cold" matter		live 14/01
+what is tidal stripping		mass loss experienced by satellite due to tidal field of massive host¨¨d|TS|/dr < 0, where r is distance between the two bodies		live 14/01
+when galaxies merge, what to say about the relationship between gas and SFR?		gas can be compressed at the centre of the newly formed galaxy to form new stars		live 14/01
+starburst galaxies, depletion time		t£.dep.£ =def= M£.gas.£ /|M£.gas.£:dot:¨¨t£.dep.£ =def= M£.gas.£ /SFR, car def de SFR		live 14/01
+SFR =def=		M*:dot:		live 14/01
+log(t£.dep.£) =		log(:Sigma:£.gas.£/:Sigma:£.SFR.£)		live 14/01
+galaxy clusters		largest potentially virialized structures in the UNiverse¨¨M ==> 10!1!!4! to 10!1!!5! M:sol:		live 14/01
+in clusters, jellysfish galaxies are causes by		ram-pressure stripping from the hot ICM gas¨¨a tail revealing the interaction		live 14/01
+ram-pressure stripping		dynamical pressure :rho:£.ICM.£V!2! of the Intra-Cluster Medium gas is exterted on the gas of a disc galaxy¨¨preferentially low-surface density parts ==> outskirt of discs¨¨possibily negative (removal of gas) or positive (compression of gas)		live 14/01
+transformation of galaxies in clusters (three effects)		cannibalism¨¨ram-pressure stripping¨¨strangulation		live 14/01

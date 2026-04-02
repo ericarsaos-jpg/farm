@@ -1,0 +1,86 @@
+
+#	‾ ⁰ ¹ ² ³ ⁴ ⁵ ⁶ ⁷ ⁸ ⁹ α β γ δ ε ζ η θ ι κ λ μ ν ξ ο π ρ ς σ τ φ χ ψ ω Γ Δ Θ Λ Ξ Π Σ Φ Ψ Ω ≃ ∈ ≡ ∃ ⎕
+#	𝔸 𝔹 ℂ 𝔻 𝔼 𝔽 𝔾 ℍ 𝕀 𝕁 𝕂 𝕃 𝕄 ℕ 𝕆 ℙ ℚ ℝ 𝕊 𝕋 𝕌 𝕍 𝕎 𝕏 𝕐 ℤ 𝕒 𝕓 𝕔 𝕕 𝕖 𝕗 𝕘 𝕙 𝕚 𝕛 𝕜 𝕝 𝕞 𝕟 𝕠 𝕡 𝕢 𝕣 𝕤 𝕥 𝕦 𝕧 𝕨 𝕩 𝕪 ⅀ ∏
+#	⊗ ⊙ ⊕ ∞ ⟨ ⟩ ⟪ ⟫ ⟦ ⟧ ❰ ❱ ❮ ❯ ⌈ ⌉ ⌊ ⌋ ⦇ ⦈ - – — ‐ ‚ „ “ ” ‘ ’
+#	†
+#	∇ ∂ ∂∂ ∫ ∙ 𝕩 𝕪
+#	∂𝕪/∂𝕩 ∂𝕩/∂𝕪 𝕩∙ 𝕪∙
+#	Α α Β β Γ γ Δ δ Ε ε Ζ ζ Η η Θ θ Ι ι Κ κ Λ λ Μ μ Ν ν Ξ ξ Ο ο Π π Ρ ρ Σ σ ς Τ τ Υ υ Φ φ Χ χ Ψ ψ Ω ω
+#	invisible char >>>ㅤ<<<
+#
+flux bolométrique		:img:objcomp/capt/25/0130.png		poly annexeA p313
+magnitude apparente bolométrique		:img:objcomp/capt/25/0131.png		poly annexeA p313
+une émission non thermique est due		à des particules en dehors de l'équilibre thermodynamique¨¨==> quels processus ?		poly annexeA p313
+loi du déplcacement de Wien		:img:objcomp/capt/25/0132.png		poly annexeA p313
+on définit la temprérature effective comme		la température d'un corps noir de même surface et de même luminosité bolométrique que l'astre		poly annexeA p314
+loi de Stefan		:img:objcomp/capt/25/0133.png		poly annexeA p314
+effet Doppler		:img:objcomp/capt/25/0134.png		poly annexeA p314
+effet Doppler relativiste		:img:objcomp/capt/25/0135.png		poly annexeA p314
+troisième loi de Kepler		:img:objcomp/capt/25/0136.png		poly annexeA p314
+module de distance		:img:objcomp/capt/25/0137.png		poly annexeA p315
+méthode de Baade-Wesselink		:img:objcomp/capt/25/0138.png		poly annexeA p315
+mesure de masse avec la troisième loi de Kepler		:img:objcomp/capt/26/0940.png		poly annexeA p315
+définition de l'intensité spécifique :I:_nu		:img:objcomp/capt/25/0184.png		poly annexeB p316
+d'où vient le cos(:theta:) dans l'expression de :I:_nu ?		:img:objcomp/capt/25/0185.png		poly annexeB p316
+obtention du flux à partir de :I:_nu		:img:objcomp/capt/25/0186.png		ploy annexeB p316
+obtention de la pression radiative à partir de :I:_nu $i;(la quantité de mouvement d'un photon est E/c);i$		:img:objcomp/capt/25/0187.png		poly annexeB p316
+obtention de la densité d'énergie à partir de :I:_nu		:img:objcomp/capt/25/0188.png		poly annexeB p316
+équation de transfert fondamentale		:img:objcomp/capt/25/0189.png		poly annexeB p317
+opacité Thomson		:img:objcomp/capt/25/0190.png		poly annexeB p317
+loi de Kramers		:img:objcomp/capt/25/0191.png		poly annexeB p317
+géométrie plan-parallène, figure		:img:objcomp/capt/25/0192.png		poly annexeB p318
+section efficace de l'intérieur stellaire, ou section efficace Thomspn		:img:objcomp/capt/25/0356.png		poly annexeB p317
+transfert, $i;nuage plan parrallèle;i$		:img:objcomp/capt/25/0433.png		poly annexeB p318
+transfert, intérieur stellaire		:img:objcomp/capt/25/0434.png		poly annexeB p318
+effet d'assombrissement centre bord, figure		:img:objcomp/capt/25/0435.png		poly annexeB p319
+dans le régime optiquement épais, la loi de Kirchoff implique		:I:_nu = :B:_nu(T)		poly annexeB p319
+loi de Krichoff, approximation de Rosseland		:img:objcomp/capt/25/0436.png		poly annexeB p319
+loi de Kramers		:img:objcomp/capt/25/0437.png		poly annexeB p317
+l'expression de la section efficace Thomson est la même pour un proton en changeant		m£.e.£ en m£.p.£ ce qui rend la section efficace ~1800² fois plus faible		poly annexeB p317
+température de surface et température centrale		:img:objcomp/capt/25/0438.png		poly annexeB p320
+T£e.£, en fonction de T£.i.£, pour une étoile		T£.e.£ = (16/3 lbar/R)!1!/!4! T£.i.£		poly annexeB p320
+on peut retrouver de manière très simple la relation entre T£.e.£ et T£.i.£ ...		:img:objcomp/capt/25/0439.png		poly annexeB p320
+force excercée par le rayonnement		:img:objcomp/capt/25/0440.png		poly annexeB p320
+force pressante exercée par le rayonnement sur la matière par unité de masse		:img:objcomp/capt/25/0441.png		poly annexeB p320
+force excercée par le rayonnement sur la matière par unité de masse		:img:objcomp/capt/25/0442.png		poly annexeB p320
+la photosphère correspond à...		:img:objcomp/capt/25/0443.png		poly annexeC p321
+zone de formation du spectre		:img:objcomp/capt/25/0444.png		poly annexeC p321
+les raies d'absorption		:img:objcomp/capt/25/0445.png		poly annexeC p321
+courbe de croissance, figure		:img:objcomp/capt/25/0446.png		poly annexeC p322
+courbe de croissance, explicitée		:img:objcomp/capt/25/0447.png		poly annexeC p322
+type spectral des étoiles, figure		:img:objcomp/capt/25/0448.png		poly annexeC p323
+profil de raie "P Cygni"		:img:objcomp/capt/25/0449.png		poly annexeC p324
+on appelle $i;équation d'état;i$ ou EOS pour $i;equation of state;i$		la relation entre les différentes propriétés thermodynamiques d'un élément de matière¨¨Pour une composition donnée, elle permet de déterminer la pression, l'énergie interne, l'entropie, etc. en fonction de la température et de la masse volumique		poly annexeD p325
+:alpha: = EOS(:beta:)		:alpha: ==> pression, énergie interne, entropie...¨¨:beta: ==> température, masse volumique		poly annexeD p325
+calcul de la pression cinétique		:img:objcomp/capt/25/0450.png		poly annexeD p325
+EOS, statistique des fermions et des bosons, température, potentiel chimique et densité volumique		:img:objcomp/capt/25/0451.png		annexeD p325
+EOS, statistique des fermions et des bosons, densité d'énergie interne et pression		:img:objcomp/capt/25/0452.png		annexeD p325
+:int:(0, +:infty:)[x^n/(e^x - 1)]dx =		:Gamma:(n + 1):zeta:(n + 1)		annexeD p326
+valeurs utiles des fonction Gamma et Zeta		:img:objcomp/capt/25/0453.png		annexeD p326
+EOS, gaz de photons		:img:objcomp/capt/25/0454.png		annexeD p326
+:Gamma:(3) =		3¨¨$y.==>.y$ c'est en fait 2¨¨¤¤et :Gamma:(x) = :int:(0, :infty:)[e$;-t;$ t$;x - 1;$ dt]		annexeD p326
+:Gamma:(4) =		6		annexeD p326
+:zeta:(3) =		1.202		annexeD p326
+:zeta:(4) =		:pi:!4!/90		annexeD p326
+régime non relativiste		kT << mc²		annexeD p326
+EOS, fermions, pression thermique ou de dégénérescence ?¨¨==> gaz de fermions non relativistes		:img:objcomp/capt/25/0455.png		annexeD p326
+EOS, gaz de fermions non relativistes, et non dégénérés (GP classique non reltiviste)		:img:objcomp/capt/25/0456.png		annexeD p327
+EOS, gaz de fermions ultra-relativistes		:img:objcomp/capt/25/0457.png		annexeD p327
+EOS, gaz de fermions ultra-relativistes et non-dégénérés (GP classique ultra-relativiste)		:img:objcomp/capt/25/0459.png		annexeD p327
+la dégénéréscence correspond à la limite à		température nulle		annexeD p328
+gaz de fermions dégénérés à température nulle		:img:objcomp/capt/25/0460.png		annexeD p328
+EOS, gaz dégénéré de fermions à température nulle		:img:objcomp/capt/25/0461.png		annexeD p329
+EOS, gaz dégénéré de fermions à température nulle et à basse densité (régime dégénéré NR)		:img:objcomp/capt/25/0462.png		annexeD p329
+EOS, gaz dégénéré de fermions à température nulle et à haute densité (régime dégénéré UR)		:img:objcomp/capt/25/0463.png		annexeD p329
+coordonnées (cartésiennes, cylindriques, sphériques) ==> position, ~r		:img:objcomp/capt/25/0464.png		annexe p344
+coordonnées (cartésiennes, cylindriques, sphériques) ==> champ scalaire		:img:objcomp/capt/25/0465.png		annexe p344
+coordonnées (cartésiennes, cylindriques, sphériques) ==> gradient d'un champ scalaire		:img:objcomp/capt/25/0466.png		annexe p344
+coordonnées (cartésiennes, cylindriques, sphériques) ==> laplacien d'un champ scalaire		:img:objcomp/capt/25/0467.png		annexe p344
+coordonnées (cartésiennes, cylindriques, sphériques) ==> champ vectoriel		:img:objcomp/capt/25/0468.png		annexe p344
+coordonnées (cartésiennes, cylindriques, sphériques) ==> divergence d'un champ vectoriel		:img:objcomp/capt/25/0469.png		annexe p344
+coordonnées (cartésiennes, cylindriques, sphériques) ==> laplacien d'un champ vectoriel		:img:objcomp/capt/25/0470.png		annexe p344
+coordonnées (cartésiennes, cylindriques, sphériques) ==> rotationnel		:img:objcomp/capt/25/0471.png		annexe p344
+coordonnées (cartésiennes, cylindriques, sphériques) ==> gradient d'un champ vectoriel		:img:objcomp/capt/25/0472.png		annexe p344
+coordonnées (cartésiennes, cylindriques, sphériques) ==> champ tensoriel		:img:objcomp/capt/25/0473.png		annexe p344
+coordonnées (cartésiennes, cylindriques, sphériques) ==> divergence d'un champ tensoriel		:img:objcomp/capt/25/0474.png		annexe p344
+expansion adiabatique auto-similaire d'une onde de choc à symétrie sphérique		:img:objcomp/capt/25/0475.png		annexe p364

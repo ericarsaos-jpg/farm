@@ -1,0 +1,21 @@
+#
+#	‾ ⁰ ¹ ² ³ ⁴ ⁵ ⁶ ⁷ ⁸ ⁹ :alpha: β γ :delta: ε ζ θ ι κ :Lambda: :mu: ν ξ π :rho: :sigma: :sigma: :tau: φ ψ ω :G: :delta: Θ :Lambda: Ξ Π :sigma: Φ Ψ Ω ≃ ∈ ≡ ∃ ⎕
+#	𝔸 𝔹 ℂ 𝔻 𝔼 𝔽 :G: ℍ 𝕀 𝕁 𝕂 𝕃 𝕄 ℕ 𝕆 ℙ ℚ ℝ 𝕊 𝕋 𝕌 𝕍 𝕎 𝕏 𝕐 ℤ 𝕒 𝕓 𝕔 𝕕 𝕖 𝕗 𝕘 𝕙 𝕚 𝕛 𝕜 𝕝 𝕞 𝕟 𝕠 𝕡 𝕢 𝕣 𝕤 𝕥 𝕦 𝕧 𝕨 𝕩 𝕪 ⅀ ∏
+#	⊗ ⊙ ⊕ ∞ ⟨ ⟩ ⟪ ⟫ ⟦ ⟧ ❰ ❱ ❮ ❯ ⌈ ⌉ ⌊ ⌋ ⦇ ⦈ - – — ‐ ‚ „ “ ” ‘ ’
+#	†
+#	∇ ∂ ∂∂ ∫ ∙ 𝕩 𝕪
+#	∂𝕪/∂𝕩 ∂𝕩/∂𝕪 𝕩∙ 𝕪∙
+#
+#	bookmark : p21
+#		..		..
+:Lambda:$;:mu:;$£.:sigma:'.£ :Lambda:$;:sigma:';$£.:rho:.£ =		:delta:$;:mu:;$£.:rho:.£		SC p18
+:Lambda:$;:mu:;$£.:sigma:'.£ ... = :delta:$;:mu:;$£.:rho:.£		:Lambda:$;:sigma:';$£.:rho:.£		SC p18
+:Lambda:$;:sigma:';$£.:Lambda:.£ :Lambda:$;:Lambda:;$£.:tau:'.£ =		:delta:$;:sigma:';$£.:tau:'.£		SC p18
+... :Lambda:$;:Lambda:;$£.:tau:'.£ = :delta:$;:sigma:';$£.:tau:'.£		:Lambda:$;:sigma:';$£.:Lambda:.£		SC p18
+the non straight path has		a shorter proper time		SC p11
+a crucial feature of the spacetime interval is that the proper time between two events		measures the time elapsed as seen by an observer moving on a straight path between the events		SC ~p11
+x$;:mu:';$ =		:Lambda:$;:mu:';$£.:sigma:.£ x$;:sigma:;$		SC p12
+for x$;:mu:;$(:Lambda:) a parameterized curve, the tangent vector to the curve V(:Lambda:) is		V$;:mu:;$ = dx$;:mu:;$/d:Lambda:		SC p17
+action of the gradient on a tangent vector:		:66:£.:mu:.£:phi: :66:x$;:mu:;$/d:Lambda: = d:phi:/d:Lambda:		SC p20
+R$;:sigma:;$£.:alpha::beta::rho:.£ =		R$;:sigma:;$£.:alpha::beta::rho:.£ = :66:£.:beta:.£ :G:$;:sigma:;$£.:alpha::rho:.£ - :66:£.:rho:.£ :G:$;:sigma:;$£.:alpha::beta:.£ + :G:$;:lambda:;$£.:alpha::rho:.£ :G:$;:sigma:;$£.:beta::lambda:.£ - :G:$;:lambda:;$£.:alpha::beta:.£ :G:$;:sigma:;$£.:rho::lambda:.£		SC p122
+--endofdoc--		--endofdoc--		--endofdoc--

@@ -1,0 +1,134 @@
+
+#	‾ ⁰ ¹ ² ³ ⁴ ⁵ ⁶ ⁷ ⁸ ⁹ α β γ δ ε ζ η θ ι κ λ μ ν ξ ο π ρ ς σ τ φ χ ψ ω Γ Δ Θ Λ Ξ Π Σ Φ Ψ Ω ≃ ∈ ≡ ∃ ⎕
+#	𝔸 𝔹 ℂ 𝔻 𝔼 𝔽 𝔾 ℍ 𝕀 𝕁 𝕂 𝕃 𝕄 ℕ 𝕆 ℙ ℚ ℝ 𝕊 𝕋 𝕌 𝕍 𝕎 𝕏 𝕐 ℤ 𝕒 𝕓 𝕔 𝕕 𝕖 𝕗 𝕘 𝕙 𝕚 𝕛 𝕜 𝕝 𝕞 𝕟 𝕠 𝕡 𝕢 𝕣 𝕤 𝕥 𝕦 𝕧 𝕨 𝕩 𝕪 ⅀ ∏
+#	⊗ ⊙ ⊕ ∞ ⟨ ⟩ ⟪ ⟫ ⟦ ⟧ ❰ ❱ ❮ ❯ ⌈ ⌉ ⌊ ⌋ ⦇ ⦈ - – — ‐ ‚ „ “ ” ‘ ’
+#	†
+#	∇ ∂ ∂∂ ∫ ∙ 𝕩 𝕪
+#	∂𝕪/∂𝕩 ∂𝕩/∂𝕪 𝕩∙ 𝕪∙
+#	Α α Β β Γ γ Δ δ Ε ε Ζ ζ Η η Θ θ Ι ι Κ κ Λ λ Μ μ Ν ν Ξ ξ Ο ο Π π Ρ ρ Σ σ ς Τ τ Υ υ Φ φ Χ χ Ψ ψ Ω ω
+#	invisible char >>>ㅤ<<<
+#
+abstract, "we show that we can..."		:img:cosmo/capt/26/0632.png		paper miscon p1
+introduction -- the GR interpretation of the...		:img:cosmo/capt/26/0633.png		poper miscon p1
+probably the most common misconceptions surround...¨¨related but more subtle confusions...		:img:cosmo/capt/26/0634.png		poper miscon p1
+3 misconceptions and 1 ambiguity		miscon 1 ==> recession velocities cannot exceed the speed of light¨¨miscon 2 ==> inflation causes superluminal expansion of the universe¨¨¤¤but the normal expansion of the universe does not¨¨miscon 3 ==> galaxies with recession velocities exceeding the speed of light exist but we cannot see them¨¨ambigu 1 ==> the depiction of particle horizon on spacetime diagrams		paper miscon p.3-5
+conclusion -- we have clarified some...		:img:cosmo/capt/26/0635.png		paper miscon p9
+figure, spacetime diagrams showing the main features of the GR description of the expansion of the universe		:img:cosmo/capt/26/0636.png		paper miscon p2
+figure, velocity as a function of redshift under various assumptions		:img:cosmo/capt/26/0637.png		paper miscon p4
+figure, the traditional depiction of the particle horizon on spacetime diagrams is the...		:img:cosmo/capt/26/0638.png		paper miscon p6
+figure, supernovae time dilation factor vs redshift		:img:cosmo/capt/26/0639.png		paper miscon p7
+figure, magnitude-redshift relation for several models with data taken from Perlmutter et al.		:img:cosmo/capt/26/0640.png		paper miscon p8
+figure, the change in the redshift of a comoving object as predicted by FRW cosmology for various cosmological models		:img:cosmo/capt/26/0641.png		paper miscon p9
+discussion -- recession velocities of individual galaxies are of limited...		:img:cosmo/capt/26/0642.png		paper miscon p8
+2 -- Standard General Relativistic Description of Expansion		:img:cosmo/capt/26/0859.png		paper miscon
+3.1 -- Misconception 1 : Recession Velocities Cannot Exceed the Speed of Light¨¨A common misconception is that the expansion of the universe cannot be faster than the speed of light. Since Hubble's law predicts superluminal recession at...		:img:cosmo/capt/26/0860.png		paper miscon
+3.2 -- Misconception 2 : Inflation Causes Superluminal Expansion of the Universe but the Normal Expansion of the Universe Does Not		:img:cosmo/capt/26/0861.png		paper miscon
+3.3 -- Misconception 3 : Galaxies with Recession Velocities Exceeding the Speed of Light Exist but Cannot See Them		:img:cosmo/capt/26/0862.png		paper miscon
+3.4 -- Ambiguity : The Depiction of Particle Horizons on Spacetime Diagrams		:img:cosmo/capt/26/0863.png		paper miscon
+4 -- Observational Evidence for the General Relativistic Interpretation of Cosmological Redshifts¨¨¤¤4.1 -- Duration--Redshift Relation for Type Ia Supernovae		:img:cosmo/capt/26/0864.png		paper miscon
+4 -- Observational Evidence for the General Relativistic Interpretation of Cosmological Redshifts¨¨¤¤4.2 -- Magnitude--Redshift Relationship for SNe Ia		:img:cosmo/capt/26/0865.png		paper miscon
+4 -- Observational Evidence for the General Relativistic Interpretation of Cosmological Redshifts¨¨¤¤4.3 -- Future Tests		:img:cosmo/capt/26/0866.png		paper miscon
+5 -- Discussion		:img:cosmo/capt/26/0867.png		paper miscon
+figure 1 -- time--proper distance plane		:img:cosmo/capt/26/0868.png		paper miscon
+figure 1 -- time--comoving distance plane		:img:cosmo/capt/26/0869.png		paper miscon
+figure 1 -- conformal time--comoving distance plane		:img:cosmo/capt/26/0870.png		paper miscon
+figure 1 -- legend		:img:cosmo/capt/26/0871.png		paper miscon
+the particle horizon is		the distance light can have travelled from t = 0 to a given t¨¨particle horizon :chi:£.ph.£(t) = c :int:(0, t)[dt' /R(t')]¨¨where R(t) is the scale factor¨¨¤¤¤¤==> bonus, event horizon is the same equation but¨¨¤¤the lower bound of integration is t and the upper bound is t£.end.£		paper miscon
+the event horizon is		the distance light can travel from a given time t to t£.end.£ or t = :infty:¨¨event horizon :chi:£.eh.£(t) = c :int:(t, t£.end.£)[dt' /R(t')]¨¨where R(t) is the scale factor		paper miscon
+conformal time :¨¨a conformal time interval d:tau: is defined as		a proper time interval dt divided by the scale factor¨¨d:tau: = dt/R(t)		paper miscon
+past light cone		the comoving coordinate of a comoving object that emitted the light we see now see at time t is attained by integrating¨¨c dt = R(t) d:chi:, hence¨¨:chi:£.lc.£(t£.em.£) = c :int:(t£.em.£, t)[dt' /R(t')]		paper miscon
+what is the velocity of light through comoving coordinates		:chi::dot: = c/R¨¨where R is the scale factor		paper miscon
+proper distance, D(t) =		R(t) :chi:		paper miscon
+model used in the paper		:Lambda:CDM cosmology		p1
+four concepts bearing misconceptions :		==> particle horizon¨¨==> event horizon¨¨==> 'observable universe'¨¨==> Hubble sphere		p1
+what is the Hubble sphere ?		distance at which recession velocities equal c		p1
+we can observe galaxies that have		(and always have had) recession velocities greater than the speed of light		p1
+the expansion of the universe is the basis of		the Big Bang model		p1
+the particle horizon is		the distance light can have travelled from t = 0 to a given time t¨¨event horizon ==> the distance light can travel from a given time t to t = :infty:		p1
+the event horizon is		the distance light can travel from a given time t to t = :infty:¨¨particle horizon ==> the distance light can have travelled from t = 0 to a given time t		p2
+from Hubble law define the Hubble sphere		v£.rec.£ = HD¨¨==> the distance beyond which recession velocity exceeds the speed of light, D£.H.£ = c/H		p2
+the Hubble sphere is not		a horizon¨¨redshift does not go to infity for objects on our Hubble sphere ($i;in general;i$ ==> i.e. ?)¨¨for many cosmological models we can see beyond it		p2
+in :Lambda:CDM concordance (what?) models, what is z at the Hubble sphere?		z = 1.46¨¨no problem whoth SR ==> why?¨¨$y.==>.y$ motion is not in any observer's inertial frame		p2
+that objects can recede faster than c doesn't contradict SR, why?		because the motion is not in an observer's inertial reference frame¨¨why ? it's still in the universe, the observer is not moving...¨¨==> no observer ever overtakes a light beam, all observer measure light to be travelling at c locally		p2
+Roberston Walker metric		ds!2! = -c!2!dt!2! + R(t)!2![d:chi:!2! + S£.k.£!2!(:chi:)d:psi:!2!]¨¨with d:psi:!2! = d:theta:!2! + sin!2!(:theta:)d:phi:!2!¨¨with :theta: polar angle¨¨:phi: azimuthal angle in spherical coordinates		p106 (-96)
+what does the teardrop shape in top of figure 1 shows?		that we can observe objects that are receding faster than light¨¨==> if not it would be identical to what horizon?¨¨$y.==>.y$ to no horizon ==> it would just have the shape of a cone because there would not be any expansion of the universe and it would tend to the event horizon at t --> :infty:		p99 (-96)
+v£.tot.£ =		v£.rec.£ + v£.pec.£¨¨D:dot: = R:dot: :chi: + R :chi::dot:¨¨==> from equation (16) : propre distance D(t) = R(t):chi:		p106 (-96)
+since the radius of the Hubble sphere increases with time, some photons that were initially in a superluminally receding region		find themselves in a subluminally receding region¨¨==> they can therefore approach us and eventually reach us		p99 -96
+what does our past light cone approaches?		the cosmological event horizon as t£.0.£ --> :indty:¨¨eq 22 and 28		p99 -96
+the 'observable universe' limit is what horizon?		the particule horizon		p99 -96
+why does the particle horizon can be larger than the __ horizon?		event¨¨==> because even though we cannot see $i;events;i$ that occur beyond our event horizon, we can see objects that are beyond our current event horizon by the light they emitted a long time ago		p99 -96
+what is the comoving coordinate as a function of z?		:chi:(z) = c/R£.0.£ :int:(0, z)[dz' /H(z')]¨¨solve using :chi: = c /R:dot: to find what?		p107 -96
+as the end of the universe approaches		all objects that are not gravitationlly bound to us will be redshifted out of detectability		p99 -96
+z --> :infty: for which objects?		objects that emitted while being on our particule horizon at the time		p99 -96
+at which distance is superluminal recession predicted by Hubble's law?		D$i;proper;i$ > c/H¨¨$y.==>.y$ AN: 4.3 Gpc¨¨~ 13 Gly		p99 -96
+general relativity was derived for?		to be able to predict motion when global intertial frames were not available		p99 -96
+galaxies receding from us superluminally can be		at rest locally and motion in their local inertial frames remains well described by special relativity		p99 -96
+in SR, how does redshift arises?		from velocities		p99 -96
+in GR interpretation of the expansion, the cosmological redshifts are		an indication of velocities since the proper distance between comoving objetcs increases		p99 -96
+the velocity infered from cosmological redshift is due to		the rate of expansion of space¨¨and not movement through space ==> hence it cannot be calculated with the SR Doppler shift formulae		p99 -96
+GR relation between velocity and redshift		v£.rec.£(t, z) = c/R£.0.£ R(t):dot: :int:(0, z)[dz' /H(z')]¨¨¨¨while SR is:¨¨v£.pec.£(z) = c [(1+z)!2! - 1]/[(1+z)!2! + 1]		p99 -96
+SR relation between velocity and redshift		v£.pec.£(z) = c [(1+z)!2! - 1]/[(1+z)!2! + 1]¨¨¨¨while GR is:¨¨v£.rec.£(t, z) = c/R£.0.£ R(t):dot: :int:(0, z)[dz' /H(z')]		p99 -96
+for v£.rec.£(t, z) if GR, setting t=t£.0.£ does __ and setting t=t£.em.£ does __		yield the recession velocity today of the source that emitted at t£.em.£¨¨yield the recession velocity at the time the photons were emitted¨¨see eq 17 and 24		p99 -96
+for t* the time of emission of a photon and z* the currently observed redshift of that source, and t0 being now,¨¨compute v£.rec.£(t0, z*)/v£.rec.£(t*, z*)		R(t0):dot: /R(t*):dot:		p99 -96
+there is no dependance to what variable in the SR peculiar velocity as a function of redshift?		time		p99 -96
+at high redshifts, what to say about SR 'corrections'?		they can be more incorrect than the simple linear approximation		p99 -96
+AN, in SR interpretation, if z = 3.78, what is the 'SR' receding velocity?		v£.rec.£$;SR;$¨¨= (4.78!2!-1)/(4.78!2!+1)¨¨= .916 c		p109 -96
+AN, in SR interpretation, if z = 5.21, what is the 'SR' receding velocity?		v£.rec.£$;SR;$¨¨= (6.21!2!-1)/(6.21!2!+1)¨¨= .949 c		p109 -96
+AN, in SR interpretation, if z = 1, what is the 'SR' receding velocity?		v£.rec.£$;SR;$¨¨= (2!2!-1)/(2!2!+1)¨¨= .6 c		p109 -96
+:img:cosmo/capt/26/1039.png		..¨¨$y.==>.y$ not sure what to think about it yet¨¨$y.==>.y$ not sure what to think about it yet		p100 -96
+any expansion described by Hubble's law has		superluminal expansion for sufficiently distant objects¨¨so saying that inflation does imply superluminal is misleading		p100 -96
+in general (and in particular during inflation), objects that recede at less than the speed of light are __, and objects that recede faster than the speed of light are __		at a D < c/H¨¨at a D > c/H		p100 -96
+during inflation, what to say about the Hubble sphere?		its proper distance is constant and it is coïncident with the event horizon		p100 -96
+the Hubble sphere is, in the context of inflation, not a true event horizon because		structures that have crossed the horizon at one point can reenter after inflation stops		p100 -96
+concept of 'leaving the horizon' refers to		structures  once smaller than the Hubble sphere becoming larger than the Hubble sphere		p100 -96
+:img:cosmo/capt/26/1040.png		..		p100 -96
+at what H value is it justified to describe inflation as superluminal?		:img:cosmo/capt/26/1041.png		p100 -96
+light that is beyond the Hubble sphere has		a total velocity away from us		p101 -96
+in deccelerating universes, what behavior of H given the behavior of a:dot:?		H decreases as a:dot: decreases		p101 -96
+in accelerating universes, what behavior of H given the behavior of a:dot:?		H tends to decreases since a:dot: increases more slowly than a		p101 -96
+if H:dot: > 0 then what relation between a and its time derivatives?		a:dot:!2! /a!2! < a:dot::dot: /a¨¨a:dot:!2! < a:dot::dot: a		p101 -96
+if H:dot: < 0 then what relation between a and its time derivatives?		a:dot:!2! /a!2! > a:dot::dot: /a¨¨a:dot:!2! > a:dot::dot: a		p101 -96
+suppose that the Hubble sphere recedes faster than the photons immediately outside it, and write a relation between D£.H.£:dot:, v£.rec.£ and c		D£.H.£:dot: = v£.rec.£ - c¨¨the photons can then end up in a subluminal region¨¨$y.==>.y$ but why?¨¨$y.==>.y$ it's actually $i;not;i$ an equality, it is an $i;inequality;i$¨¨==> D£.H.£:dot: > v£.rec.£ - c¨¨then photons will be caught up by the hubble sphere		p101 -96
+:img:cosmo/capt/26/1041.png		..		p101 -96
+:img:cosmo/capt/26/1042.png		..¨¨$y.==>.y$ do note that when the hubble sphere overtakes the past light cone, its slope is vertical ==> at that point, photons are neither approaching nor going away from us		p101 -96
+what to say about the most distant objects we can see now?		:img:cosmo/capt/26/1042.png		p101 -96
+for (:Omega:£.M.£, :Omega:£.:Lambda:.£) = (.3, .7), compute the redshift at which galaxies are receding faster than c		z = 1.46		p101 -96
+the particle horizon, not the Hubble sphere, marks		the size of our observable universe because we cannot have received light from, or sent light to, anything beyond the particle horizon		p101 -96
+the effective particle horizon is the		last scattering surface, i.e. the CMB, at z ~1100		p101 -96
+receding velocity of the CMB now and at emission		3.2c¨¨58.1c, assuming (:Omega:£.M.£, :Omega:£.:Lambda:)¨¨show it by calculation		p101 -96
+special cases where the Hubble sphere is a horizon (3 cases)		see footnote 5. p101 -96¨¨$y.==>.y$ if expansion is exponential, i.e. R(t) = R£.0.£ e$;Ht;$¨¨==> during inflation¨¨==> asymptotical limit of FWR enternally expanding universe		p101 -96
+proper distance is the		spatial geodesic measured along a hypersurface of constant time (as defined in the RW metric)¨¨it is the distance measured along a line of sight by a series of infinitesimal comoving rulers at a particular time		p105 -96
+proper distance eq		D = R:chi:¨¨at time t, between an observer at the origin and a distant galaxy is defined to be along a surface of constant time ==> dt = 0¨¨and we are interested in the radial diatnce so d:psi: = 0		p105 -96
+luminosity distance eq		D£.L.£ = R S£.k.£(:chi:) (1 + z)		p105 -96
+angular size distance eq		D£.:theta:.£ = R S£.k.£(:chi:) (1 + z)!-!!1!¨¨==> it should be the physical size of the object divided by the angle it subtends on the sky¨¨althought here the distance is the comoving distance		p105 -96
+d:psi:!2! =		d:theta:!2! + sin!2!(:theta:)d:phi:!2!¨¨with :theta: polar angle¨¨:phi: azimuthal angle in spherical coordinates		p106 -96
+S£.k.£(:chi:) =		sin :chi: ==> k = 1, closed universe¨¨:chi: ==> k = 0, flat universe¨¨sin :chi: ==> k = - 1, open universe		p106 -96
+we cannot sweep __ and __ under the rug if...		distance¨¨velocity¨¨we want to explain the cosmological redshift		p104 -96
+what suggests that higher redshift galaxies are more __ and receding __ than lower redshift galaxies?		distant¨¨faster¨¨==> the host of low redshift distance measures and the multitude of available evidence for the Big Bang model		p104 -96
+superluminal recession is a feature of all		expanding cosmological models that are homogeneous and isotropic		p105 -96
+superluminal recession does not contradict SR because		the motion does not ovvur in any observer's inertial frame		p105 -96
+all observers measure light locally to be travelling at		c and nothing ever overtakes a photon		p105 -96
+even during inflation, objects with __ recede subluminally and objects with __ recede superluminally		D < c/H¨¨D > c/H¨¨and precisely the same relationship holds for non-inflationary expansion		p105 -96
+why the Hubble sphere is not a horizon, in one sentence		-- we routinely observe galaxies that have, and always have had, superluminal recession velocities		p105 -96
+the duration of supernovae light curve shows that		models predicting no expansion(eg. tired light) are in conflict with observation		p106 -96
+the magnitude-redshift data from supernovae shows that		mSR interpretation of cosmological redshift is ruled out at ~23 :sigma:		p106 -96
+the GR descritpion of the expansion of the universe		agrees with observations, and does not need any modifications for v£.rec.£ > c		p106 -96
+differentiate proper distance and obtain the theoretical form of which law		  D(t):dot:¨¨= v£.rec(t, z)¨¨= R(t):dot: :chi:(z) -- (when :chi::dot: = 0)¨¨= H(t)D(t)		p106 -96
+:chi:(z) is the		comoving coordinate associated with a galaxy observed today at redshift z¨¨at this fixed comoving coordinates, z changes with time		p106 -96
+dz/dt0 =		H£.0.£(1 + z) - H£.em.£¨¨H£.em.£ = R£.em.£:dot: /R£.em.£ is Hubble's constant at the time of emission		p104 -96
+does the recession velocity of a comoving galaxy change with time?		yes¨¨==> because R(t):dot: changes with time		p106 -96
+the current recession velocity of a galaxy is given by		v£.rec.£ = R£.0.£:dot: :chi:(z)		p106 -96
+the recession velocity of an emitter at the time it emitted the light we observe is		the velocity at points along our past light cone		p106 -96
+differentiate proper distance, allowing :chi: to vary		       D:dot:¨¨     = R:dot: :chi: + R :chi::dot:¨¨v£.tot.£ = v£.rec.£ + v£.pec.£		p106 -96
+what is the peculiar velocity of light, and write v£.tot.£		always c¨¨v£.tot.£ = v£.rec.£ - c		p106 -96
+how do you obtain the comoving distance between an observer at the origin and a galaxy observed to have a redshift z(t)?		set ds = 0 to measure along the path of a photon¨¨set d:psi: = 0 to measure radial distance¨¨==> c dt = R(t) d:chi:¨¨hence peculiar velocity of a photon, R(t) :chi::dot: = c		p106 -96
+the velocity of light is __ through comoving coordinates		not constant¨¨:chi::dot: = c/R		p106 -96
+1 + z as a function of the scalefactor		R£.0.£ /R(t)		p107 -96
+conformal time		d:tau: = dt/R(t)		p107 -96
+do comoving coordinates in terms of observables		..		p107 -96
+do H(z) using Friedmann equation		..		p107 -96
+do R(t):dot: using Friedman equation		..		p107 -96
+give the expression of H(z) writen in the paper and then compare it with the one used in class		:img:cosmo/capt/26/1055.png		p11
+give the expression of H(z) writen in class and then compare it with the one used in the paper		:img:cosmo/capt/26/1054.png		p24 poly
+AN¨¨give a condition on H:dot:, given the present H£.0.£ value, so that the Hubble sphere recedes faster than c		D£.H.£:dot: > c¨¨H:dot: < -H!2!¨¨==> given H£.0.£ = 2.3 10!-!!1!!8! s!-!!1!¨¨H:dot: < -1.59 10!-!!1!!6! km/s/Mpc		computed on pad
+--endofdoc--		--endofdoc--		--endofdoc--

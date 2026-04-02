@@ -1,0 +1,5 @@
+:img:rayonnement/capt/26/1320.png		:img:rayonnement/capt/26/1321.png		c2
+:img:rayonnement/capt/26/1322.png		:img:rayonnement/capt/26/1323.png		c2
+:img:rayonnement/capt/26/1324.png		:img:rayonnement/capt/26/1325.png		c2
+:img:rayonnement/capt/26/1326.png		:img:rayonnement/capt/26/1327.png		c2
+:img:rayonnement/capt/26/1328.png		:img:rayonnement/capt/26/1329.png		c2

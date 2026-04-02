@@ -1,0 +1,70 @@
+#
+#	‾ ⁰ ¹ ² ³ ⁴ ⁵ ⁶ ⁷ ⁸ ⁹ α β γ δ ε ζ η θ ι κ λ μ ν ξ ο π ρ ς σ τ φ χ ψ ω Γ Δ Θ Λ Ξ Π Σ Φ Ψ Ω ≃ ∈ ≡ ∃ ⎕
+#	𝔸 𝔹 ℂ 𝔻 𝔼 𝔽 𝔾 ℍ 𝕀 𝕁 𝕂 𝕃 𝕄 ℕ 𝕆 ℙ ℚ ℝ 𝕊 𝕋 𝕌 𝕍 𝕎 𝕏 𝕐 ℤ 𝕒 𝕓 𝕔 𝕕 𝕖 𝕗 𝕘 𝕙 𝕚 𝕛 𝕜 𝕝 𝕞 𝕟 𝕠 𝕡 𝕢 𝕣 𝕤 𝕥 𝕦 𝕧 𝕨 𝕩 𝕪 ⅀ ∏
+#	⊗ ⊙ ⊕ ∞ ⟨ ⟩ ⟪ ⟫ ⟦ ⟧ ❰ ❱ ❮ ❯ ⌈ ⌉ ⌊ ⌋ ⦇ ⦈ - – — ‐ ‚ „ “ ” ‘ ’
+#	†
+#	∇ ∂ ∂∂ ∫ ∙ 𝕩 𝕪
+#	∂𝕪/∂𝕩 ∂𝕩/∂𝕪 𝕩∙ 𝕪∙
+#	Α α Β β Γ γ Δ δ Ε ε Ζ ζ Η η Θ θ Ι ι Κ κ Λ λ Μ μ Ν ν Ξ ξ Ο ο Π π Ρ ρ Σ σ ς Τ τ Υ υ Φ φ Χ χ Ψ ψ Ω ω
+#
+#
+FTO, i.e.		fonction de transfert optique		coursG2 p3
+FTO(u, v) =		:int::int: P*(u', v')P(u'-u, v'-v)du'dv'¨¨c'est la fonctin d'autocorrélation de la pupille, où P(u, v) décrit la géomatrie de la pupille		coursG2 p3
+FTO, en image		:img:_capture/25/0084.png		coursG2 p3
+la FTO est un nombre		complexe¨¨FTO = Fonction de Transfert de Modulation x exp$;i Fonction de Transfert de Phase;$¨¨FTM = |FTO|		coursg p4
+pupille circulaire, PSF, FTO		:img:_capture/25/0085.png		coursG2 p6
+pupille circulaire, PSF, FTO, £.en 2D.£		:img:_capture/25/0090.png		coursG2 p6
+pupille ovale, PSF, FTO		:img:_capture/25/0086.png		coursG2 p7
+pupille circulaire avec masque circulaire intérieur, PSF, FTO		:img:_capture/25/0087.png		coursG2 p8
+pupille circulaire avec masque circulaire intérieur, PSF, FTO, £.en 2D.£		:img:_capture/25/0091.png		coursG2 p8
+pupille circulaire avec masque en X, PSF, FTO		:img:_capture/25/0088.png		coursG2 p9
+revoir GA2 p11		.		coursG2 p11
+fréquence de coupure ?		D/:lambda:¨¨mais pas dimensionné ??		coursG2 p11
+la tubulence atmosphérique se comporte comme un		filtra passe bas de fréquence de coupure r£.0.£/:lambda:		coursG2 p11
+la plus grande fréquence détectable est		la fréquence ed coupure de la FTO		coursG2 p12
+les aberration optiques sont		les avances ou retards de phase sur la section du faisceau ==> phase de l'onde¨¨les variations de transmission d'intensité sur la section du faisceau		coursG2 p16
+on ramène les aberrations du système optique dans la pupille avec		une aberration de transimission et une aberration de phase¨¨i.e. :psi:(u, v) = P(u, v)a(u, v)exp$;i:phi:(u, v);$¨¨où a relève de la transmission¨¨:phi: relève de la phase		coursG2 p16
+impact des aberrations, statiques		:img:_capture/25/0092.png		coursG2 p17
+impact des aberrations, statiques quelconques		:img:_capture/25/0095.png		coursG2 p20
+impact des aberrations, statiques, astigmatisme		:img:_capture/25/0093.png		coursG2 p18
+polynômes de Zernike, quelles sont les colonnes ?		:img:_capture/25/0094.png		coursG2 p19
+la punchline des aberrations ?		on perd des informations		coursG2 p21
+qu'est-ce que sont les freeform optics		des optiques sans axe ou centre de symétrie		coursG p22
+la scintillation		fluctuation de l'amplitude de l'onde		coursG2 p24
+l'effet dominant de l'atmosphère terrestre		fluctuation de la phase de l'onde :phi:(u, v, t)		coursG2 p24
+à travers l'atmosphère, le temps caractéristique de stabilité de la phase est		quelques milisecondes		coursG2 p24
+modèle de turbulence atmosphérique		plusieurs couches turbulentes¨¨turbulence de type Kolmogorov ==> énergie cinétique des particules E£.c.£(:kappa:) $;:alpha;$ :kappa:!5!/!3!, où :kappa: est la fréquence spatiale		coursG2 p25
+différence de marche achromatique, ex		:phi: $;:alpha:;$ :lambda:!-!!1!		coursG2 p26
+effet de la turbulence atmosphérique sur l'image		:img:_capture/25/0096.png		coursG2 p27
+quelle résolution angulaire en présence de turbulence		:lambda:/r£.0.£¨¨où r£.0.£ est le paramètre de Fried		coursG2 p27
+l'atmosphère est un filtre		passe-bas		coursG2 p28
+résolution angulaire théorique d'un télescope		:lambda:/D		coursG2 p29
+seeing =		:lambda:/r£.0.£ ==> $;:alpha:;$ :lambda:!-!!1!/!5!¨¨avec r£.0.£ $;:alpha:;$ :lambda:!6!/!5!		coursG2 p29
+temps de corrélation :tau:£.0.£ =		0.314 r£.0.£/v, avec v la vitesse moyenne transverse du vent		coursG2 p29
+r£.0.£ =		:lambda:/seeing¨¨~ 20cm		coursG2 p30
+au sol la résolution angulaire est		la même pour tous les télescope dont D > r£.0.£		coursG2 p31
+l'optique adaptative permet de		compenser les effets de l'atmosphère		coursG2 p31
+spectre spatial réstitué jusqu'à ... grâce à l'OA		:img:_capture/25/0098.png		coursG2 p33
+la lune, avec ou sans OA		:img:_capture/25/0099.png		coursG2 p35
+principe de la SCAO		:img:_capture/25/0100.png		coursG2 p36
+principe de l'OA		mesure les différences de marche en temps réel avec l'analyse de la surface d'onde¨¨compense ces ddm avec contrôleur et correcteur optique ==> nécessité d'un miroir déformable pour introduire des ddm achromatique		coursG2 p36
+l'objectif de l'analyse de la surface d'onde est		de mesurer la phase du champ électrique		coursG2 p40
+quand l'objet est de faible luminosité on préfère		utiliser une large bande spectrale pour augmenter le rapport sigbal sur bruit		coursG2 p40
+où doit-on mesurer la phase ?		OA classique ==> en plan pupille¨¨Imagerie haute dynamique ==> en plan focal		coursG2 p40
+si on est en optique ou en infrarouge, on mesure ..., donc comment mesurer la phase ?		l'intensité¨¨donc on peut mesurer la dérivée première de la phase (Shack-Hartmann)¨¨ou la seconde¨¨ou codage par des interférences spatiales ou temporelles		coursG2 p40
+le déplacement du spot est		proportionnel à la dérivér première de la phase		coursG2 p41
+déplacement de cx et cy, lien avec la phase		:img:_capture/25/0101.png		coursG2 p42
+variance de la différence de phase mesurée, première contribution		:img:_capture/25/0102.png		coursG2 p43
+variance de la différence de phase mesurée, deuxième contribution		:img:_capture/25/0103.png		coursG2 p43
+excercice Shack-Hartmann		:img:_capture/25/0104.png		coursG2 p45
+analyseur pyramide, schéma		:img:_capture/25/0105.png		coursG2 p46
+modulation de l'analyseur pyramide		:img:_capture/25/0106.png		coursG2 p47
+optique adaptative, schéma		:img:_capture/25/0107.png		coursG2 p52
+le critère de performance, Strehl (SR), calculé sur des longues poses		:img:_capture/25/0108.png		coursG2 p61
+si le télescope est sans obstruction centrale, c'est une PSF sans phase donc		une tache d'Airy		coursG2 p61
+SR =		exp$;-:sigma:£.:phi:.£!2!;$¨¨avec :sigma:£.:phi:.£ la variance spatiale de la phase dans la pupille		coursG2 p61
+équilibrer le budget d'erreur		:img:_capture/25/0109.png		coursG2 p64
+NACO/VLT, un exemple de performance		:img:_capture/25/0110.png		coursG2 p71
+SCOA		single conjugated adaptive optics		coursG2 p81
+limite de la SCAO		déccorélation angulaire de la surface d'onde (anisoplanétisme)¨¨angle d'isoplanétisme : 3'' à :lambda: = 0.5µm¨¨18 '' à :lambda: = 2.2µm		coursG2 p81
+NGS		natural guide star		coursG2 p81

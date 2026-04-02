@@ -1,0 +1,62 @@
+
+#	‾ ⁰ ¹ ² ³ ⁴ ⁵ ⁶ ⁷ ⁸ ⁹ α β γ δ ε ζ η θ ι κ λ μ ν ξ ο π ρ ς σ τ φ χ ψ ω Γ Δ Θ Λ Ξ Π Σ Φ Ψ Ω ≃ ∈ ≡ ∃ ⎕
+#	𝔸 𝔹 ℂ 𝔻 𝔼 𝔽 𝔾 ℍ 𝕀 𝕁 𝕂 𝕃 𝕄 ℕ 𝕆 ℙ ℚ ℝ 𝕊 𝕋 𝕌 𝕍 𝕎 𝕏 𝕐 ℤ 𝕒 𝕓 𝕔 𝕕 𝕖 𝕗 𝕘 𝕙 𝕚 𝕛 𝕜 𝕝 𝕞 𝕟 𝕠 𝕡 𝕢 𝕣 𝕤 𝕥 𝕦 𝕧 𝕨 𝕩 𝕪 ⅀ ∏
+#	⊗ ⊙ ⊕ ∞ ⟨ ⟩ ⟪ ⟫ ⟦ ⟧ ❰ ❱ ❮ ❯ ⌈ ⌉ ⌊ ⌋ ⦇ ⦈ - – — ‐ ‚ „ “ ” ‘ ’
+#	†
+#	∇ ∂ ∂∂ ∫ ∙ 𝕩 𝕪
+#	∂𝕪/∂𝕩 ∂𝕩/∂𝕪 𝕩∙ 𝕪∙
+#	Α α Β β Γ γ Δ δ Ε ε Ζ ζ Η η Θ θ Ι ι Κ κ Λ λ Μ μ Ν ν Ξ ξ Ο ο Π π Ρ ρ Σ σ ς Τ τ Υ υ Φ φ Χ χ Ψ ψ Ω ω
+#	invisible char >>>ㅤ<<<
+#
+de quelle équation sont les péricentres et apocentres les solutions ?		:img:dgal/capt/26/0739.png		cours2 p<20
+pot Kep, excentricité		:img:dgal/capt/26/0743.png		cours2 p35
+pot homo, excentricité		:img:dgal/capt/26/0738.png		cours2 p26
+à l'intérieur de la sphère homogène, :Phi:(r) =		:Phi:(r) = 1/2 :omega:² r²¨¨:omega:² = 4:pi:G:rho:£.0.£/3¨¨$y.==>.y$ but if we just plug the expression of M(r) into :Phi: = -G M(r) /r we get an unwelcomed -2 factor??		cours2 p19
+dans un potentiel homo, toutes les orbites liées sont ... car		:img:dgal/capt/26/0740.png		cours2 p21
+pot homo, écrire y(t) en fonction de :Delta: et retrouver l'équation d'une ellipse		:img:dgal/capt/26/0741.png		cours2 p22
+en général, le péricentre et l'apocentre de l'obite sont le minimum et le maximum, dans le temps, de quelle fonction ?		r(t) = [x²(t) + y²(t)]!1!/!2!		cours2 p24
+pot homo, T£.:psi:.£(T£.r.£) =		2 T£.r.£¨¨ne dépend pas de E ni L		cours2 p27
+dans un pot Kep, écrire 0 = E:dot: = ...¨¨et retrouver une expression de r:dot::dot en fonction de L et :Phi:(r)		:img:dgal/capt/26/0742.png		cours2 p30
+pot Kep, T£.:psi:.£(T£.r.£) =		T£.r.£¨¨ne dépend pas de L¨¨T£.r.£ = :pi:/sqrt(2) GM/sqrt(- E!3!)		cours2 p27
+pot Kep¨¨r£.a.£ =¨¨r£.p.£ =		a(1+e)¨¨a(1-e)		cours2 p27
+écrire l'énergie spécifique dans un pot Kep		E = -GM /2 /a		cours2 p36
+pot Kep, réecrire r:dot::dot: en faisait la substitution r ==> 1/u		:img:dgal/capt/26/0744.png		cours2 p31
+pot iso, en général, que dire de T£.r.£/T£.:psi:.£ ?		1/2 < = T£.r.£/T£.:psi:.£ < = 1¨¨car le potentiel isochrone interpole entre un potentiel de sphère homogène (r << b) et celui d'un potentiel keplerien (r >> b)		cours2 p41
+les seuls pot où les orbites liées sont fermées sont les pot		Kep et homo		cours2 p42
+quand T£.r.£ =/= T£.:psi:.£, les orbites forment		des rosettes		cours2 p43
+prémisse pour tous les potentiels à symétrie sphérique et statiques, E =¨¨retrouver r:dot::dot: = L!2!/r!3! - _		:img:dgal/capt/26/0898.png		cours2 p30
+écrire l'équation du mouvement Keplerien comme l'équation d'un oscillateir forcé avec forçage constant		:img:dgal/capt/26/0899.png		cours2 p32
+énergie et moment angulaire dans un potentiel homogène		:img:dgal/capt/26/0900.png		cours2 p25
+les orbites dans le système solaire si le potentiel était homogène		:img:dgal/capt/26/0901.png		cours2 p29
+écrire :rho:(r) et :Phi:'r) dans un potentiel homogène		:img:dgal/capt/26/0902.png		cours2 p19
+écrire r(:psi:) dans un potentiel Keplerien		:img:dgal/capt/26/0903.png		cours2 p34
+période azimutale en radiale dans un potentiel Keplerien		:img:dgal/capt/26/0904.png		cours2 p37
+l'expression de la période radiale dans un potentiel isochrone est la _ que		celle d'un potentiel généré par une passe ponctuelle (i.e. le potentiel Keplerien)		cours2 p40
+que dire en général sur les orbites dans les potentiels galactiques à symétrie sphérique		:img:dgal/capt/26/0905.png		cours2 p42
+la voie lactée est-elle un système collisionnel ?		:img:dgal/capt/26/0907.png		cours2 p45
+qu'est-ce que le temps de relaxation, en mots ?		le temps qu'il vaut pour que l'effet combiné de nombreuses rencontres rapprochées modifie la vitesse d'une étoile de 100%¨¨100% dans quel sens ?		cours2 p45
+exprimer :delta:v£.y.£ en fonction de m, x, b et cos:theta:		:img:dgal/capt/26/0908.png		cours2 p78
+exprimer :delta:v£.y.£ en fonction de m, b et v		:img:dgal/capt/26/0909.png		cours2 p48
+définition du temps de relaxation		:img:dgal/capt/26/0910.png		cours2 p55
+n£.relax.£, (nombre de fois qu'il faut traverser la galaxie pour avoir une variation significative		~= N /(8 lnN)		cours2 p54
+les amas globulaires sont-ils des systèmes collisionels ?		:img:dgal/capt/26/0911.png		cours2 p57
+2K + _ = 0		W¨¨où K est l'énergie cinétique et W l'énergie potentielle		cours2 p65
+_ + W = 0		2K¨¨où K est l'énergie cinétique et W l'énergie potentielle		cours2 p65
+2K + W = _		0¨¨où K est l'énergie cinétique et W l'énergie potentielle		cours2 p65
+qu'est-ce que permet l'équation de Boltzmann pour des corps qui se déplacent sous l'influence de la gravité?		:img:dgal/capt/26/0912.png		cours2 p67
+[:x:] = ::L:: mais [d:x:] =		::L::!3!		cours2 p67
+[:v:] = ::L:: ::T::!-!!1! mais [d:v:] =		::L::!3! ::T::!-!!3!		cours2 p67
+[:p:] = ::M:: ::L:: ::T::!-!!1! mais [d:p:] =		::M::!3! ::L::!3! ::T::!-!!3!		cours2 p67
+d:w: = d:x: d:v: ==> [d:w:] =		::L::!6! ::T::!-!!3!		cours2 p68
+qu'est-ce qu'une fonction de distribution		:img:dgal/capt/26/0913.png		cours2 p67
+quel est le nombre d'étoiles dans un volume V fixe de l'espace des phases ?		:img:dgal/capt/26/0914.png		cours2 p68
+écrire le flux total à travers la surface S et la relier à la variation du nombre N de corps à l'intérieur de V¨¨une typo et une vigilance sur le signe		:img:dgal/capt/26/0915.png		cours2 p69
+en partant de l'égalité entre une intégrale sur un volume de l'espace des phases et une intégrale sur la surface de ce volume, utiliser le théorème de la divergence pour obtenir une équation de continuité		:img:dgal/capt/26/0916.png		p70
+réecrire l'équation de continuité pour obtenir l'équation de Boltzmann non-collisionnelle		:img:dgal/capt/26/0917.png		cours2 p71
+qu'est-ce que l'équation fondamentale de la dynamique glactique ?		l'équation de Boltzmann non-collisionnelle		cours2 p72
+l'équation de Boltzmann non-collisionnelle et l'équation de Poisson décrivent		l'évolution d'une galaxie		cours2 p72
+écrire l'équation de poisson en faisant apparaître la fonction de distribution		  :del:!2! :Phi:(:x:, t)¨¨= 4 :pi: G :rho:(:x:, t)¨¨= 4 :pi: G M :int:d:v: f(:x:, :v:, t)		cours2 p72
+réecrire l'équation de Boltzmann NC si le système est à l'équilibre		:img:dgal/capt/26/0918.png		cours2 p73
+écrire l'équation de Boltzmann NC dans un système de galaxie plus réaliste		:img:dgal/capt/26/0919.png		cours2 p74
+à quelles étoiles l'équation de Boltzmann NC peut-elle être appliquée ?		:img:dgal/capt/26/0920.png		cours2 p79
+--endofdoc--		--endofdoc--		--endofdoc--

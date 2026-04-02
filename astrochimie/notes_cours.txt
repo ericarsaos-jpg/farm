@@ -1,0 +1,79 @@
+
+#	‾ ⁰ ¹ ² ³ ⁴ ⁵ ⁶ ⁷ ⁸ ⁹ α β γ δ ε ζ η θ ι κ λ μ ν ξ ο π ρ ς σ τ φ χ ψ ω Γ Δ Θ Λ Ξ Π Σ Φ Ψ Ω ≃ ∈ ≡ ∃ ⎕
+#	𝔸 𝔹 ℂ 𝔻 𝔼 𝔽 𝔾 ℍ 𝕀 𝕁 𝕂 𝕃 𝕄 ℕ 𝕆 ℙ ℚ ℝ 𝕊 𝕋 𝕌 𝕍 𝕎 𝕏 𝕐 ℤ 𝕒 𝕓 𝕔 𝕕 𝕖 𝕗 𝕘 𝕙 𝕚 𝕛 𝕜 𝕝 𝕞 𝕟 𝕠 𝕡 𝕢 𝕣 𝕤 𝕥 𝕦 𝕧 𝕨 𝕩 𝕪 ⅀ ∏
+#	⊗ ⊙ ⊕ ∞ ⟨ ⟩ ⟪ ⟫ ⟦ ⟧ ❰ ❱ ❮ ❯ ⌈ ⌉ ⌊ ⌋ ⦇ ⦈ - – — ‐ ‚ „ “ ” ‘ ’
+#	†
+#	∇ ∂ ∂∂ ∫ ∙ 𝕩 𝕪
+#	∂𝕪/∂𝕩 ∂𝕩/∂𝕪 𝕩∙ 𝕪∙
+#	Α α Β β Γ γ Δ δ Ε ε Ζ ζ Η η Θ θ Ι ι Κ κ Λ λ Μ μ Ν ν Ξ ξ Ο ο Π π Ρ ρ Σ σ ς Τ τ Υ υ Φ φ Χ χ Ψ ψ Ω ω
+#	invisible char >>>ㅤ<<<
+#
+ce qui n'est pas aromatique est		aliphatique		notes 23/01
+les e!-! :pi: peuvent bouger car		au dessus ou en dessous du plan :sigma:		notes 23/01
+comment compter les insaturations		1 double liaison ==> +1 insta¨¨1 triple liaison ==> +2 insats¨¨1 cycle          ==> +1 insat¨¨Cn H(2n+2)       ==> aucune insat		notes 23/01
+dans la chimie du carbonne, les fonctions, 3 exemple		--OH¤¤¤¤alcool¨¨--C(=O)--N--¤¤amides¨¨--C(=O)--O--¤¤esters		notes 23/01
+C peut faire 4 liaisons symétriques, ou équivalentes, modèle simple d'explication		hybridation des orbitales¨¨non h ==> :dal: :dal::dal::dal: ==> (2s/2p)¨¨h sp3 ==> :dal::dal::dal::dal:  ==> 4 liaisons "simples" de type :sigma:¨¨h sp2 ==> :dal::dal::dal: :dal: ==> sp2 (3:sigma:) / p (1:pi:)¨¨h sp1 ==> :dal::dal: :dal::dal: ==> (2:sigma:) / (2:pi:)		notes 23/01
+structure couche électronique pour le carbonne		 :dal:   :dal:  :dal::dal::dal:¨¨1s2 2s2 2p2¨¨seuls 2s2 et 2p2 sont de valence¨¨¤¤==> les deux e!-! en 1s2 ne sont pas accessibles pour faire des liaisons covalentes		notes 23/01
+on peut parler d'une équivalence		temps-température¨¨==> haute température ~ grande durée¨¨==> basse température ~ petite durée		notes 23/01
+l'équivalence temps-températures est		à prendre avec des pincettes, surtout dans le contexte des simu expérimentales		notes 23/01
+ODG du rayonnement UV interne induit par ___ dans un nuages moléculaire		les rayons cosmiques¨¨dose : pas plus de 10!4! photons /seconde /cm!2!		notes 23/01
+l'éxpérience de Ureg et Miller (1953) a montré		que le C dit $i;inorganique;i$ (graphite, CO2, ...) peut produire du C dit $i;organique;i$		notes 23/01
+dans la phase solide		tout se passe en même temps¨¨la cinétique n'est pas applicable car on ne peut pas découper conceptuellement les réactions en étapes simples		notes 23/01
+il y a deux biais dans la détection des glaces		==> il est plus probable de former un particule de 2 atomes que de 10 atomes¨¨==> plus elles sont grosses, plus elles sont difficiles à observer dans les spectres ($i;pourquoi ?;i$)		notes 23/01
+l'héritage interstallaire ___ mais une partie dépend de la chimie propre du		existe (ie SiC, ...)¨¨disque proto-planétaire		notes 23/01
+les olivines ___ sous radiation		s'amorphisent¨¨ie la structure se casse		notes 23/01
+Soleil : O-rich ou C-rich ?		O-rich		notes 23/01
+les grains SiC		ne peuvent pas être créés dans un environnement O-rich¨¨ils sont un héritage d'avant le système solaire		notes 23/01
+SiS		Souffre de Silicium		notes 23/01
+fractionnement à 50%, meaning		50% de la quantité de matière des grains de poussière peuvent réagir en phase gaz		notes 23/01
+CH4 <==> 2 H2 + C¨¨quel sens en fonction de la pression ?		CH4 (g) <==> 2 H2 (g) + C (graphite)¨¨Si P plus élevé, equilibre vers le sens négatif		notes 23/01
+qu'est-ce que le carbonne polyaromatique ?		il y a beaucoup plus de C que de H		notes 23/01
+olivines, formule		Mg2 SiO4		notes 23/01
+pyroxènes, formule		Mg SiO3		notes 23/01
+que peut-on dire du rapport C/O ?		il dirige la chimie via la molécule CO		notes 16/01
+que peut-on dire de la molécule CO		un des atomes va être piégé dedans et in ne reste que l'autre pour réagir avec les autres éléments¨¨rapport C/O crucial		notes 16/01
+CAI		Calcium Aluminium Inclusions		notes 16/01
+Al2 O3		alumine		notes 16/01
+Al2 Mg O4		Spinelle		notes 16/01
+Mg2 SiO4		Olivine (!!)		notes 16/01
+quels sont les paramètres à fixer pour les simulations ? (4 rép)		1. abondances élémentaires de départ¨¨2. Pression nominale¨¨Gamme de températures (2000K --> 298K)¨¨4. Base de donnée		notes 16/01
+que sont les espèces métastables ?		.¨¨$y.==>.y$ des espèces de transition dans les réactions chimiques¨¨elles ne sont pas présentes dans les réactifs ni les produits, mais sont des étapes nécessaires du chemin de la réaction		notes 16/01
+le modèle "avec fractionnement" permet		de simuler un refroidissement du système¨¨ex : une expansion adiabatique		notes 16/01
+que oeut-on dire d'une expansion adiabatique ?		c'est un refroidissement du système		notes 16/01
+PDR		photodissociation régions		notes 16/01
+dans grande partie du MIS, pour un MC, cte =		Tn¨¨$y.==>.y$ c'est pas Tn c'est T n cste		notes 16/01
+les poussières comprennent les		poussières silicatées mais aussi les glaces (eau ou autre)		notes 16/01
+pour l'olivine, que dire des liaisons entre Mg$;_;$ et SiO4$;_;$ ?		les liaisons sont ioniques¨¨Mg$;2+;$¨¨Si(O$;-;$)4		notes 16/01
+Silice		SiO2		notes 16/01
+par étymologie, phyllo--		~ pâte feuilletée		notes 16/01
+argiles		feuillets et eau entre les feuillets		notes 16/01
+hydroxyles		groupements OH		notes 16/01
+les silicates majeurs sont		les olivines et les pyroxènes		notes 16/01
+olivine avec fer éventuel		Mg(2-x) Fe(x) SiO4		notes 16/01
+pyroxène avec fer éventuel		Mg(1-x) Fe(x) SiO3		notes 16/01
+C ==>¨¨Si ==>		phase glace¨¨phase dust		notes 16/01
+CH3OH		méthanol		notes 16/01
+les CHNOPS sont		les atomes dont j'ai besoin pour les molécules du vivant		notes 16/01
+le quotient de la réaction est		Q =def= :PiMult:(i)[a£.i.£$;:nu:i;$]		notes 16/01
+a£.i.£ :		activité de l'espèce A£.i.£¨¨= :gamma:£.i.£ P£.i.£ /P!0! si gaz¨¨= :gamma:£.i.£ C£.i.£ /C!0! si soluté en réaction¨¨~ 1 si condensé pur		notes 16/01
+la constante d'équilibre est		K =def= Q£.eq.£ = :PiMult:(i)[a£.i.£$;:nu:i;$]£.eq.£		notes 16/01
+enthalpie libre standard de réaction, en fonction de K		:Delta:£.r.£G!0! = -RT ln K		notes 16/01
+enthalpie libre standard de réaction, en fonction de :Delta:£.r.£H!0! et de :Delta:£.r.£S!0!		:Delta:£.r.£G!0! = :Delta:£.r.£H!0! - T :Delta:£.r.£S!0!		notes 16/01
+enthalpie libre standard de réaction		:Delta:£.r.£G!0!		notes 16/01
+:Delta:£.r.£G en fonction de :Delta:£.r.£G!0!		:Delta:£.r.£G = :Delta:£.r.£G!0! + RT ln :PiMult:(i)[a£.i.£$;:nu:i;$]		notes 16/01
+si :Delta:£.r.£G!0! <<< 0		réaction dans le sens 1¨¨K >>> 1¨¨réaction "quasi-totale" dans le sens direct		notes 16/01
+:Delta:£.r.£G en fonction de K et Q		:Delta:£.r.£G = - RT ln K/Q		notes 16/01
+[:ksi:] =		mol		notes 16/01
+vitesse de réaction, [:nu:] =		mol /L /s¨¨en AC ==> N /cm!3! /s::L::!-!!3! ::T::!-!!1! MOL		notes 16/01
+dans l'espace, en phase gaz, le catalyseur facilite la récation par		adsorption sur surface (poussière dans le MIS)		notes 16/01
+à basse telpérature, quelle compétition ?		entre cinétique et thermodynamique, avec avantage pour la cinétique		notes 16/01
+à basse température, les molécules simples (_) vont		(H2O, CO, CO2, ...)¨¨être produites, mais les plus complexes peuvent ne pas voir le jour		notes 16/01
+H =def=		U + PV¨¨enthalpie		notes 9/01
+G =def=		H - TS = U + PV - TS¨¨enthalpie libre		notes 9/01
+nombre de masse		nb p + nb n ==> A		notes 9/01
+pendant longtemps confusion entre quelles abondances ?		cosmiques et solaires		notes 9/01
+valence de l'azote		trivalent		notes 9/01
+quelle comportement covalent pour les halogènes ?		ils leur manque un e!-!		notes 9/01
+quelle comportement covalent pour l'oxygène et le soufre ?		ils leur manque deux e!-!		notes 9/01
+quelle comportement covalent pour le carbonne et le silicium ?		ils leur manque quatre e!-! ==> tétravalents		notes 9/01
+endofdoc		endofdoc		endofdoc

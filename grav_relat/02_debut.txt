@@ -1,0 +1,69 @@
+#
+#	‾ ⁰ ¹ ² ³ ⁴ ⁵ ⁶ ⁷ ⁸ ⁹ :alpha: :beta: :gamma: :delta: ε ζ θ ι κ :lambda: μ ν ξ π :rho: :sigma: :sigma: τ :Phi: ψ ω :G: :delta: Θ :lambda: Ξ Π :sigma: :Phi: Ψ Ω ≃ ∈ ≡ ∃ ⎕
+#	𝔸 𝔹 ℂ 𝔻 𝔼 𝔽 :G: ℍ 𝕀 𝕁 𝕂 𝕃 𝕄 ℕ 𝕆 ℙ ℚ :R: 𝕊 𝕋 𝕌 :V: :W: 𝕏 𝕐 ℤ 𝕒 𝕓 𝕔 𝕕 :e: 𝕗 :g: 𝕙 𝕚 𝕛 𝕜 𝕝 𝕞 𝕟 𝕠 𝕡 𝕢 𝕣 𝕤 𝕥 :u: :v: :w: :x: 𝕪 :Sigma: ∏
+#	⊗ ⊙ ⊕ ∞ ⟨ ⟩ ⟪ ⟫ ⟦ ⟧ ❰ ❱ ❮ ❯ ⌈ ⌉ ⌊ ⌋ ⦇ ⦈ - – — ‐ ‚ „ “ ” ‘ '
+#	†
+#	:del: :66: :66::66: :int: ∙ :x: 𝕪
+#	:66:𝕪/:66::x: :66::x:/:66:𝕪 :x:∙ 𝕪∙
+#
+#	
+#
+ds² =		:Sigma:{m = 0, 1, 2, 3 ; n = 0, 1, 2, 3}[:g:_mn(x).dx^m.dx^n] ou :g:_mn est une matrice caracterisant de maniere locale la courbure de la geometrie -- the metric tensor		L.S. lecture 1
+le resultat d'un pseudo-produit scalaire		ne depend pas du referentiel		exo 2 cours 1
+puisque metrique symetrique :g:_ab =		:g:_ba et :G:^m_ab = :G:^m_ba		cours2 p5
+en RR et en RG, l'ET est une		variete, cad un ensemble de points qui peuvent etre continuement parametres		cours 2 p 1
+dans une variete, on peut definir		des courbes et des surfaces, courbe 1ddl > eq parametrique x^:alpha: = x^:alpha:(u), ou u est le parametre ou coord curviligne		cours 2 p 1
+le choix d'un systeme de coord est arbitraire		il est possible d'en definir un autre tout aussi legitime		cours2 p 1
+entre les coord {x^:alpha:} et {x^:beta:'} la $y.matrice de changement de coord.y$		J^:beta:'_:alpha: = [[:66:x0'/:66:x0 :66:x0'/:66:x1 ...][:66:x1'/:66:x0 :66:x1'/:66:x1 ...][...][... :66:x3'/:66:x2 :66:x3'/:66:x3]], le jacobien est J = det[J^:beta:'_:alpha:]		cours2 p1
+si le Jacobien n'est pas nul		J$;µ;$£.:beta:'.£ J$;:beta:';$£.:nu:.£ = :deta:$;µ;$£.:nu:.£		cours2 p1
+si {x^:alpha:} et {x^:alpha: + dx^:alpha:} alors dx^:beta:' =		:66:x^:beta:'/:66:x^nu.dx^nu		cours2 p2
+un intervalle infinitesimal est		invariant par changement de coord		cours2 p2
+le cadre de la RG est une geometrie		pseudo-riemannienne, car ds^2 = :g:_µ;nu.dx^µ.dx^nu		cours2 p2
+la geometrie locale		induit une courbure de l'ET, cette propriete est intrinseque a la variete consideree		cours2 p2
+dans le cadre de la RG à tout évènement {x^:alpha:} on peut associer une fonction :Phi:({x^:alpha:})		donnant une valeur scalaire -- qui ne peut pas dépendre du systeme de coordonnées : si le même évènement correspond à {x^:beta:'} d'un autre ref, alors :Phi:({x^:alpha:}) = :Phi:'({x^:beta:'})		cours2 p2
+element infinitesimal dans {:e:_:alpha:}		d:x: = dx^:alpha:.:e:_:alpha:, {:e:_:alpha:} est la base naturelle, elle varie d'un evenement a l'autre		cours2 p2
+pseudo produit scalaire : pour deux quadrivecteurs :u: et :v: on associe		un nombre réel (:u:, :v:) tq : (:u:, :v:) = (:v:, :u:) et (:u:, :v: + µ.:w:) = (:u:, :v:) + µ.(:u:, :w:), µ réel		cours2 p2
+la pseudo-norme est		le carre de la pseudo-distance entre deux evenements : ||~AB|| = (~AB, ~AB)		cours2 p2
+par definition $g.(:e:_:alpha:, :e:_:beta:).g$ =		:g:_:alpha:;:beta:		cours2 p2
+$y.L_AB.y$ =		:int:(A, B)[ds] = :int:(A, B)[sqrt(|:g:_:alpha:;:beta:.dx^:alpha:.dx^:beta:|)] = (si courbe x^:alpha:(u) connue en fonction du parametre u) :int:(A, B)[sqrt(|:g:_:alpha:;:beta:.dx^:alpha:/du.dx^:beta:/du|).du]		cours2 p3
+base duale		:e:^:alpha: = $d.:g:^:alpha:;:beta:.d$.:e:_:beta:  <==>  :e:_:alpha: = $d.:g:_:alpha:;:beta:.d$.:e:^:beta:  et  :x: = x^:alpha:.:e:_:alpha: = x^:alpha:.$d.:g:_:alpha:;:beta:.d$.:e:^:beta: = x_:beta:.:e:^:beta:		cours2 p3
+x^:alpha: = ; x_:beta: =		:g:^:alpha:;:beta:.x_:beta: ; :g:_:alpha:;:beta:.x^:alpha:  >>  les {x^:alpha:} sont les coord $p.contravariantes.p$, les {x_:beta:} sont les coord covariantes		cours2 p3
+remarque : (:x:, :x:) =		$y.:g:_:alpha:;:beta:.y$.x^:alpha:.x^:beta: = x_:alpha:.x^:alpha: = x^:alpha:.x_:alpha:		cours2 p3
+remarque : (:e:^:alpha:, :e:^:beta:) =		:g:^:alpha:;:sigma:.:g:^:beta:;:gamma:.(:e:_:sigma:, :e:_:gamma:) = :g:^:alpha:;:sigma:.:g:^:beta:;:gamma:.:g:_:sigma:;:gamma: = delta^:alpha:_:gamma:.:g:^:beta:;:gamma: = :g:^:alpha:;:beta:		cours2 p3
+remarque : (:e:^:alpha:, :e:_:beta:) =	$y.oui mais pourquoi ?.y$		:g:^:alpha:;:sigma:.(:e:_:sigma:, :e:_:beta:) = :g:^:alpha:;:sigma:.:g:_:sigma:;:beta: = :delta:^:alpha:_:beta:		cours2 p3
+pour la derivation $p.contravariante.p$ :66:^:alpha: def=		:g:^:alpha:;:beta:.:66:_:beta: = :g:^:alpha:;:beta:.:66:/:66:x^:beta:		cours2 p3
+tenseur de $y.changement de ref.y$ :		:e:_:alpha:' = J^:beta:_:alpha:'.:e:_:beta:  ;  ils s'appliquent sur tous les tenseurs de l'ET : :V: = V^:beta:.:e:_:beta: = V^:alpha:'.:e:_:alpha:' = V^:alpha:'.J^:beta:_:alpha:'.:e:_:beta:  ==>  V^:beta: = V^:alpha:'.J^:beta:_:alpha:'		cours2 p3
+V^:sigma:' =		J^:sigma:'_:beta:.V^:beta:		cours2 p4
+propriete commune a tous les tenseurs : pour effectuer un changement de ref		on doit appliquer la matrice de changement de ref autant de fois que l'indique l'ordre du tenseur		cours2 p4
+changement de ref de tenseur de la metrique : $r.(:g:_:alpha:;:beta:)'.r$ =		$r.(:g:_:alpha:;:beta:)'.r$ = J^:sigma:_$r.:alpha:'.r$.J^:gamma:_$r.:beta:'.r$.:g:_:sigma:;:gamma:    ::    $r.(:g:_:alpha:;:beta:)'.r$ = :g:_:sigma:;:gamma: 66X^:sigma:/66Y^$r.:alpha:.r$ 66X^:gamma:/66Y^$r.:beta:.r$		cours2 p4
+en tout evenement on a :g:_apha;:beta: = (:e:_:alpha:, :e:_:beta:) ; comme le tenseur de la metrique depend de l'evenement M considere		les vecteurs de base varient pour chaque evenement		cours2 p4
+sps : $d.d:e:_:alpha:.d$ = :G:^:beta:_:gamma:;:alpha:.dx^:gamma:.:e:_:beta:, alors d:g:_:alpha:;:beta: =		:G:^:sigma:_:gamma:;:alpha:.dx^:gamma:.:g:_:sigma:;:beta: + :G:^:sigma:_:gamma:;:beta:.dx^:gamma:.:g:_:alpha:;:sigma:		cours2 p4
+(:e:^:sigma:, :66:_:gamma:.:e:_:beta:) =		(:e:^:sigma:, :G:^:lambda:_:gamma:;:beta:.:e:_:lambda:) = :G:^:lambda:_:gamma:;:beta:.(:e:^:sigma:, :e:_:lambda:) = :G:^:sigma:_:gamma:;:beta: ==> the christoffel symbols come from how the basis vectors change in space, and projecting that change on the dual basis pulls out the coefficients		cours2 p5 (et gpt "matrix from F tensor")
+soit un quadrivecteur de l'ET :V:, $c.d:V:.c$ =		dV^:alpha:.:e:_:alpha: + V^:alpha:.d:e:_:alpha: = dV^:alpha:.:e:_:alpha: + V^:alpha:.:G:^:beta:_:gamma:;:alpha:.dx^:gamma:.:e:_:beta:  ==>  cad pour chaque composante $c.DV^:alpha:.c$ = dV^:alpha: + V^:beta:.:G:^:alpha:_:gamma:;:beta:.dx^:gamma:		cours2 p5
+differentielle absolue dans un espace temps courbe		DV^:alpha: = dV^:alpha: + V^:beta:.:G:^:alpha:_:gamma:;:beta:.dx^:gamma:		cours2 p5
+:del:_:beta: V^$r.:alpha:.r$ =		:66:_:beta:.V^$r.:alpha:.r$ + V^:gamma:.:G:^$r.:alpha:.r$_:gamma:;:beta:		cours2 p5
+$r.:del:_:beta:.r$ V_:alpha: =		:66:_:beta:.V_:alpha: - V_:gamma:.:G:^:gamma:_:alpha:;:beta:		cours2 p5
+si :Phi: champs scalaire alors :del:_:beta: :Phi: =		:66:_:beta:.:Phi:		cours2 p5
+:del:_µ T^:alpha:_:beta: =		:66:_µ.T^:alpha:_:beta: + :G:^:alpha:_:rho:;µ.T^:rho:_:beta: - :G:^:rho:_:beta:;µ.T^:alpha:_:rho:		cours2 p5
+le gradient d'un champ scalaire		~:del: phi = (:del:_:alpha: phi) :e:^:alpha: = (:66:_:alpha: phi) :e:^:alpha:		cours2 p5
+la $r.divergence.r$ d'un quadrivecteur s'écrit		(~:del:, :v:) = :del:_:alpha: v^:alpha: = :66:_:alpha: v^:alpha: + v^:beta: :G:^:alpha:_:beta:;:alpha:		cours2 p6
+le rotationnel d'un quadrivecteur s'écrit		(~:del: x :v:)_:alpha:;:beta: = $r.:del:_:alpha:.r$ v_:beta: - $r.:del:_:beta:.r$ v_:alpha: = :66:_:alpha: v_:beta: - v_:sigma: :G:^:sigma:_:alpha:;:beta: - :66:_:beta: v_:alpha: + v_:sigma: :G:^:sigma:_:alpha:;:beta: = :66:_:alpha: v_:beta: - :66:_:beta: v_:alpha:		cours2 p6
+si une courbe C paramétrée par u et un champ de quadrivecteurs :v:(u) en tout évènement de cette courbe, alors d:v:(u)/du =		dv^:alpha:/du.:e:_:alpha: + v^:alpha: :66::e:_:alpha:/:66:x^:rho:.dx^:rho:/du = [...] = (dv^:alpha:/du + v^:beta: :G:^:alpha:_:beta:;:rho: dx^:rho:/du).:e:^:alpha: = Dv^:alpha:/Du.:e:_:alpha:, où Dv^:alpha:/Du est la dérivée intrinsèque des composantes le long de la courbe C		cours2 p6
+Dv^:alpha:/Du =		(:del:_:rho: v^:alpha:) dx^:rho:/du		cours2 p6
+:del:_µ :g:_:alpha:;:beta: =		:66:_µ.:g:_:alpha:;:beta: - :G:^:sigma:_:alpha:;mu.:g:_:sigma:;:beta: - :G:^:rho:_:beta:;µ.:g:_:alpha:;:rho:		cours2 p5
+R^:sigma:_:alpha:;:beta:;:rho: =		:66:_:beta:.:G:^:sigma:_:alpha:;:rho: - :66:_:rho:.:G:^:sigma:_:alpha:;:beta: + $y.:G:^:lambda:_:alpha:;:rho:.y$.:G:^:sigma:_:beta:;:lambda: - $y.:G:^:lambda:_:alpha:;:beta:.y$.:G:^:sigma:_:lambda:;:rho:		correction exo 24/09
+revoir transport parallèle		..		..
+un vecteur :V: $p.contravariant.p$, se tranforme du référentiel :R: vers le référentiel :R:' selon :		V'^m = :Sigma:(p=0, 3)[:66:Y^m/:66:X^p.V^p], où les X^p sont les coordonnées de la base :R: et les Y^p sont les coordonnées de la base :R:' :: ex: la vélocité d'une particule suis une transformation $p.contravariante.p$		L. Susskind lecture1 1h27
+def : $p.contravariant.p$ :V: and covariant :W: vectors :		V^m' = :66:Y^m/:66:X^p.V^p    \=    W'_m = :66:X^p/:66:Y^m.W_p    ::    X^p coordinates of :R: and Y^m coordinates of :R:'    ::    ex of covariant, the gradient or rates of change of things		L. Susskind lecture1 1h34
+tensor are things that are defined by		the way that they transform, in other word the way they change when you go from one set of coordinates to another		L. Susskind lecture1 1h36
+$p.contravariant.p$ tensor rank 2 : T^m;n defined		T^m;n = V^m.U^n    ::    to be understood as T^m;n = :Sigma:(m, n)[V^m.U^n]    ::    rank 2 $p.contravariant.p$ tensor transformation : (T')^m;n = (:66:Y^m/:66:X^p.V^p).(:66:Y^n/:66:X^q.U^q) = :66:Y^m/:66:X^p.:66:Y^n/:66:X^q.T^p;q		L. Susskind lecture1 1h40
+covariant tensor rank 2 : T_m;n defined		T_m;n = W_m.Z_n    ::    to be understood as T_m;n = :Sigma:(m, n)[W_m.Z_n]    ::    rank 2 covariant tensor transformation : (T')_m;n = (:66:X^p/:66:Y^m.W_p).(:66:X^q/:66:Y^n.Z_q) = :66:X^p/:66:Y^m.:66:X^q/:66:Y^n.T_p;q		L. Susskind lecture1 1h46
+extrinsic curvature, or $g.curvature.g$ as seen from a higher-dimensional space embedding, is not		the same as intrisic curvature, which is what would change the measure of angles and distances, as measured inside of the manifold    ::    a curved space is a space that cannot be flattened out without distorting it		L. Susskind lecture2 3m
+:V: = V^0.:e:_0 + V^1.:e:_1 + V^2.:e:_2 + V^3.:e:_3 = V^:alpha:.:e:_:alpha: :: then V_:beta: = (:V:, :e:_:beta:) =		V^:alpha:.:e:_:alpha:.:e:_:beta: :: V^:alpha: : $p.contravariant.p$ coordinates ; V_:beta: : covariant coordinates		L. Susskind lecture2 m25
+the kind of equation that are true in every frames are the ones where		the indices balance		L. Susskind lecture2 m47
+V^m.W^n = . != .		W^n.V^m != V^n.W^m		L. Susskind lecture2 m59
+:66:S/:66:Y^m =		:66:X^p/:66:Y^m.:66:S/:66:X^p		L. Susskind lecture2 ~m50
+let T be a tensor of rank k : |{:alpha:, :beta:,... :rho:, :sigma:,...}| = k ; (T')^:alpha:';:beta:';..._:rho:';:sigma:'... =		:66:Y^:alpha:'/:66:X^:alpha: :66:Y^:beta:'/:66:X^:beta: ... :66:X^:rho:/:66:Y^:rho:' :66:X^:sigma:/:66:Y^:sigma:' T^:alpha:;:beta:..._:rho:;:sigma:... = J^alpha'_alpha J^beta'_beta ... J^rho_rho' J^sigma_sigma'... T^alpha;beta..._rho;sigma...		L. Susskind lecture2 ~m50
+par définition (:e:$;sigma;$, :66:£.:alpha:.£ :e:£.:beta:.£) =		:G:$;:sigma:;$£.:alpha::beta:.£		cours2 notesV
+effet doppler relativiste		:nu:£.R.£ / :nu:£.E.£ = sqrt[(1 - 2µ/r£.E.£) / (1 - 2µ/r£.R.£)] = 1/(1 + z)		cours5 p56
+--endofdoc--		--endofdoc--		--endofdoc--

@@ -1,0 +1,29 @@
+.		.		.
+.		.		.
+exo8 M1		:img:objcomp/capt/25/0484.png		poly exoM1
+théorie cinétique des gaz, expression générale de la pression cinétique		:img:objcomp/capt/25/0159.png		diapo eso
+P = 1/3 n <pv>, démonstration		:img:objcomp/capt/25/0375.png		astroM1 p15
+examen 2021 -- exercice : évènement de rupture par effet de marée		:img:objcomp/capt/25/0173.png		archives 20-21
+la pression en fonction de la densité d'énergie interne et de la densité de particule		:img:objcomp/capt/25/0157.png		diapo eso
+pression d'un gaz dégénéré de fermions non-relativistes¨¨P :alpha: hbar²/m n!5!/!3!¨¨$i;justification;i$		:img:objcomp/capt/25/0378.png		astroM1 p17
+équations de la structure stellaire : les quatre équations		:img:objcomp/capt/25/0195.png		poly p39
+examen 2024 -- exercice : effondrement gravitationnel d'une naine blanche provoqué par l'accrétion		:img:objcomp/capt/25/0183.png		archives 23-24
+exo9 M1		:img:objcomp/capt/25/0485.png		poly exoM1
+for a white dwarf, E£.total.£ = E£.....£ + E£.....£¨¨in terms of¨¨2/2 variables¨¨2/3 constants¨¨2/4 numbers		:img:objcomp/capt/26/0555.png		PhysExp Chandra m30
+exo13 M1		:img:objcomp/capt/25/0491.png		poly exoM1
+force excercée par le rayonnement		:img:objcomp/capt/25/0440.png		poly annexeB p320
+pression cinétique : résumé		:img:objcomp/capt/25/0162.png		diapo eso
+exercice 1		:img:objcomp/capt/25/0237.png		poly exercices
+examen 2022 -- exercice : << diagramme HR >> des trous noirs accrétants		:img:objcomp/capt/25/0175.png		archives 21-22
+exo16 M1		:img:objcomp/capt/25/0496.png		poly exoM1
+module de distance		:img:objcomp/capt/25/0137.png		poly annexeA p315
+exercice 5		:img:objcomp/capt/25/0241.png		poly exercices
+exo27 M1		:img:objcomp/capt/25/0509.png		poly exoM1
+exo8 M1		:img:objcomp/capt/25/0484.png		poly exoM1
+exercice 13		:img:objcomp/capt/25/0244.png		poly exercices
+examen 2025 -- exercice : source accrétante proche de la limite d'Eddington -- le cas HLX-1		:img:objcomp/capt/25/0235.png		archives 24-25
+examen 2021 -- exercice : source X ultra-lumineuses		:img:objcomp/capt/25/0172.png		archives 20-21
+pression d'un gaz dégénéré de fermions non-relativistes¨¨P :alpha: hbar²/m n!5!/!3!¨¨$i;justification;i$		:img:objcomp/capt/25/0378.png		astroM1 p17
+pression cinétique : résumé¨¨dessiner le plan		:img:objcomp/capt/25/0162.png		diapo eso
+diagramme HR des naines blanches		:img:objcomp/capt/25/0265.png		poly p96
+:img:objcomp/capt/25/0169.png		ar03		archives 19-20

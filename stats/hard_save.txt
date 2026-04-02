@@ -1,0 +1,11 @@
+.		.		.
+.		.		.
+loi de Poisson		:img:stats/capt/25/0410.png		probaM1 p21
+la loi des grands nombres		:img:stats/capt/25/0417.png		probaM1 p25
+calcul de la variance d'une gaussienne		:img:stats/capt/25/0404.png		probaM1 p18
+avec la fonction caractéristique, calcul des moments de la distribution		:img:stats/capt/25/0397.png		probaM1 p15
+si X et Y sont deux VA $i;indépendantes;i$, S = X + Y est		:img:stats/capt/25/0391.png		probaM1 p13
+la moyenne décrite avec un vocabulaire de variable aléatoire		:img:stats/capt/25/0311.png		probaM1 p12
+exercice 3, dérivation de la loi de Maxwell de distribution des vitesse		:img:stats/capt/25/0285.png		probaM1 p14
+exercice 3, dérivation de la loi de Maxwell de distribution des vitesse		:img:stats/capt/25/0285.png		probaM1 p14
+soient X£.1.£, ...X£.N.£ des variables aléatoires de variances finies, alors la somme des X£.i.£ est une variable aléatoire de variance		:img:stats/capt/25/0392.png		probaM1 p14

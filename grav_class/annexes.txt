@@ -1,0 +1,7 @@
+:img:grav_class/capt/26/1346.png		:img:grav_class/capt/26/1347.png		poly annexes
+:img:grav_class/capt/26/1348.png		:img:grav_class/capt/26/1349.png		poly annexes
+:img:grav_class/capt/26/1350.png		:img:grav_class/capt/26/1351.png		poly annexes
+:img:grav_class/capt/26/1352.png		:img:grav_class/capt/26/1353.png		poly annexes
+:img:grav_class/capt/26/1354.png		:img:grav_class/capt/26/1355.png		poly annexes
+
+--endofdoc--		--endofdoc--		--endofdoc--

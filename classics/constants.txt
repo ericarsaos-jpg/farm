@@ -1,0 +1,77 @@
+
+#	‾ ⁰ ¹ ² ³ ⁴ ⁵ ⁶ ⁷ ⁸ ⁹ α β γ δ ε ζ η θ ι κ λ μ ν ξ ο π ρ ς σ τ φ χ ψ ω Γ Δ Θ Λ Ξ Π Σ Φ Ψ Ω ≃ ∈ ≡ ∃ ⎕
+#	𝔸 𝔹 ℂ 𝔻 𝔼 𝔽 𝔾 ℍ 𝕀 𝕁 𝕂 𝕃 𝕄 ℕ 𝕆 ℙ ℚ ℝ 𝕊 𝕋 𝕌 𝕍 𝕎 𝕏 𝕐 ℤ 𝕒 𝕓 𝕔 𝕕 𝕖 𝕗 𝕘 𝕙 𝕚 𝕛 𝕜 𝕝 𝕞 𝕟 𝕠 𝕡 𝕢 𝕣 𝕤 𝕥 𝕦 𝕧 𝕨 𝕩 𝕪 ⅀ ∏
+#	⊗ ⊙ ⊕ ∞ ⟨ ⟩ ⟪ ⟫ ⟦ ⟧ ❰ ❱ ❮ ❯ ⌈ ⌉ ⌊ ⌋ ⦇ ⦈ - – — ‐ ‚ „ “ ” ‘ ’
+#	†
+#	∇ ∂ ∂∂ ∫ ∙ 𝕩 𝕪
+#	∂𝕪/∂𝕩 ∂𝕩/∂𝕪 𝕩∙ 𝕪∙
+#	Α α Β β Γ γ Δ δ Ε ε Ζ ζ Η η Θ θ Ι ι Κ κ Λ λ Μ μ Ν ν Ξ ξ Ο ο Π π Ρ ρ Σ σ ς Τ τ Υ υ Φ φ Χ χ Ψ ψ Ω ω
+#	invisible char >>>ㅤ<<<
+#
+#. h = 6.626 10_ Js		!-!!3!!4!		fondamentaux
+h = _.__6 10!-!!3!!4! Js		6.626		fondamentaux
+h = _ Js		6.626 10!-!!3!!4!		fondamentaux
+k£.B.£ = _._81 10!-!!2!!3! kg m!2! s!-!!2! K!-!!1!		1.381		fondamentaux
+k£.B.£ = 1.381 10_ kg m!2! s!-!!2! K!-!!1!		!-!!2!!3!		fondamentaux
+k£.B.£ = _.__1 10!-!!2!!3! kg m!2! s!-!!2! K!-!!1!		1.381		fondamentaux
+k£.B.£ = _ kg m!2! s!-!!2! K!-!!1!		1.381 10!-!!2!!3!		fondamentaux
+c = _ _		2.998 10!8! m s!-!!1!		fondamentaux
+G = 6.___ 10!-!!1!!1! kg!-!!1! m!3! s!-!!2!		6.674		pto annexe D
+G = 6.674 10_ kg!-!!1! m!3! s!-!!2!		!-!!1!!1!		pto annexe D
+G = _ kg!-!!1! m!3! s!-!!2!		6.674 10!-!!1!!1!		pto annexe D
+m£.e.£ = _._09 10!-!!3!!1! kg		9.109		fondamentaux
+m£.e.£ = 9.109 10_ kg		!-!!3!!1!		fondamentaux
+m£.e.£ = _ kg		9.109 10!-!!3!!1!		fondamentaux
+m£.p.£ = _._73 10!-!!2!!7! kg		1.673		fondamentaux
+m£.p.£ = 1.673 10_ kg		!-!!2!!7!		fondamentaux
+m£.p.£ = _ kg		1.673 10!-!!2!!7!		fondamentaux
+(Stefan-Boltzmann) :sigma: = _.__1 10!-!!8! W m!-!!2! K!-!!4!		5.671		fondamentaux
+(Stefan-Boltzmann) :sigma: = 5.___ 10!-!!8! W m!-!!2! K!-!!4!		5.671		fondamentaux
+(Stefan-Boltzmann) :sigma: = 5.671 10_ W m!-!!2! K!-!!4!		!-!!8!		fondamentaux
+(Stefan-Boltzmann) :sigma: = _ W m!-!!2! K!-!!4!		5.671 10!-!!8!		fondamentaux
+:eps:£.0.£ = _._54 10!-!!1!!2! kg!-!!1! m!-!!3! s² C²¨¨permitivité du vide		8.854		fondamentaux
+:eps:£.0.£ = _.__4 10!-!!1!!2! kg!-!!1! m!-!!3! s² C²¨¨permitivité du vide		8.854		fondamentaux
+:eps:£.0.£ = 8.854 10_ kg!-!!1! m!-!!3! s² C²¨¨permitivité du vide		!-!!1!!2!		fondamentaux
+:eps:£.0.£ = _ kg!-!!1! m!-!!3! s² C²¨¨permitivité du vide		8.854 10!-!!1!!2!		fondamentaux
+:eps:£.0.£ = 8.854 10!-!!1!!2! _¨¨permitivité du vide		kg!-!!1! m!-!!3! s² C²		fondamentaux
+1/(4:pi::eps:£.0.£) = _._88 10!9! kg m!3! s!-!!2! C!-!!2!		8.988		fondamentaux
+1/(4:pi::eps:£.0.£) = _.__8 10!9! kg m!3! s!-!!2! C!-!!2!		8.988		fondamentaux
+1/(4:pi::eps:£.0.£) = 8.988 10_ kg m!3! s!-!!2! C!-!!2!		!9!		fondamentaux
+1/(4:pi::eps:£.0.£) = _ kg m!3! s!-!!2! C!-!!2!		8.988 10!9!		fondamentaux
+1/(4:pi::eps:£.0.£) = 8.988 10!9! _		kg m!3! s!-!!2! C!-!!2!		fondamentaux
+:mu:£.0.£ = _ 10!-!!7! kg m C!-!!2!¨¨perméabilité du vide		4:pi:		fondamentaux
+:mu:£.0.£ = _ kg m C!-!!2!¨¨perméabilité du vide		4:pi: 10!-!!7!		fondamentaux
+:mu:£.0.£ = 4:pi: 10!-!!7! _¨¨perméabilité du vide		kg m C!-!!2!		fondamentaux
+(section efficace Thomson) :sigma:£.T.£ = _.__2 10!-!!2!!9! m!2!		6.652 10!-!!2!!9!		fondamentaux
+(section efficace Thomson) :sigma:£.T.£ = 6.___ 10!-!!2!!9! m!2!		6.652 10!-!!2!!9!		fondamentaux
+(section efficace Thomson) :sigma:£.T.£ = 6.652 10_ m!2!		!-!!2!!9!		fondamentaux
+(section efficace Thomson) :sigma:£.T.£ = _ m!2!		6.652 10!-!!2!!9!		fondamentaux
+M:sol: = _.988 10!3!!0! kg		1.988 10!3!!0! kg		pto annexeD
+M:sol: = 1.___ 10!3!!0! kg		1.988 10!3!!0! kg		pto annexeD
+M:sol: = _.___ 10!3!!0! kg		1.988 10!3!!0! kg		pto annexeD
+M:sol: = 1.988 10_ kg		1.988 10!3!!0! kg		pto annexeD
+M:sol: = _ kg		1.988 10!3!!0! kg		pto annexeD
+L:sol: = _.85 10!2!!6! W		3.85 10!2!!6! W		poly p4
+L:sol: = 3.__ 10!2!!6! W		3.85 10!2!!6! W		poly p4
+L:sol: = 3.85 10_ W		3.85 10!2!!6! W		poly p4
+L:sol: = _ W		3.85 10!2!!6! W		poly p4
+R:sol: = _.96 10!8! m		6.96 10!8! m		poly p4
+R:sol: = 6.__ 10!8! m		6.96 10!8! m		poly p4
+R:sol: = 6.96 10_ m		6.96 10!8! m		poly p4
+R:sol: = _ m		6.96 10!8! m		poly p4
+1 parsec = _.086 10!1!!6! m		3.086 10!1!!6! m		poly p4
+1 parsec = 3.___ 10!1!!6! m		3.086 10!1!!6! m		poly p4
+1 parsec = 3.086 10_ m		3.086 10!1!!6! m		poly p4
+1 parsec = _.___ 10!1!!6! m		3.086 10!1!!6! m		poly p4
+1 parsec = _ m		3.086 10!1!!6! m		poly p4
+M:earth: = _.972 10!2!!4! kg		5.972 10!2!!4! kg		pto annexeD
+M:earth: = 5.___ 10!2!!4! kg		5.972 10!2!!4! kg		pto annexeD
+M:earth: = 5.972 10_ kg		5.972 10!2!!4! kg		pto annexeD
+M:earth: = _ kg		5.972 10!2!!4! kg		pto annexeD
+UA = _.496 10!1!!1! m		1.496 10!1!!1! m		pto annexeD
+UA = 1.___ 10!1!!1! m		1.496 10!1!!1! m		pto annexeD
+UA = 1.496 10_ m		1.496 10!1!!1! m		pto annexeD
+UA = _ m		1.496 10!1!!1! m		pto annexeD
+a = ..., as a function of :sigma:		a = 4:sigma:/c		poly m1 p3
+:sigma: = ..., as a function of a		:sigma: = a c /4		poly m1 p3
+--endofdoc--		--endofdoc--		--endofdoc--

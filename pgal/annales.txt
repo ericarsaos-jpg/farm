@@ -1,0 +1,42 @@
+
+#	‾ ⁰ ¹ ² ³ ⁴ ⁵ ⁶ ⁷ ⁸ ⁹ α β γ δ ε ζ η θ ι κ λ μ ν ξ ο π ρ ς σ τ φ χ ψ ω Γ Δ Θ Λ Ξ Π Σ Φ Ψ Ω ≃ ∈ ≡ ∃ ⎕
+#	𝔸 𝔹 ℂ 𝔻 𝔼 𝔽 𝔾 ℍ 𝕀 𝕁 𝕂 𝕃 𝕄 ℕ 𝕆 ℙ ℚ ℝ 𝕊 𝕋 𝕌 𝕍 𝕎 𝕏 𝕐 ℤ 𝕒 𝕓 𝕔 𝕕 𝕖 𝕗 𝕘 𝕙 𝕚 𝕛 𝕜 𝕝 𝕞 𝕟 𝕠 𝕡 𝕢 𝕣 𝕤 𝕥 𝕦 𝕧 𝕨 𝕩 𝕪 ⅀ ∏
+#	⊗ ⊙ ⊕ ∞ ⟨ ⟩ ⟪ ⟫ ⟦ ⟧ ❰ ❱ ❮ ❯ ⌈ ⌉ ⌊ ⌋ ⦇ ⦈ - – — ‐ ‚ „ “ ” ‘ ’
+#	†
+#	∇ ∂ ∂∂ ∫ ∙ 𝕩 𝕪
+#	∂𝕪/∂𝕩 ∂𝕩/∂𝕪 𝕩∙ 𝕪∙
+#	Α α Β β Γ γ Δ δ Ε ε Ζ ζ Η η Θ θ Ι ι Κ κ Λ λ Μ μ Ν ν Ξ ξ Ο ο Π π Ρ ρ Σ σ ς Τ τ Υ υ Φ φ Χ χ Ψ ψ Ω ω
+#	invisible char >>>ㅤ<<<
+#
+:img:pgal/capt/26/0795.png		examen -- 2025 --¨¨I -- Bimodalité des galaxies¨¨$y.==>.y$ 1: 1.red seq, 2. green valley, 3. blue cloud¨¨$y.==>.y$ F£.u.£/F£.r.£ grand ==> u - r petit ==> plus d'UV pour blue cloud, provenant d'étoiles massives de vie courte, donc SFR¨¨$y.==>.y$ 3: elliptiques¨¨$y.==>.y$ 4: par fusion on obtient des elliptiques : les étoiles sont vieilles car les galaxies filles sont elles aussi plus vieilles pour avoir eu le temps de fusionner, donc plus rouges et la masse stellaire et plus grande aussi¨¨$y.==>.y$ 5: par fusion $y.??.y$¨¨$y.==>.y$ 5. ne peut par fusion puisqu'on dit : 'hors amas' ==> en déplétant tout le gaz ? ==> u-r augmente car plus de SFR ??		pgal exam 2025
+:img:pgal/capt/26/0796.png		examen -- 2025 --¨¨II -- Amas de galaxies		pgal exam 2025
+:img:pgal/capt/26/0797.png		examen -- 2025 --¨¨III -- Galaxies Spirales		pgal exam 2025
+:img:pgal/capt/26/0798.png		examen -- 2025 --¨¨Q1 -- Halo stellaire et galaxies naines		pgal exam 2025
+:img:pgal/capt/26/0799.png		examen -- 2025 --¨¨Q2 -- Disque galactique		pgal exam 2025
+:img:pgal/capt/26/0800.png		examen -- 2025 --¨¨Q3 -- Cinématique des étoiles au voisinage solaire¨¨$y.==>.y$ se pencher sur le chauffage cinématique du disque		pgal exam 2025
+:img:pgal/capt/26/0801.png		examen -- 2024 --¨¨Q1 -- Disque galactique et bulbe		pgal exam 2024
+:img:pgal/capt/26/0802.png		examen -- 2024 --¨¨Q2 -- Halo stellaire		pgal exam 2024
+:img:pgal/capt/26/0803.png		examen -- 2024 --¨¨Q1 -- Cartographie chimique de la galaxie		pgal exam 2024
+:img:pgal/capt/26/0804.png		examen -- 2024 --¨¨I -- Formation stellaire dans les galaxies		pgal exam 2024
+:img:pgal/capt/26/0805.png		examen -- 2024 --¨¨II -- Amas de galaxies		pgal exam 2024
+:img:pgal/capt/26/0806.png		examen -- 2024 --¨¨III -- Courbes de rotation		pgal exam 2024
+:img:pgal/capt/26/0807.png		examen -- 2024 --¨¨VI -- Questions bonus¨¨$y.==>.y$ 2 -- les fusions dans les amas sont peu fréquentes car les vitesses relatives sont de l'ordre de 1000 km/s ==> les galaxies se traversent en affectant très peu la trajectoire de l'autre. Il y a cependant possibilité de friction dynamique ==> les plus gros corps sont les plus ralentis et ils peuvent se loger au fond d'un puit de potentiel en accrétant les galaxies plus petites alentour ==> cannibalisme¨¨$y.==>.y$   v£.cT.£!2!¨¨= R :Sigma:(i)[:66::Phi:£.i.£/:66:R¨¨= :Sigma:(i)[R :66::Phi:£.i.£/:66:R¨¨= :Sigma:(i)[v£.ci.£!2!]¨¨$y.==>.y$ 1 -- donnée gal SB (dans unités appropriées) : :Sigma:SFR = 10!2!, :Sigma:gas = 10!1!!0! ; gal normale :Sigma:SFR = 10!-!!2!, :Sigma:gas = 10!7!¨¨donc ==> 2 - (-2) = N (10 - 7) ==> N = 4/3 (à vérif que val typique est ~1.4)		pgal exam 2024
+:img:pgal/capt/26/1011.png		:Q:1 disque galactique		VL 2022
+:img:pgal/capt/26/1013.png		:Q:2 satellites de la MW		VL 2022
+:img:pgal/capt/26/1019.png		:Q:3 halo de la voie MW		VL 2022
+:img:pgal/capt/26/1020.png		:Q:1¨¨$y.==>.y$ plot 2 : galaxies bleues ont un petit Sersic index, galaxies rouges un plus grand sersic index¨¨==> index correspond à la chute exponentielle de densité du centre ==> petit index moins rapide, grand index chute plus rapide ?¨¨$y.==>.y$ plot 1 : galaxies bleues ont une plus faible L ==> moins massives¨¨galaxies rouges masse plus grande, elliptiques, issues de nombreuses fusions¨¨==> on distingue aussi la vallée verte vers .75 (g-r)¨¨$y.==>.y$ que veulent dirent les 0.1 et 0.1j ?¨¨vérifier la définition du Sersic index		pgal 2020
+:img:pgal/capt/26/1022.png		:Q:2		pgal 2020
+:img:pgal/capt/26/1024.png		:Q:3		pgal 2020
+:img:pgal/capt/26/1025.png		:Q:4		pgal 2020
+:img:pgal/capt/26/1027.png		:Q:4		pgal 2020
+:img:pgal/capt/26/1028.png		:Q:1 MW¨¨$y.==>.y$ :rho: en ~r!-!!1! jusque 20kpc puis en ~r!-!!3! au delà¨¨le halo représente 1 à 3% de masse de la MW¨¨$y.==>.y$ barre : .5 longueur de 5kpc (et 2.5 kpc dans le sens de sa largeur)¨¨masse de 2 10!1!!0! M:sol:¨¨fait un angle de 30° avec notre direction de visée vers le centre galactique¨¨$y.==>.y$ Rm = 3 kpc ; Rep = 2¨¨A = .036 e$;8/3;$¨¨B = .04 e$;8/2;$		VL 2021
+:img:pgal/capt/26/1029.png		:Q:2 MW¨¨$y.==>.y$ collapse monolithique ??¨¨accretion de galaxies de masses plus faibles dont les étoiles deviennent chaudes au sein de la nouvelle galaxies ??¨¨$y.==>.y$ collapse : dissipation des nuages protogalctiques, perte d'énergie cinétique par collision et circularisation des orbites ==> a priori parle plutôt de la période de passage entre halo 'in-situ' et disque¨¨$y.==>.y$ scénario privilégié par :Lambda:CDM : les halos sont le résultat d'assemblage de petits sous-halos, 2 à 3 'major mergers'		VL 2021
+:img:pgal/capt/26/1030.png		:Q:3 MW		VL 2021
+:img:pgal/capt/26/1031.png		:Q:4 MW		VL 2021
+:img:pgal/capt/26/1028.png		:Q:5 MW		VL 2021
+:img:pgal/capt/26/1033.png		:Q:3 GP		GP 2021
+:img:pgal/capt/26/1034.png		:Q:4 GP		GP 2021
+:img:pgal/capt/26/1035.png		:Q:1		VL 2020
+:img:pgal/capt/26/1036.png		:Q:2		VL 2020
+:img:pgal/capt/26/1037.png		:Q:3¨¨$y.==>.y$ buble/barre:¨¨barre fait 5 kpc de long, masse 2 10!1!!0! M:sol: ?, angle 30°¨¨==> rota cylindrique veut dire symétrie cylindrique dans le mvt global du bulbe (les orbites individuelles des étoiles peuvent être plus complexes)¨¨$y.==>.y$ because bulb stars are old and disc facilitates movement of materials (gas), and compression (SFR)?		VL 2020
+:img:pgal/capt/26/1038.png		:Q:4		VL 2020

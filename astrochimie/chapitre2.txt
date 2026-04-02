@@ -1,0 +1,62 @@
+
+#	‾ ⁰ ¹ ² ³ ⁴ ⁵ ⁶ ⁷ ⁸ ⁹ α β γ δ ε ζ η θ ι κ λ μ ν ξ ο π ρ ς σ τ φ χ ψ ω Γ Δ Θ Λ Ξ Π Σ Φ Ψ Ω ≃ ∈ ≡ ∃ ⎕
+#	𝔸 𝔹 ℂ 𝔻 𝔼 𝔽 𝔾 ℍ 𝕀 𝕁 𝕂 𝕃 𝕄 ℕ 𝕆 ℙ ℚ ℝ 𝕊 𝕋 𝕌 𝕍 𝕎 𝕏 𝕐 ℤ 𝕒 𝕓 𝕔 𝕕 𝕖 𝕗 𝕘 𝕙 𝕚 𝕛 𝕜 𝕝 𝕞 𝕟 𝕠 𝕡 𝕢 𝕣 𝕤 𝕥 𝕦 𝕧 𝕨 𝕩 𝕪 ⅀ ∏
+#	⊗ ⊙ ⊕ ∞ ⟨ ⟩ ⟪ ⟫ ⟦ ⟧ ❰ ❱ ❮ ❯ ⌈ ⌉ ⌊ ⌋ ⦇ ⦈ - – — ‐ ‚ „ “ ” ‘ ’
+#	†
+#	∇ ∂ ∂∂ ∫ ∙ 𝕩 𝕪
+#	∂𝕪/∂𝕩 ∂𝕩/∂𝕪 𝕩∙ 𝕪∙
+#	Α α Β β Γ γ Δ δ Ε ε Ζ ζ Η η Θ θ Ι ι Κ κ Λ λ Μ μ Ν ν Ξ ξ Ο ο Π π Ρ ρ Σ σ ς Τ τ Υ υ Φ φ Χ χ Ψ ψ Ω ω
+#	invisible char >>>ㅤ<<<
+#
+MIS :		:img:astrochimie/capt/26/0668.png		chap2 p3
+densité d'H dans atm terreste		10!1!!9! H/cm!3!		chap2 p3
+densité d'H dans le MIS		1 à 10!6! H/cm!3!		chap2 p3
+trois principales régimes de composition du MIS		H ionisé¨¨H neutre¨¨H moléculaire		chap2 p3
+milieu chaud et dilué		:img:astrochimie/capt/26/0669.png		chap2 p4
+milieu neutre diffus		:img:astrochimie/capt/26/0670.png		chap2 p4
+petits nuages moléculaires		:img:astrochimie/capt/26/0671.png		chap2 p4
+nuages moléculaires géants		:img:astrochimie/capt/26/0672.png		chap2 p4
+enveloppes circumstellaires		:img:astrochimie/capt/26/0673.png		chap2 p4
+structure schématique d'un nuage moléculaire		:img:astrochimie/capt/26/0674.png		chap2 p5
+abondances élémentaires dans le MIS		:img:astrochimie/capt/26/0675.png		chap2 p7
+le milieu interstellaire -- 5 milieux : températures, densités, localisations ?		:img:astrochimie/capt/26/0941.png		chap2 p3
+quets est l'objectif des modélisatins thermodynamiques de séquence de condensation ?		prédire la composition des poussières qui se condensent à partir d'un gaz initial très chaud		chap2 p9
+deux façons de modéliser la condensation		:img:astrochimie/capt/26/0942.png		chap2 p9
+sur quoi repose la robustesse des simulations ?		:img:astrochimie/capt/26/0943.png		chap2 p10
+paramètres utilisés dans les simulations		:img:astrochimie/capt/26/0944.png		chap2 p10
+olivine		.¨¨$y.==>.y$ Mg£.2-x.£ Fe£.x.£ SiO£.4.£		chap2
+pyroxènes		.¨¨$y.==>.y$ Mg(1-x)Fe(x)SiO3		chap2
+:img:astrochimie/capt/26/0945.png		simulation "simple" avec C/O = 0.5 et P = 10^-6 atm¨¨composition des phases solides selon T		chap2 p11
+:img:astrochimie/capt/26/0946.png		simulation "avec fractionnement" avec C/O = 0.5 et P = 10^-6 atm¨¨séquences de condensation¨¨$;<==;$ olivine > pyroxène		chap2 p12
+:img:astrochimie/capt/26/0947.png		simulation "avec fractionnement" avec C/O = 0.5 et P = 10^-6 atm¨¨composition en gaz "légers" durant le refroidissmeent		chap2 p13
+:img:astrochimie/capt/26/0948.png		simulation "avec fractionnement" avec C/O = 0.5 et P = 10^-6 atm¨¨composition en gaz "lourds" durant le refroidissmeent		chap2 p14
+:img:astrochimie/capt/26/0949.png		simulation "avec fractionnement" avec C/O = 0.5 et P = 10^-6 atm¨¨Bilan en éléments dans la phase gaz selon T		chap2 p15
+:img:astrochimie/capt/26/0950.png		simulation "avec fractionnement" avec C/O = 0.5 et P diminue (~expansion adiabatique)¨¨séquence en condensation¨¨$;<==;$ olivine > pyroxène		chap2 p16
+:img:astrochimie/capt/26/0951.png		simulation "avec fractionnement" avec C/O = 0.5 et P diminue (~expansion adiabatique)¨¨Bilan des éléments dans phase gaz		chap2 p17
+:img:astrochimie/capt/26/0952.png		simulation "avec fractionnement à 50%" avec C/O = 0.5 et P = 10^-6 atm¨¨séquence en condensation¨¨$;<==;$ olivine > pyroxène		chap2 p18
+:img:astrochimie/capt/26/0953.png		simulation "avec fractionnement" avec C/O = 1.1 et P = 10^-6 atm¨¨séquence en condensation¨¨$y.==>.y$ étoile C-rich		chap2 p19
+:img:astrochimie/capt/26/0954.png		simulation "avec fractionnement" avec C/O = 1.1 et P = 10^-6 atm¨¨composition en gaz "légers" durant le refroidissement¨¨$y.==>.y$ étoile C-rich		chap2 p20
+:img:astrochimie/capt/26/0955.png		simulation "avec fractionnement" avec C/O = 1.1 et P = 10^-6 atm¨¨composition en gaz "lourds" durant le refroidissement¨¨$y.==>.y$ étoile C-rich		chap2 p21
+:img:astrochimie/capt/26/0956.png		simulation "avec fractionnement" avec C/O = 1.1 et P = 10^-6 atm¨¨Bilan des éléments dans phase gaz¨¨$y.==>.y$ étoile C-rich		chap2 p22
+observations en IR du MIS $i;diffus;i$¨¨quel profil des amorphes ?		:img:astrochimie/capt/26/0957.png		chap2 p23
+observations en IR du MIS $i;diffus;i$¨¨quelles direction pour la mesure du graphe de gauche ?		:img:astrochimie/capt/26/0957.png		chap2 p23
+observations en IR du MIS $i;diffus;i$¨¨quelle proportion de pyroxène et d'olivine et de quel type ?		:img:astrochimie/capt/26/0957.png		chap2 p23
+quel bilan donner aux simulations thermodynamiques en général ?		:img:astrochimie/capt/26/0958.png		chap2 p24
+le point faible des simulations thermodynamiques ?¨¨en particulier quel medium est concerné ?		impossible des les utiliser de manière fiable à basse T¨¨l'évolution des glaces et des gaz dans le MIS est à étudier différement		chap2 p25
+:img:astrochimie/capt/26/0959.png		:img:astrochimie/capt/26/0960.png		chap 2.2 p4
+:img:astrochimie/capt/26/0961.png		:img:astrochimie/capt/26/0962.png		chap 2.2 p4
+:img:astrochimie/capt/26/0963.png		:img:astrochimie/capt/26/0964.png		chap 2.2 p4
+:img:astrochimie/capt/26/0965.png		:img:astrochimie/capt/26/0966.png		chap 2.2 p4
+la caractérisation en ___ des signatures spectrales des glaces a été cruciale pour : (3 points)		==> laboratoire¨¨¨¨1. attribuer les bandes/raies identifiées dans les spectres astro¨¨2. quantifier les éspèces chimiques trouvées¨¨3. apporter des informations sur la structure "physique" de ces glaces : cristallinité, taille des grains, porosité		chap 2.2 p6
+qu'est-ce qui marque la naissance de l'astrochimie en tant que discipline ?		:img:astrochimie/capt/26/0967.png		chap 2.2 p6
+deux stratégies principales en astrochimie de laboratoire		:img:astrochimie/capt/26/0968.png		chap 2.2 p7
+simuler un nuage moléculaire ?		:img:astrochimie/capt/26/0969.png		chap 2.2 p9
+trois étapes dans la simulation expérimentale		:img:astrochimie/capt/26/0970.png		chap 2.2 p10
+qu'est-ce que la chimie de polymérisation ?		type radicalaire et ionique "en chaine" et type "polycondensation"		chap 2.2 p11
+quelle chimie est favorisée par la simulation expérimentale ?¨¨trois étapes¨¨que dire sur la similitude ?		:img:astrochimie/capt/26/0971.png		chap 2.2 p11
+:img:astrochimie/capt/26/0972.png		:img:astrochimie/capt/26/0973.png		chap 2.2 p12
+a-C:H ==>		carbones amorphes hydrogénés		chap 2.2 p13
+photo-production de a-C:H¨¨spectres IR de différents a_C:H produits¨¨6 molécules, quelles sont elles ?		:img:astrochimie/capt/26/0974.png		chap 2.2 p13
+:img:astrochimie/capt/26/0975.png		:img:astrochimie/capt/26/0976.png		chap 2.2 p14
+point intéressant sur la formation du H2		:img:astrochimie/capt/26/0977.png		chap 2.2 p15
+quelques points explorés au niveau des glaces (4 dont un manquant -- lequel ?)		:img:astrochimie/capt/26/0978.png		chap 2.2 p15

@@ -1,0 +1,7 @@
+.		.		.
+.		.		.
+Maxwell equations in vacuum:¨¨1° ==> $c.:del: :dot: :E: = ..c$¨¨2° ==> $p.:del: :dot: :B: = ..p$¨¨3° ==> $y.:del: x :E: = ..y$¨¨4° ==> $r.:del: x :B: = ..r$¨¨use curl on 3° and inject on 4° then use¨¨ $g.:del: x (:del: x :E:) = ..g$¨¨on 1° to obtain $i;such a classic;i$		.		Rad., GB Rybicki p55
+modèle semi-isotrope		:I:_nu = :I:+ si µ > 0¨¨:I:_nu = :I:- si µ < 0¨¨J_nu = ..¨¨F_nu =..¨¨p_nu =..		cours1 p13
+intensité moyenne		J£.:nu:.£ = 1/4/:pi: :int::I:£.:nu:.£ d:Omega:¨¨= 1/2 :int:(-1, 1)[:I:£.:nu:.£ dµ]		cours1 p7
+equation de transfert d:I:_nu/ds = :eps:_nu - :kappa:_nu I_nu, avec les coeff d'Einstein ?		:eps:_nu = A£.ul.£ n£.u.£ h:nu:/4/:pi: :phi:(:nu:)¨¨:kappa:_nu = h:nu:/4/:pi: :phi:(:nu:) [B£.lu.£ n£.l.£ - B£.ul.£ n£.u.£]¨¨mais les profils peuevnt être différents pour chaque coeff		cours3 p15
+soient deux surfaces A et B, dE£.:nu:.£(A,t) =.. ; dE£.:nu:.£(B,t) =..		dE£.:nu:.£(A,t) = :I:£.:nu:.£(A, t, ~k, :nu:) d:nu: dt d:Sigma:£.A.£ d:Omega:£.AB.£ cos(:theta:£.A.£)¨¨de même pour dE£.:nu:.£(B, t)¨¨et d:Omega:£.AB.£ = cos(:theta:£.B.£) d:Sigma:£.B.£ /AB²¨¨	conservation de l'intensité spécifique		cours1 p6

@@ -1,0 +1,57 @@
+
+#	‾ ⁰ ¹ ² ³ ⁴ ⁵ ⁶ ⁷ ⁸ ⁹ α β γ δ ε ζ η θ ι κ λ μ ν ξ ο π ρ ς σ τ φ χ ψ ω Γ Δ Θ Λ Ξ Π Σ Φ Ψ Ω ≃ ∈ ≡ ∃ ⎕
+#	𝔸 𝔹 ℂ 𝔻 𝔼 𝔽 𝔾 ℍ 𝕀 𝕁 𝕂 𝕃 𝕄 ℕ 𝕆 ℙ ℚ ℝ 𝕊 𝕋 𝕌 𝕍 𝕎 𝕏 𝕐 ℤ 𝕒 𝕓 𝕔 𝕕 𝕖 𝕗 𝕘 𝕙 𝕚 𝕛 𝕜 𝕝 𝕞 𝕟 𝕠 𝕡 𝕢 𝕣 𝕤 𝕥 𝕦 𝕧 𝕨 𝕩 𝕪 ⅀ ∏
+#	⊗ ⊙ ⊕ ∞ ⟨ ⟩ ⟪ ⟫ ⟦ ⟧ ❰ ❱ ❮ ❯ ⌈ ⌉ ⌊ ⌋ ⦇ ⦈ - – — ‐ ‚ „ “ ” ‘ ’
+#	†
+#	∇ ∂ ∂∂ ∫ ∙ 𝕩 𝕪
+#	∂𝕪/∂𝕩 ∂𝕩/∂𝕪 𝕩∙ 𝕪∙
+#	Α α Β β Γ γ Δ δ Ε ε Ζ ζ Η η Θ θ Ι ι Κ κ Λ λ Μ μ Ν ν Ξ ξ Ο ο Π π Ρ ρ Σ σ ς Τ τ Υ υ Φ φ Χ χ Ψ ψ Ω ω
+#
+#
+énergie gravitationnelle libérée lors d'un collapse		:img:objcomp/capt/25/0211.png		poly chap1 p25
+énergie potentielle gravitationnelle extraite par accrétion		:img:objcomp/capt/25/0212.png		poly chap1 p25
+limite de roche et condition de déstruction d'un corps gravitant		:img:objcomp/capt/25/0213.png		poly chap1 p24
+gravité en champ fort		:img:objcomp/capt/25/0214.png		poly chap1 p23
+rayon de Schwarzchild		:img:objcomp/capt/25/0215.png		poly chap1 p23
+énergie potentielle gravitationnelle		:img:objcomp/capt/25/0216.png		poly chap1 p22
+
+transport radiatif de l'énergie dans une étoile, figure		:img:objcomp/capt/25/0193.png		poly p40
+transport convectif de l'énergie dans une étoile, figure		:img:objcomp/capt/25/0194.png		poly p40
+équations de la structure stellaire : les quatre équations		:img:objcomp/capt/25/0195.png		poly p39
+équations de la structure stellaire : equilibre hydrostatique		:img:objcomp/capt/25/0196.png		poly p39
+équations de la structure stellaire : conservation de la masse		:img:objcomp/capt/25/0197.png		poly p39
+équations de la structure stellaire : conservation de l'énergie		:img:objcomp/capt/25/0198.png		poly p39
+équations de la structure stellaire : transport de l'énergie		:img:objcomp/capt/25/0199.png		poly p39
+physique consitutive des étoiles		:img:objcomp/capt/25/0200.png		poly p39
+fusion de l'hydrogène, chaîne pp		:img:objcomp/capt/25/0201.png		poly p42
+fusion de l'hydrogène, cycle CNO		:img:objcomp/capt/25/0202.png		poly p42
+équations de la structure stellaire, modèle à une zone		:img:objcomp/capt/25/0203.png		poly p43
+production d'énergie par fusion nucléaire, comparaison pp/CNO		:img:objcomp/capt/25/0204.png		poly p44
+equation d'état et opacité de la matière stellaire		:img:objcomp/capt/25/0205.png		poly p44
+évolution stellaire par l'image		:img:objcomp/capt/25/0206.png		poly p45
+luminosité d'Eddington		:img:objcomp/capt/25/0217.png		poly chap1 p26
+luminosité d'Eddington, démonstration		:img:objcomp/capt/25/0218.png		poly chap1 p26
+luminosité d'Eddington, calcul rapide		pour un photon de la photosphère, si f£.R.£ > f£.G.£ alors¨¨             P :sigma:£.T.£ > G M m£.p.£ /R²¨¨L£.c.£ :sigma:£.T.£ /(4 :pi: R² c) > G M m£.p.£ /R²¨¨               L£.c.£ > 4 :pi: c G M m£.p.£ /:sigma:£.T.£ = L£.edd.£¨¨		notes 2/12
+
+nucléosynthèse primordiale		:img:objcomp/capt/25/0219.png		poly chap1 p31
+nucléosynthèse spallative		:img:objcomp/capt/25/0220.png		poly chap1 p31
+nucléosynthèse stellaire (phases hydrostatiques)		:img:objcomp/capt/25/0221.png		poly chap1 p31
+nucléosynthèse stellaire (phases explosives)		:img:objcomp/capt/25/0222.png		poly chap1 p31
+à propos de la variabilité		:img:objcomp/capt/25/0223.png		poly chap1 p28
+énergie de rotation d'un objet compact		:img:objcomp/capt/25/0224.png		poly chap1 p28
+allure schématique du diagramme HR observationnel		:img:objcomp/capt/25/0225.png		poly chap2 p33
+allure schématique du diagramme HR théorique		:img:objcomp/capt/25/0226.png		poly chap2 p33
+caractéristiques physiques de quelques étoiles sur la séquence principale		:img:objcomp/capt/25/0227.png		poly chap2 p33
+loi de Stefan		:img:objcomp/capt/25/0228.png		poly chap2 p34
+dans le diagramme HR théorique, les lignes		R = cste peuvent se déduire de la loi de Stefan (droites de pente 4)		poly chap2 p34
+répartition dans notre Galaxie des différentes classes d'étoiles		:img:objcomp/capt/25/0229.png		poly chap2 p34
+le diagramme HR est la principale		observable sur laquelle repose notre connaissance des étoiles		poly chap2 p34
+théorème du viriel, pour l'échelle de temps de la contraction gravitationnelle		:img:objcomp/capt/25/0230.png		poly chap2 35
+pour un fluide classique, la pression est reliée à la densité d'énergie interne par		P = 2/3 u		poly chap2 p35
+relation entre l'énergie interne totale U et l'énergie gravitationnelle d'un étoile que produit le théorème du viriel		U = -E£.grav.£/2		poly chap2 p35
+six échelles de temps caractéristiques		temps de Kelvin-Helmholtz¨¨temps nucléaire, ou Einstein¨¨temps de la combustion nucléaire, ou £.nucl..£¨¨temps du transport radiatif¨¨temps sonique¨¨temps chute libre		poly chap2 p37
+pression moyenne dans une étoile		:img:objcomp/capt/25/0231.png		poly chap2 p37
+premier principe de la thermodynamique, appliqué à la couche $i;dm;i$		:img:objcomp/capt/25/0232.png		poly chap2 p39
+second principe de la thermodynamique, appliqué à la couche $i;dm;i$		:img:objcomp/capt/25/0233.png		poly chap2 p39
+première approximation de l'équation d'état d'une étoile		:img:objcomp/capt/25/0248.png		poly chap2 p41
+loi de Stefan, graphe¨¨quelle est le profil en log-log ?		:img:objcomp/capt/25/0268.png		desmos

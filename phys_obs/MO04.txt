@@ -1,0 +1,70 @@
+#
+#	‾ ⁰ ¹ ² ³ ⁴ ⁵ ⁶ ⁷ ⁸ ⁹ α β γ δ ε ζ η θ ι κ λ μ ν ξ ο π ρ ς σ τ φ χ ψ ω Γ Δ Θ Λ Ξ Π Σ Φ Ψ Ω ≃ ∈ ≡ ∃ ⎕
+#	𝔸 𝔹 ℂ 𝔻 𝔼 𝔽 𝔾 ℍ 𝕀 𝕁 𝕂 𝕃 𝕄 ℕ 𝕆 ℙ ℚ ℝ 𝕊 𝕋 𝕌 𝕍 𝕎 𝕏 𝕐 ℤ 𝕒 𝕓 𝕔 𝕕 𝕖 𝕗 𝕘 𝕙 𝕚 𝕛 𝕜 𝕝 𝕞 𝕟 𝕠 𝕡 𝕢 𝕣 𝕤 𝕥 𝕦 𝕧 𝕨 𝕩 𝕪 ⅀ ∏
+#	⊗ ⊙ ⊕ ∞ ⟨ ⟩ ⟪ ⟫ ⟦ ⟧ ❰ ❱ ❮ ❯ ⌈ ⌉ ⌊ ⌋ ⦇ ⦈ - – — ‐ ‚ „ “ ” ‘ ’
+#	†
+#	∇ ∂ ∂∂ ∫ ∙ 𝕩 𝕪
+#	∂𝕪/∂𝕩 ∂𝕩/∂𝕪 𝕩∙ 𝕪∙
+#
+#
+#
+free-free, quels sont les axes ?		:img:_capture/25/0024.png		cours4 p6
+synchrotron, quels sont les axes ?		:img:_capture/25/0025.png		cours4 p6
+le diagnostic spectroscopique		identifier les raies, les rapports d'intensité des raies afin de¨¨déterminer la composition¨¨l'abondance¨¨l'état physique (atomique, moléculaire, neutre, ionisé)¨¨les conditions locales (T, P, n, ...)¨¨l'absorption, l'émission : gradient de T		cours3 p7
+raies H, He, O, N, ...		:img:_capture/25/0026.png		cours4 p7
+profil et déplacement des raies		vitesse radiale¨¨température (doppler thermique)¨¨dispersion de vitesse¨¨densité (élargissement par collision¨¨champ magnétique (Zeeman)		cours4 p8
+spectroscope :		appareil permettant de visualiser un specttre à l'oeil à travers un oculaire		cours4 p10
+spectroscopie :		technique d'analyse spectrale		cours4 p10
+spectrographe :		intrument qui permet d'enregistrer un spectre, mais qui n'est pas étalonné en longueur d'onde		cours4 p10
+spectromètre :		spectrographe étalonné en longueur d'onde et qui fournit une longueur d'onde absolue		cours4 p10
+spectrographe à prisme		:img:_capture/25/0027.png		cours4 p12
+capacité d'un prisme à sérarer les couleurs		dispersion dn/d:lambda:¨¨relation de Hartmann : dn/d:lambda: = A + B / (:lambda: - C)		cours4 p13
+spectrographe à réseau		:img:_capture/25/0028.png		cours4 p15
+spectrographe à réseau, formule		a (sin i£.r.£ + sin i£.0.£) = k:lambda:¨¨k ordre d'interférence¨¨a : pas du réseau		cours4 p15
+shannon		2 pixels par éléments de résolution		cours4 p19
+réseau blazé		:img:_capture/25/0029.png		cours4 p21
+parfois on souhaite que la longueur d'onde centrale ne soit pas dviée optiquement		on utilise alors un psectrographe à déviation moyenne nulle		cours4 p22
+double ou triple prisme		:img:_capture/25/0030.png		cours4 p22
+le GRISM		Grating + Prism¨¨comme pour le réseau, ce sont les différences de marche entre les lamelles qui produisent les ordres d'interférences élevés¨¨		cours4 p23
+GRISM, schéma		:img:_capture/25/0031.png		cours4 p23
+GRISM, effect		:img:_capture/25/0032.png		cours4 p23
+que ce soit par un prisme ou par un réseau, la dispersion		n'est jamais linéaire en :lambda:		cours4 p25
+image d'un spectre		:img:_capture/25/0033.png		cours4 p24
+étalonner un spectre		établir une correspondance entre la distance sur le spectre par rapport à une origine et la longueur d'onde dans la direction de la dispertion		cours4 p25
+étalonnage du spectre : lampe spectrale		:img:_capture/25/0035.png		cours4 p25
+étalonnage du spectre : absorption par un gaz de référence		:img:_capture/25/0036.png		cours4 p25
+étalonnage du spectre : peigne de fréquence (£.state of the art.£)		:img:_capture/25/0037.png		cours4 p25
+analyse de raies		émission ou absorption¨¨ajustement d'un continuum¨¨profil de la raie : lorentzienne/amortie, gaussienne/Doppler, Voigt		cours4 p27
+ex. spectre du soleil		:img:_capture/25/0038.png		cours4 p27
+largeur équivalente est		indépendante de la résolution spectrale du psectrographe, mesure universelle de l'intensité de la raie		cours4 p28
+[CCF] fonction de corrélation croisée (pour décalage Doppler) : vitesse de rotation ==> raie élargie		:img:_capture/25/0039.png		cours4 p29
+qu'est-ce que la grande résolution spectrale ?		i s'approche de 90°		cours4 p31
+blaze angle 75°		:img:_capture/25/0040.png		cours4 p31
+que fait-il faire à grande résolution		isoler les ordres par des filtres (réduction du domaine spectral)		cours4 p31
+grande résolution, schéma de principe		:img:_capture/25/0041.png		cours4 p33
+résolution spectrale		R = :lambda:/d:lambda: = kN (N nombre de traits total du réseau)¨¨élément de résolution spectrale :delta::lambda: = :lambda:/R		cours4 p17
+spectrographe à TF		interféromètre de Michelson avec un des miroirs mobile sur :Delta:x¨¨on mesure :I:(x) pour chaque position du miroir et on calcule la TF inverse pour remonter au spectre¨¨résolution d'autant plus grande que la course du miroir est grande		cours4 p38
+spectrographe à TF, pros and cons		+ grand domaine spectral¨¨+ précision¨¨+ grande étendue¨¨- le forme des raies est complexe, elle comporte des pieds négatifs¨¨le bruit est dominé par le bruit de photon de toute la bande spectrale d'analyse		cours4 p39
+schéma d'un spectrographe à TF statique		:img:_capture/25/0042.png		cours4 p41
+difficulté d'un spectrographe à TF statique		stabilité de champ¨¨ddm discrète (ddm, différence de marche)		cours4 p41
+la spectroscopie multi-objet, avantage		utilisation optimale du champ de vue du télexcope et des tous mes pixels du détecteur¨¨peut se faire en utilisant des masques à fente¨¨ou des fibres optiques		cours4 p43
+spectroscopie multi-fente, image		:img:_capture/25/0043.png		cours4 p44
+spectroscopie multi-fente, principe		un GRISM est introduit dans le faisceau pour produire les spectres¨¨résolution assez basse, 200 - 2500		cours4 p44
+vimos at the VLT		:img:_capture/25/0044.png		cours4 p46
+spectrographe à fibre optique, image		:img:_capture/25/0045.png		cours4 p47
+d'une manière générale, l'optique adaptative ne		corrige que sur l'axe		cours4 p49
+interet du MOAO		un mirroir attribué à chaque objet pour corriger le front d'onde puis interpoler pour tous les objets		cours4 p49
+exemple d'étoile laser		:img:_capture/25/0046.png		cours4 p49
+la spectro-imagerie est		avoir l'information spectrale pour tout point d'un objet		cours4 p53
+spectro-imagerie, méthodes		spectroscopie à longue fente¨¨à TF imageur (~IR)¨¨faisceau de fibre optique¨¨...		cours4 p53
+spectrographe imageur à TF (FTS)		faire une TF dans le temps de chaque pixel		cours4 p54
+spectrographe imageur, ARGUS		fibres ont un taux de couverture spatiale faible ==> matrice multi-lentille pour concentrer la lumière dans le coeur		cours4 p55
+ARGUS, schéma de principe		:img:_capture/25/0047.png		cours4 p55
+interféromètre Fabry-Perrot, principe		la lumière est réfléchie plusieurs fois entre deux lames : une partie de flux est transmise à chaque réflexion¨¨==> interférences à onde multiples¨¨plus la réflectivité r des lames est grande et plus l'interférence est à prde élevé ==> grand R		cours4 p56
+Fabry-Perrot, quels sont les axes ?		:img:_capture/25/0048.png		cours4 p57
+on peut coupler un Fabry-Perrot et un		réseau ou grism		cours4 p58
+le découpeur d'image, £.slicer.£		au moyen de miroir à lamelles renvoie chaque portion de l'image dans une directione différente ==> puis spectro¨¨délicate à réaliser		cours4 p59
+micro-lentille en spectrographie		chacune crée une micro-image de la pupille qui sert de source pour un spectrographe à grism		cours4 p60
+micro-lentille, schéma		:img:_capture/25/0049.png		cours4 p60
+imagerie hyper-spectrale, quelle forme ont les données produites ?		3 dimension :¨¨y dans le temps : fauchée¨¨:lambda: dans le temps : scan		cours4 p61
+imagerie hyper-spectrale, principe		:img:_capture/25/0050.png		cours4 p61

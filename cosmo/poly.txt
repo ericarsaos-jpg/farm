@@ -1,0 +1,88 @@
+#
+#	‾ ⁰ ¹ ² ³ ⁴ ⁵ ⁶ ⁷ ⁸ ⁹ α β γ δ ε ζ η θ ι κ λ μ ν ξ ο π ρ ς σ τ φ χ ψ ω Γ Δ Θ Λ Ξ Π Σ Φ Ψ Ω ≃ ∈ ≡ ∃ ⎕
+#	𝔸 𝔹 ℂ 𝔻 𝔼 𝔽 𝔾 ℍ 𝕀 𝕁 𝕂 𝕃 𝕄 ℕ 𝕆 ℙ ℚ ℝ 𝕊 𝕋 𝕌 𝕍 𝕎 𝕏 𝕐 ℤ 𝕒 𝕓 𝕔 𝕕 𝕖 𝕗 𝕘 𝕙 𝕚 𝕛 𝕜 𝕝 𝕞 𝕟 𝕠 𝕡 𝕢 𝕣 𝕤 𝕥 𝕦 𝕧 𝕨 𝕩 𝕪 ⅀ ∏
+#	⊗ ⊙ ⊕ ∞ ⟨ ⟩ ⟪ ⟫ ⟦ ⟧ ❰ ❱ ❮ ❯ ⌈ ⌉ ⌊ ⌋ ⦇ ⦈ - – — ‐ ‚ „ “ ” ‘ ’
+#	†
+#	∇ ∂ ∂∂ ∫ ∙ 𝕩 𝕪
+#	∂𝕪/∂𝕩 ∂𝕩/∂𝕪 𝕩∙ 𝕪∙
+#
+#
+#
+orginal velocity-distance diagram by Hubble -- x label and range? y mabel and range?¨¨modern version of the Hubble law -- x label and range?		:img:cosmo/capt/26/0586.png		poly p6
+CMB BB, x label and range, y label and range?		:img:cosmo/capt/26/0587.png		poly p8
+temprerature fluctuation map -- range of fluctuations?		:img:cosmo/capt/26/0588.png		poly p8
+knowing that the universe is currently expanding, we can distinguish three behaviours		:img:cosmo/capt/26/0589.png		poly p21
+figure, evolution of the expanding factor¨¨-- how many curves, their names?¨¨x label and range?¨¨y label and range?		:img:cosmo/capt/26/0590.png		poly p23
+the CMB isotropy paradox		:img:cosmo/capt/26/0591.png		poly p27
+figure, comparison of SN data to different cosmological models		:img:cosmo/capt/26/0592.png		poly p36
+figure, the angular diameter distance¨¨x label and range?¨¨y label and range?		:img:cosmo/capt/26/0593.png		poly p37
+figure, compilation of recent observations of the matter power spectrum compared with theoretical prediction¨¨x label and range?¨¨y label and range?		:img:cosmo/capt/26/0594.png		poly p48
+figure, how the Press and Schechter model compares to the Seth-Thormen and Jenkins models and to results from numerical simulations		:img:cosmo/capt/26/0595.png		poly p53
+figure, behaviour of the ionization fraction of hydrogen as a function of .. for different value of the ..¨¨x label and range?¨¨y label and range		:img:cosmo/capt/26/0596.png		poly p58
+figure, angular power spectrumof the CMB as measured by the Planck satellite¨¨x label and range?¨¨y label and range?		:img:cosmo/capt/26/0597.png		poly p61
+LTB appendix -- the metric tensor¨¨:tau: = ct¨¨(:sigma:, :theta:, :phi:) are spherical space coordinates¨¨f' = :66:f/:66::sigma:¨¨f:dot: = :66:f/:66::tau:		:img:cosmo/capt/26/0598.png		poly p63
+LTB appendix -- the metric connection¨¨:tau: = ct¨¨(:sigma:, :theta:, :phi:) are spherical space coordinates¨¨f' = :66:f/:66::sigma:¨¨f:dot: = :66:f/:66::tau:		:img:cosmo/capt/26/0599.png		poly p63
+LTB appendix -- riemann tensor¨¨:tau: = ct¨¨(:sigma:, :theta:, :phi:) are spherical space coordinates¨¨f' = :66:f/:66::sigma:¨¨f:dot: = :66:f/:66::tau:		:img:cosmo/capt/26/0600.png		poly p64
+LTB appendix -- ricci tensor¨¨:tau: = ct¨¨(:sigma:, :theta:, :phi:) are spherical space coordinates¨¨f' = :66:f/:66::sigma:¨¨f:dot: = :66:f/:66::tau:		:img:cosmo/capt/26/0601.png		poly p64
+LTB appendix -- einstein tensor¨¨:tau: = ct¨¨(:sigma:, :theta:, :phi:) are spherical space coordinates¨¨f' = :66:f/:66::sigma:¨¨f:dot: = :66:f/:66::tau:		:img:cosmo/capt/26/0602.png		poly p64
+
+what is comology?		:img:cosmo/capt/26/0603.png		poly p5
+what is the Olbers' paradox?		:img:cosmo/capt/26/0604.png		poly p5
+what caution does one need to have about redshift?		:img:cosmo/capt/26/0605.png		poly p6
+Since there is a one-to-one relation between the redshift and the distance of an object through the Hubble-Lemaître law		(and thus a one-to-one relation to the time when the light we observe was emitted by the object) redshift has actually come to replace time as a variable for tracking the evolution of the universe.		poly p6
+discovery of the cosmic microwave background		:img:cosmo/capt/26/0606.png		poly p7
+special relativity was built to account for a striking observational fact: ...		:img:cosmo/capt/26/0607.png		poly p9
+within special relativity, the metric is...		:img:cosmo/capt/26/0608.png		poly p9
+what is einstein's equation (no expression)?		:img:cosmo/capt/26/0609.png		poly p10
+one of the most useful predictions of special relativity is...		:img:cosmo/capt/26/0610.png		poly p10
+for a continuous medium such as a fluid (...), the interesting quantity is...		:img:cosmo/capt/26/0611.png		poly p10
+
+stress-energy tensor (tenseur énergie-impulsion)¨¨what is T$;00;$?		:img:cosmo/capt/26/0612.png		poly p10
+stress-energy tensor (tenseur énergie-impulsion)¨¨what is T$;01;$?		:img:cosmo/capt/26/0612.png		poly p10
+stress-energy tensor (tenseur énergie-impulsion)¨¨what is T$;10;$?		:img:cosmo/capt/26/0612.png		poly p10
+stress-energy tensor (tenseur énergie-impulsion)¨¨what is T$;11;$?		:img:cosmo/capt/26/0612.png		poly p10
+stress-energy tensor (tenseur énergie-impulsion)¨¨what is T$;22;$?		:img:cosmo/capt/26/0612.png		poly p10
+stress-energy tensor (tenseur énergie-impulsion)¨¨what is T$;31;$?		:img:cosmo/capt/26/0612.png		poly p10
+stress-energy tensor (tenseur énergie-impulsion)¨¨what is T$;13;$?		:img:cosmo/capt/26/0612.png		poly p10
+
+the rate of change of the energy content of infinitesimal cubic volume of size :eps: is...		:img:cosmo/capt/26/0613.png		poly p10
+per unit time, the energy inflow and outflow through the 6 faces of the cubic volume are...		:img:cosmo/capt/26/0613.png		poly p10
+equating the energy inflow and outflow through the 6 faces of the cubic to the rate of change of energy content, we have...		:img:cosmo/capt/26/0613.png		poly p10
+:66:T$;0:alpha:;$/:66:x£.:alpha:.£ =		0¨¨by conservation of energy		poly p11
+:66:T$;k:alpha:;$/:66:x£.:alpha:.£ =		0¨¨by conservation of momentum		poly p11
+:66:T$;:beta::alpha:;$/:66:x£.:alpha:.£ =		0¨¨by conservation of energy and conservation of momentum		poly p11
+when applied to the stress-energy tensor of a perfect fluid, the conservation law equation is equivalent to...		:img:cosmo/capt/26/0614.png		poly p11
+
+the form of the stress-energy tensor ...¨¨but the conservation equation T$;:beta::alpha:;$£.;:alpha:.£ = 0 ...¨¨consequently...		:img:cosmo/capt/26/0615.png		poly p11
+
+cosmological principle		on sufficiently large scales, the universe is spacially homogeneous and isotropic		poly p12
+a compact form of the FLRW metric		:img:cosmo/capt/26/0616.png		poly p13
+in a flat universe, write the metric tensor as a function of the expansion factor		:img:cosmo/capt/26/0617.png		poly p14
+all definitions of physical quantities and local laws governing physical processes should be written in terms of		proper distances¨¨ie if a mass m occupies a comoving volume :Delta:x!3!, the physical density is m a!-!!3! :Delta:x!-!!3!		poly p14
+
+let us consider an observer emitting a monochromatic light signal between t£.0.£ and t£.0.£ + :delta:t£.0.£ A second observer, located at...		:img:cosmo/capt/26/0618.png		poly p14
+(...) remembering that c is constant defined using proper distances, :Delta:X = :int:...¨¨(we also have...)		:img:cosmo/capt/26/0618.png		poly p14
+(...) if we thonk in terms of an electromgnetic wave and we accept that...		:img:cosmo/capt/26/0618.png		poly p14
+(...) we see that wavelengths transform the same way as... -- consequently...		:img:cosmo/capt/26/0618.png		poly p14
+(...) from the definition of cosmological redshift, write a relation between a and z		:img:cosmo/capt/26/0618.png		poly p14
+
+deciding on the content of the universe is part of		the modeling --¨¨it can reflect reality more or less accurately¨¨a simple start is the case of dust		ploy p16
+in cosmology, dust refers to		a collection of particles without motions relative to each other--¨¨if we consider a local inertial frame in which dust is at rest with density :rho:£.0.£, the only non-zero component of the stress-energy tensor will be T$;00;$ = :rho:£.0.£ c²		poly p16
+what must be done when the first approach is to consider dust?		:img:cosmo/capt/26/0730.png		poly p16
+in the case of dust, write T$;µ:nu:;$ in a simple, three variables, expression (three main steps)		:img:cosmo/capt/26/0731.png		poly p16
+the particles of a perfect fluid can be considered as		a collection of subsets of particles all moving with a 4-velocity within d~u of the same 4-velocity ~u in the local rest frame of the fluid¨¨and each of these subset can be modelled as dust		poly p17
+write T$:µ:nu:;$ in the case of the perfect fluid		:img:cosmo/capt/26/0732.png		poly p17
+how can we show that T$;ii;$ = P, for perfect fluid?		:img:cosmo/capt/26/0733.png		poly p17
+for perfect fluid T$;ii;$ =		P		poly p17
+write T$;00;$ as an integral and compute to find a simple result		:img:cosmo/capt/26/0734.png		poly p17
+final (4) expressions of the stress-energy tensor for ideal gas in the rest frame of the gas		:img:cosmo/capt/26/0735.png		poly p18
+write the expression of T$;µ:nu:;$ for ideal gas in the context of GR		T$;µ:nu:;$ = -P/c² + :rho:) u$;µ;$ u$;:nu:;$ - g$;µ:nu:;$ P		poly p18
+in cosmology, considering a non-unfiorm 3-velocity field of the idela gas would break		homogeneity and isotropy¨¨hence it is sufficient to consider ~u = (c, 0, 0, 0)		poly p18
+the expansion of the universe proceeds differently depending on...		:img:cosmo/capt/26/0736.png		poly p18
+
+decceleration parameter q =def=		q =def= -a:dot::dot: a /a:dot:²		exo 8
+
+H!2! as a function of 5 cosmological constants and a scale factor		H!2! = H£.0.£!2! (:Omega:£.:Lambda:.£ + :Omega:£.K.£ a!-!!2! + :Omega:£.m.£ a!-!!3! + :Omega:£.r.£ a!-!!4!)		poly p25
+H!2! as a function of 5 cosmological constants and a scale factor		H!2! = ... (:Omega:£.:Lambda:.£ + :Omega:£.K.£ a!-!!2! + :Omega:£.m.£ a!-!!3! + :Omega:£.r.£ a!-!!4!)		poly p25
+H!2! as a function of 5 cosmological constants and a scale factor		H!2! = H£.0.£!2! (:Omega:£.....£ + :Omega:£.....£ a!-!!2! + :Omega:£.....£ a!-!!3! + :Omega:£.....£ a!-!!4!)		poly p25
+H!2! as a function of 5 cosmological constants and a scale factor		H!2! = H£.0.£!2! (:Omega:£.:Lambda:.£ ... + :Omega:£.K.£ ... + :Omega:£.m.£ ... + :Omega:£.r.£ ...)		poly p25

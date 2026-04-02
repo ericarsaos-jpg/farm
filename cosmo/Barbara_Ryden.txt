@@ -1,0 +1,96 @@
+#
+#	‾ ⁰ ¹ ² ³ ⁴ ⁵ ⁶ ⁷ ⁸ ⁹ α β γ δ ε ζ η θ ι κ λ μ ν ξ ο π ρ ς σ τ :phi: χ ψ ω Γ Δ Θ Λ Ξ Π Σ :phi: Ψ Ω ≃ ∈ ≡ ∃ ⎕
+#	𝔸 𝔹 ℂ 𝔻 𝔼 𝔽 𝔾 ℍ 𝕀 𝕁 𝕂 𝕃 𝕄 ℕ 𝕆 ℙ ℚ ℝ 𝕊 𝕋 𝕌 𝕍 𝕎 𝕏 𝕐 ℤ 𝕒 𝕓 𝕔 𝕕 𝕖 𝕗 𝕘 𝕙 𝕚 𝕛 𝕜 𝕝 𝕞 𝕟 𝕠 𝕡 𝕢 𝕣 𝕤 𝕥 𝕦 𝕧 𝕨 𝕩 𝕪 ⅀ ∏
+#	⊗ ⊙ ⊕ ∞ ⟨ ⟩ ⟪ ⟫ ⟦ ⟧ ❰ ❱ ❮ ❯ ⌈ ⌉ ⌊ ⌋ ⦇ ⦈ - – — ‐ ‚ „ ' ' ‘ ’
+#	†
+#	∇ ∂ ∂∂ ∫ ∙ 𝕩 𝕪
+#	∂𝕪/∂𝕩 ∂𝕩/∂𝕪 𝕩∙ 𝕪∙
+#
+#
+#
+overview BR I.		Introduction		BR p7
+overview BR II.		Fundamental Observations¨¨¤¤The Night Sky is Dark¨¨¤¤The Universe is Isotropic and Homogeneous¨¨¤¤Redshift is Proportional to Distance¨¨¤¤Different types of particles¨¨¤¤Cosmic Microwave Background		BR p7
+overview BR III		Newton vs Einstein¨¨¤¤The Way of Newton¨¨¤¤The Special Way of Einstein¨¨¤¤The General Way of Einstein¨¨¤¤Dexcribing Curvature¨¨¤¤The Robsertson-Walker Metric¨¨¤¤Proper Distance		BR p7
+overview BR IV		Cosmic Dynamics¨¨¤¤Einstein's Field Equation¨¨¤¤The Friedmann Equation¨¨¤¤The Fluid and Accelaration Equations¨¨¤¤Equations of State¨¨¤¤Learning to Love Lambda		BR p7
+overview BR V		Model Universes¨¨¤¤Evolution of Energy Density¨¨¤¤Empty Universes¨¨¤¤Single-component Universes¨¨¤¤¤¤Matter only¨¨¤¤¤¤Radiation only¨¨¤¤¤¤Lambda only¨¨¤¤Multiple-components Universes¨¨¤¤¤¤Matter+curvature¨¨¤¤¤¤Matter+lambda¨¨¤¤¤¤Matter+curvature+lambda¨¨¤¤¤¤Radiation+matter¨¨¤¤Benchmark Model		BR p8
+overview BR VI		Measuring Cosmological Parameters¨¨¤¤"A search for two numbers"¨¨¤¤Luminosity Distance¨¨¤¤Angular-diameter Distance¨¨¤¤Standard Candles and H£.0.£¨¨¤¤Standard Candles and acceleration		BR p8
+overview BR VII		Dark Matter¨¨¤¤Visible matter¨¨¤¤Dark matter in Galaxies¨¨¤¤Dark metter in clusters¨¨¤¤Gravitational lensing¨¨¤¤What's the matter?		BR p8
+overview BR VIII		The Cosmic Microwave Background¨¨¤¤Observing the CMB¨¨¤¤Recombination and decoupling¨¨¤¤The physics of recombination¨¨¤¤Temperature fluctuations¨¨¤¤What causes the fluctuations?		BR p9
+overview BR IX		Nucleasynthesis and the Early Universe¨¨¤¤Nuclear Physics ans Cosmology¨¨¤¤Neutrons and Protons¨¨¤¤Deuterium Synthesis¨¨¤¤Beyond Deuterium¨¨¤¤Baryon-Antibaryon asymmetry		BR p9
+overview BR X		Inflation and the Very Early Universe¨¨¤¤The Flatness Problem¨¨¤¤The Horizon Problem¨¨¤¤The Monopole Problem¨¨¤¤The Inflation Solution¨¨¤¤The Physics of Inflation		BR p9
+overview BR XI		Structure Formation: Gravitational Instabilities¨¨¤¤The Matthew Effect¨¨¤¤The Jeans Lenght¨¨¤¤Instability in an Expanding Universe¨¨¤¤The Power Spectrum¨¨¤¤Hot versus Cold¨¨¤¤Baryon Acoustic Oscillations		BR p10
+overview BR XII		Structure Formation: Baryons and Protons¨¨¤¤Baryonic Matter Today¨¨¤¤Reionization of Hydrogen¨¨¤¤The first Stars and Quasars¨¨¤¤Making Galaxies¨¨¤¤Making Stars		BR p10
+
+an approximate division of the current baryonic mass of the universe into its various components, figure		:img:cosmo/capt/25/0315.png		BR p330
+schematic overview of the epoch of reionization, figure		:img:cosmo/capt/25/0316.png		BR p336
+evolution of the comoving number density of luminous quasars, firgure		:img:cosmo/capt/25/0317.png		BR p338
+evolution of the comoving density of star formation in the universe, figure		:img:cosmo/capt/25/0318.png		BR p339
+star formation rate at z* ~ 8		:img:cosmo/capt/25/0319.png		BR p339
+the luminositu function of galaxies today, observed in the V band, figure		:img:cosmo/capt/25/0320.png		BR p342
+the dark nebula Barnard 68, distance ~125pc, figure		:img:cosmo/capt/25/0321.png		BR p353
+
+BR exercice 12.1		:img:cosmo/capt/25/0322.png		BR 358
+BR exercice 12.2		:img:cosmo/capt/25/0323.png		BR 358
+BR exercice 12.3		:img:cosmo/capt/25/0324.png		BR 358
+BR exercice 12.4		:img:cosmo/capt/25/0325.png		BR 358
+
+in the standard Hot Big Bang scenario, the current proper distance to..., figure		:img:cosmo/capt/25/0326.png		BR p268
+the energy, temperature and time scales at which the different force unifications occur, figure		:img:cosmo/capt/25/0327.png		BR p271
+the solidline shows the growth of the horizon distance in a universe with exponential inflation, figure		:img:cosmo/capt/25/0328.png		BR p279
+a potential that can give rise to an inflationary epoch. The global minimum in V (or 'true vacuum') is at :phi: = :phi:£.0.£ -- If the scalar field starts at :phi: = 0, it is in a 'false vacuum' state		:img:cosmo/capt/25/0329.png		BR p284
+
+BR exercice 10.1		:img:cosmo/capt/25/0330.png		BR p288
+BR exercice 10.2		:img:cosmo/capt/25/0331.png		BR p288
+BR exercice 10.3		:img:cosmo/capt/25/0332.png		BR p288
+
+two slices through the universe, based on the redshift distribution of ~200 000 galaxies		:img:cosmo/capt/25/0333.png		BR p291
+a sphere of radius R(t) expanding or contracting under the influence of the density fluctuation :delta:(t), figure		:img:cosmo/capt/25/0334.png		BR p294
+sound speed in a baryonic gas		c£.s.£(baryon) = (kT/m/c²)!1!/!2! c		BR p301
+a highly schematic drawing of how density fluctuations in different components of the universe evolve with time, figure		:img:cosmo/capt/25/0335.png		BR p308
+power spectrum at the time of radiation-matter equality for cold dark matter and for hot dark matter, figure		:img:cosmo/capt/25/0336.png		BR p317
+the correlation function as a function of comoving radius r, figure		:img:cosmo/capt/25/0337.png		BR p324
+95% confidence interval for :Omega:£.m,0.£, figure		:img:cosmo/capt/25/0338.png		BR p325
+
+BR exercice 11.1		:img:cosmo/capt/25/0339.png		BR p326
+BR exercice 11.2		:img:cosmo/capt/25/0340.png		BR p326
+BR exercice 11.3		:img:cosmo/capt/25/0341.png		BR p326
+BR exercice 11.4		:img:cosmo/capt/25/0342.png		BR p326
+BR exercice 11.5		:img:cosmo/capt/25/0343.png		BR p326
+BR exercice 11.6		:img:cosmo/capt/25/0344.png		BR p326
+
+BR exercice 2.1		:img:cosmo/capt/25/0345.png		BR p45
+BR exercice 2.2		:img:cosmo/capt/25/0346.png		BR p45
+BR exercice 2.3		:img:cosmo/capt/25/0347.png		BR p45
+BR exercice 2.4		:img:cosmo/capt/25/0348.png		BR p45
+BR exercice 2.5		:img:cosmo/capt/25/0349.png		BR p45
+BR exercice 2.6		:img:cosmo/capt/25/0350.png		BR p45
+
+BR exercice 3.1		:img:cosmo/capt/25/0351.png		BR p75
+BR exercice 3.2		:img:cosmo/capt/25/0352.png		BR p75
+BR exercice 3.3		:img:cosmo/capt/25/0353.png		BR p75
+BR exercice 3.4		:img:cosmo/capt/25/0354.png		BR p75
+BR exercice 3.5		:img:cosmo/capt/25/0355.png		BR p75
+
+what does it mean to state that the universe is isotropic and homogeneous?		:img:cosmo/capt/26/0528.png		BR p24
+is the universe isotropic on 3Mpc scales?		:img:cosmo/capt/26/0529.png		BR p26
+is the universe isotropic on 200Mpc scales?		:img:cosmo/capt/26/0530.png		BR p26
+is the universe homogeneous on the meter scale?		:img:cosmo/capt/26/0531.png		BR p26
+does homogeneity imply isotropy?		:img:cosmo/capt/26/0532.png		BR p26
+z =def=		(:lambda:£.ob.£ - :lambda:£.em.£)/:lambda:£.em.£		BR p28
+Hubble fitting the linear relation : z =		H£.0.£ r/c		BR p29
+what does homogeneous and uniform expansion mean?		:img:cosmo/capt/26/0533.png		BR p32
+H in terms of scale factor		H = a:dot: /a		BR p32
+what is the time that has elapsed since two objects were in contact, if there are no forces acting to accelerate or decelerate their remative?		  t£.0.£¨¨= r/v¨¨= r/(H£.0.£ r)¨¨= 1/H£.0.£		BR p33
+1/H£.0.£ is reffered to as		the $i;Hubble time;i$		BR p33
+does the age of the universe equals the Hubble time?		:img:cosmo/capt/26/0534.png		BR p33
+the Hubble distance is		c/H£.0.£		BR p33
+a Steady State universe is one in which		the global properties of the universe remain constant with time¨¨¤¤mean density :rho:£.0.£¨¨¤¤the Hubble constant H£.0.£		BR p34
+what happens to the total matter quantity in a Steady State universe?		:img:cosmo/capt/26/0535.png		BR p35
+what happened to the Steady State model?		:img:cosmo/capt/26/0536.png		BR p35
+what is a photon?		:img:cosmo/capt/26/0537.png		BR p39
+what is the energy density of photons?		:img:cosmo/capt/26/0538.png		BR p39
+integrated over all frequencies, the total energy density of photons is		:img:cosmo/capt/26/0539.png		BR p40
+integrated over all frequencies, the number density of photons is		:img:cosmo/capt/26/0540.png		BR p40
+what is the mean photon energy?, and how to get it?		E£.mean.£ ~= 2.70 k T		BR p41
+
+when was discovered the CMB?		1965, by A. Penzias and R. Wilson		BR p42

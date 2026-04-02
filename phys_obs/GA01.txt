@@ -1,0 +1,52 @@
+#
+#	‾ ⁰ ¹ ² ³ ⁴ ⁵ ⁶ ⁷ ⁸ ⁹ α β γ δ ε ζ η θ ι κ λ μ ν ξ ο π ρ ς σ τ φ χ ψ ω Γ Δ Θ Λ Ξ Π Σ Φ Ψ Ω ≃ ∈ ≡ ∃ ⎕
+#	𝔸 𝔹 ℂ 𝔻 𝔼 𝔽 𝔾 ℍ 𝕀 𝕁 𝕂 𝕃 𝕄 ℕ 𝕆 ℙ ℚ ℝ 𝕊 𝕋 𝕌 𝕍 𝕎 𝕏 𝕐 ℤ 𝕒 𝕓 𝕔 𝕕 𝕖 𝕗 𝕘 𝕙 𝕚 𝕛 𝕜 𝕝 𝕞 𝕟 𝕠 𝕡 𝕢 𝕣 𝕤 𝕥 𝕦 𝕧 𝕨 𝕩 𝕪 ⅀ ∏
+#	⊗ ⊙ ⊕ ∞ ⟨ ⟩ ⟪ ⟫ ⟦ ⟧ ❰ ❱ ❮ ❯ ⌈ ⌉ ⌊ ⌋ ⦇ ⦈ - – — ‐ ‚ „ “ ” ‘ ’
+#	†
+#	∇ ∂ ∂∂ ∫ ∙ 𝕩 𝕪
+#	∂𝕪/∂𝕩 ∂𝕩/∂𝕪 𝕩∙ 𝕪∙
+#
+#
+#
+dark hole calibration, optimized at ..., échelle ..., ... exposure		:img:_capture/25/0063.png		coursG1 p2
+lois de Snell Descartes -- trois lois		les rayons réfracté et réfléchis sont dans le plan d'incidence¨¨l'angle de réfléxion est égal à l'angle d'incidence¨¨l'angle de réfraction est lié à l'angle d'incidence par n1 sin i1 = n2 sin i2		coursG1 p4
+conditions de Gauss		les faisceaux lumineux forment de petits angles avec l'axe optique		coursG1 p5
+sitgmatisme		l'image d'un point est un point		coursG1 p5
+loi de conjugaison d'une lentille mince		:img:_capture/25/0064.png		coursG1 p5
+OA' en fonction de OA, f = 3		:img:_capture/25/0065.png		coursG1 p5
+OA' en fonction de OA, f = 1		:img:_capture/25/0066.png		coursG1 p5
+les lunettes astronomiques répondent à deux problèmes		augmenter la surface collectrice ==> oeil quelques mm²¨¨augmenter la focale effective ==> oeil ~1' de résolution angualire		coursG p9
+angle apparent que l'on peut résoudre, en fonction de la taille :delta: d'un élément de détection et de la focale f		:alpha: = :delta:/f		coursG1 p6
+quelles lentilles dans une lunette de Galilée		:img:_capture/25/0067.png		coursG1 p10
+quelles lentilles dans une lunette de Kepler		:img:_capture/25/0069.png		coursG1 p10
+dessin original de Galilée		:img:_capture/25/0070.png		coursG p13
+les conditions de Gauss sont... et que se passe-t-il quand elles ne sont pas vérifiées ?		quand les faisceaux sont proches de l'axe optique¨¨le système est astimatique		coursG1 p15
+télescope de Newton, forme du miroir primaire ?		:img:_capture/25/0071.png		coursG1 p18
+télescope de Herschel, forme et position du miroir primaire ?		:img:_capture/25/0072.png		coursG1 p18
+télescope Cassegrain, forme des miroirs ?		:img:_capture/25/0073.png		coursG1 p18
+au delà de 10m de diamètre, que se passe-t-il généralement ?		le miroir est segmenté		coursG1 p19
+qu'indique l'égalité de Bessel-Parseval ?		:img:_capture/25/0074.png		coursG1 p24
+une fonction quelconque £.f.£ peut-être définie sans ambiguïté soit		par son expression £.f(t).£¨¨soit pas sa TF £.^f(:nu:).£		coursG1 p26
+relation de Plancherel-Parseval		:img:_capture/25/0075.png		coursG1 p26
+six propriétés usuelles de la TF		:img:_capture/25/0076.png		coursG1 p27
+pour une source ponctuelle monochromatique à l'infini, on peut exprimer son champ électrique complexe par		:img:_capture/25/0077.png		coursG1 p32
+définition de la longueur optique		:img:_capture/25/0078.png		coursG1 p33
+2:pi:/:omega: << T, le temps de pose du détecteur ==> le détecteur enregistre		l'intensité moyenne sur le temps de pose		coursG1 p34
+postulat de Huygens		la surface d'onde :Sigma:£.t+:delta:t.£ à l'instant t+:delta:t est l'enveloppe des ondes émises à l'instant t par des sources secondaires qui se trouvent sur la surface d'onde :Sigma:£.t.£		coursG1 p37
+il y a diffraction quand		:lambda:/D > D/Z¨¨==> distance de Rayleigh Z£.R.£ = D²/:lambda:		coursG1 p48
+théorème de Babinet		:img:_capture/25/0079.png		coursG1 p50
+étapes pour calculer la disctribution d'intensité diffractée		1 ==> déterminer le plan où se trouve l'écran diffractant et choisir coordonnées (x,y) ou (:rho:,:eta:)¨¨2 ==> déterminer le plan d'observation et choisir les coordonnées (X,Y) ou (R,:theta:)¨¨3 ==> choisir le modèle de diffraction¨¨4 ==> exprimer le champ électrique juste avant l'écran diffractant E£.S.£(x,y,z=0,t)¨¨5 ==> trouver la fonction :pi:£.T.£ qui décrit l'ouverture diffractante¨¨6 ==> Calculer l'intégrale avec les expression de E£.S.£(x,y,z=0,t) et :pi:£.T.£ pur obtenir le champs diffracté E£.S.£(X,Y,z,t)¨¨7 ==> Calculer la moyenne temporelle du carré de la partie réelle du champ E pour obtenir l'intensité diffractée I(X,Y,z)		coursG1 p52
+quels sont les 3 modèles de diffraction		Kirchhoff¨¨Fresnel¨¨Fraunhofer		coursG1 p50
+plus l'ouverture est petite		plus la tache de diffraction est large		coursG1 p56
+le maximum d'intensité est		au niveau de l'image de l'optique géométrique		coursG1 p56
+diffraction par une ouverture rectangulaire		:img:_capture/25/0080.png		coursG1 p57
+diffraction par une ouverture circulaire		:img:_capture/25/0081.png		coursG1 p60
+pour une ouverture de diffarction circulaire, la largeur à mi-hauteur est		:lambda:f/D		coursG1 p59
+un objet source O étendu incohérent spatialement		est une superposition de sources ponctuelles incohérentes S£.i.£ tq tout point x£.i.£ appartient à O		coursG1 p62
+calcul de diffraction pour un objet incohérent spatialement		1 ==> on décrit la source¨¨2 ==> on calcule l'intensité diffractée pour chaque source ponctuelle¨¨3 ==> on somme les intensités diffractées		coursG1 p62
+PSF ou FEP		Point Spead Function ou Fonction d'Etalement de Point		coursG1 p63
+PSF =		|FT[P]|²¨¨c'est la réponse impulsionnelle d'un système optique		coursG1 p63
+si la PSF est la même dans tout le champ, que dire de l'image d'un objet étendu incohérent ?		:img:_capture/25/0082.png		coursG1 p64
+obervation de deux sources ponctuelles incohérentes === quand sont-elles son résolues ? (en fonction de la distance des objets, de la focale de l'instrument et de la longueur d'onde étudiée)		:img:_capture/25/0083.png		coursG1 p66
+critère de Rayleigh		la plus petite séparation détectable est la largeur à mi-hauteur de la tache de diffraction		coursG p66
+apodisation de		la pupille:¨¨permet de modifier la distribution d'intensité diffractée en modifiant l'écran diffractant¨¨on peut changer la transimission de l'écran¨¨on peut changer la phase de l'écran		coursg1 p68

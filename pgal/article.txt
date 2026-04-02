@@ -1,0 +1,57 @@
+#
+#	‾ ⁰ ¹ ² ³ ⁴ ⁵ ⁶ ⁷ ⁸ ⁹ α β γ δ ε ζ η θ ι κ λ μ ν ξ ο π ρ ς σ τ φ χ ψ ω Γ Δ Θ Λ Ξ Π Σ Φ Ψ Ω ≃ ∈ ≡ ∃ ⎕
+#	𝔸 𝔹 ℂ 𝔻 𝔼 𝔽 𝔾 ℍ 𝕀 𝕁 𝕂 𝕃 𝕄 ℕ 𝕆 ℙ ℚ ℝ 𝕊 𝕋 𝕌 𝕍 𝕎 𝕏 𝕐 ℤ 𝕒 𝕓 𝕔 𝕕 𝕖 𝕗 𝕘 𝕙 𝕚 𝕛 𝕜 𝕝 𝕞 𝕟 𝕠 𝕡 𝕢 𝕣 𝕤 𝕥 𝕦 𝕧 𝕨 𝕩 𝕪 ⅀ ∏
+#	⊗ ⊙ ⊕ ∞ ⟨ ⟩ ⟪ ⟫ ⟦ ⟧ ❰ ❱ ❮ ❯ ⌈ ⌉ ⌊ ⌋ ⦇ ⦈ - – — ‐ ‚ „ “ ” ‘ ’
+#	†
+#	∇ ∂ ∂∂ ∫ ∙ 𝕩 𝕪
+#	∂𝕪/∂𝕩 ∂𝕩/∂𝕪 𝕩∙ 𝕪∙
+#
+#
+#
+article¨¨abstract ==> what is the cause of the mass-metallicity relation?¨¨what is FMR?		:img:pgal/capt/26/0770.png		paper p1
+article¨¨introduction ==> what relation was discovered in the 70s?		:img:pgal/capt/26/0771.png		paper p1
+article¨¨overview		1 -- Introduction¨¨2 -- The galaxy samples¨¨¤¤z = 0 : SDSS¨¨¤¤z = 0.5--2.5¨¨¤¤z = 3--4¨¨3 -- The mass-metallicity Relation as a function of SFR¨¨4 -- The fundamental metallicity relation¨¨5 -- The local FMR and high-redshift galaxies¨¨¤¤possible effects on data at z > 2.5¨¨6 -- A projection of the FMR that remove secondary dependencies¨¨¤¤Metallicity and SSFR¨¨7 -- Discussion¨¨¤¤The effect of the infall¨¨¤¤Properties of the outflows¨¨¤¤Merging and smooth accretion¨¨¤¤Origin of the evolution at z > 2.5¨¨8 -- Conclusions		paper
+article¨¨conclusion ==> what have we studied?		:img:pgal/capt/26/0772.png		paper p12
+article¨¨figure, the mass-metallicity relation of local SDSS galaxies // median metallicity as a function of SFR for galaxies of different M*		:img:pgal/capt/26/0773.png		paper p3
+article¨¨figure, three projections of the FMR among M*, SFR and gas-phase metallicity		:img:pgal/capt/26/0774.png		paper p5
+article¨¨table, the FMR for SDSS galaxies selected as... (partial)		:img:pgal/capt/26/0776.png		paper p6
+article¨¨figure, metallicity dispertion of single SDSS galaxies around the FMR		:img:pgal/capt/26/0777.png		paper p7
+article¨¨figure, metallicity as a function of SFR for galaxies in the bins of M* containing high-redshift galaxies // metallicity difference from the FMR for galaxies at different redshifts		:img:pgal/capt/26/0793.png		paper p7
+article¨¨figure, residual dispersion of the median values of metallicity of SDSS galaxies as a function of :alpha: // metallicity as a function of µ£.0.32.£, which minimizes the residual scatter¨¨µ£.:alpha:.£ = log(M*) - :alpha: log(SSFR)		:img:pgal/capt/26/0778.png		paper p9
+article¨¨figure, metallicity of SDSS galaxies as a function of SSFR		:img:pgal/capt/26/0794.png		paper p9
+article¨¨2 -- The galaxy samples¨¨¤¤z = 0 : SDSS		:img:pgal/capt/26/0779.png		paper p2
+article¨¨2 -- The galaxy samples¨¨¤¤z = 0.5--2.5¨¨==> "many galaxies have been observed at high redshift and these data can be used to study the evolution of metallicity with respect to..."		:img:pgal/capt/26/0780.png		paper p3
+article¨¨2 -- The galaxy samples¨¨¤¤z = 3--4¨¨==>"a significant sample of 16 galaxies at redshift between 3 and 4 was observed by Maiolino et al. (2008) and Mannucci et al. (2009) for the..."		:img:pgal/capt/26/0781.png		paper p3
+article¨¨3 -- The mass-metallicity Relation as a function of SFR		:img:pgal/capt/26/0782.png		paper p3
+article¨¨4 -- The fundamental metallicity relation		:img:pgal/capt/26/0783.png		paper p4
+article¨¨5 -- The local FMR and high-redshift galaxies		:img:pgal/capt/26/0784.png		paper p6
+article¨¨5 -- The local FMR and high-redshift galaxies¨¨¤¤possible effects on data at z > 2.5		:img:pgal/capt/26/0785.png		paper p8
+article¨¨6 -- A projection of the FMR that remove secondary dependencies		:img:pgal/capt/26/0786.png		paper p8
+article¨¨6 -- A projection of the FMR that remove secondary dependencies¨¨¤¤Metallicity and SSFR¨¨==> "it is interesting to plot metallicity as a function of SSFR, as in Fig. 6,because several properties of galaxies depend on this quantity. In ..."		:img:pgal/capt/26/0787.png		paper p9
+article¨¨7 -- Discussion		:img:pgal/capt/26/0788.png		paper p9
+article¨¨7 -- Discussion¨¨¤¤The effect of the infall		:img:pgal/capt/26/0789.png		paper p10
+article¨¨7 -- Discussion¨¨¤¤Properties of the outflows		:img:pgal/capt/26/0790.png		paper p10
+article¨¨7 -- Discussion¨¨¤¤Merging and smooth accretion		:img:pgal/capt/26/0791.png		paper p11
+article¨¨7 -- Discussion¨¨¤¤Origin of the evolution at z > 2.5		:img:pgal/capt/26/0792.png		paper p11
+
+article¨¨one sentence -- we show that...		:img:pgal/capt/26/0872.png		paper p1
+article¨¨one sentence -- relation between stellar mass, metallicity and SFR		:img:pgal/capt/26/0873.png		paper p1
+article¨¨SDSS galaxies		Sloan Digital Sky Survey galaxies		paper p1
+article¨¨up to z~2.5 is how much of cosmic time?		the last .8		paper p1
+article¨¨def, µ£.:alpha:.£ =		log(M*) - :alpha: log(SFR)		paper p1
+article¨¨one sentence, how can be explained the FMR?		The existence of the FMR can be explained by the interplay of infall of pristine gas and outflow of enriched material.		paper p1
+article¨¨FMR, def		Fundamental Metallicity Relation		paper p1
+article¨¨infall of pristine gas ¤¤¤¤$c.==>.c$¨¨outflow of enriched material ¤¤$p.==>.p$		$c.==>.c$ responsible for the dependence of metallicity with SFR, $i;dominant effect;i$ at high redshift¨¨$p.==>.p$ introduces the dependence on stellar mass, $i;dominates;i$ at low redshift		paper p1
+article¨¨what does the small-metallicity scatter around the FMR supports?		the smooth infall scenario of gas accretion in the local universe		paper p1
+article¨¨in the 70s was discovered that more luminous galaxies have		higher metallicities		paper p1
+article¨¨what about "positive" metalliciy gradients?		:img:pgal/capt/26/0874.png		paper p2
+article¨¨what hypothesis to intuit a relation between metallicity and SFR?¨¨$i;bonus;i$ what is SSFR?		:img:pgal/capt/26/0875.png		paper p2
+article¨¨SSFR, meaning		Specific Star Formation Rate¨¨==> SFR/M*¨¨where SFR is star formation rate in M:sol: yr!-!!1! and M* is stellar mass of the galaxy in M:sol:		paper p2
+article¨¨central hypothesis		there is a correlation between SFR and metallicity in the present universe and at high redshift		paper p2
+article¨¨ stellar mass M* in		M:sol:		paper p2
+article¨¨ SFR in		M:sol: yr!-!!1!		paper p2
+article¨¨z = .07 to .3¨¨why ensure a high S/N of 25 on H:alpha:?¨¨also a glimpse of why no threshold on other lines		:img:pgal/capt/26/0876.png		paper p2
+article¨¨z = .07 to .3¨¨how was SFR measured?		:img:pgal/capt/26/0877.png		paper p2
+article¨¨z = .07 to .3¨¨oxygen gas-phase abundances were measured from...		:img:pgal/capt/26/0878.png		paper p2
+article¨¨size of samples¨¨z = .07 to .3¨¨z = .5 to 2.5¨¨z = 3 to 4		141825¨¨182 (+ 91)¨¨16		paper p2
+article¨¨z = .5 to 2.5¨¨how is metallicity estimated?		:img:pgal/capt/26/0879.png		paper p3

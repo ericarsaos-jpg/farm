@@ -1,0 +1,27 @@
+
+#	‾ ⁰ ¹ ² ³ ⁴ ⁵ ⁶ ⁷ ⁸ ⁹ α β γ δ ε ζ η θ ι κ λ μ ν ξ ο π ρ ς σ τ φ χ ψ ω Γ Δ Θ Λ Ξ Π Σ Φ Ψ Ω ≃ ∈ ≡ ∃ ⎕
+#	𝔸 𝔹 ℂ 𝔻 𝔼 𝔽 𝔾 ℍ 𝕀 𝕁 𝕂 𝕃 𝕄 ℕ 𝕆 ℙ ℚ ℝ 𝕊 𝕋 𝕌 𝕍 𝕎 𝕏 𝕐 ℤ 𝕒 𝕓 𝕔 𝕕 𝕖 𝕗 𝕘 𝕙 𝕚 𝕛 𝕜 𝕝 𝕞 𝕟 𝕠 𝕡 𝕢 𝕣 𝕤 𝕥 𝕦 𝕧 𝕨 𝕩 𝕪 ⅀ ∏
+#	⊗ ⊙ ⊕ ∞ ⟨ ⟩ ⟪ ⟫ ⟦ ⟧ ❰ ❱ ❮ ❯ ⌈ ⌉ ⌊ ⌋ ⦇ ⦈ - – — ‐ ‚ „ “ ” ‘ ’
+#	†
+#	∇ ∂ ∂∂ ∫ ∙ 𝕩 𝕪
+#	∂𝕪/∂𝕩 ∂𝕩/∂𝕪 𝕩∙ 𝕪∙
+#	Α α Β β Γ γ Δ δ Ε ε Ζ ζ Η η Θ θ Ι ι Κ κ Λ λ Μ μ Ν ν Ξ ξ Ο ο Π π Ρ ρ Σ σ ς Τ τ Υ υ Φ φ Χ χ Ψ ψ Ω ω
+#
+#
+modèle détaillé de la séquence principale, figure		:img:objcomp/capt/25/0249.png		poly p47
+stade final des étoiles, figure		:img:objcomp/capt/25/0250.png		poly p50
+devenir des étoiles en fonction de laur masse, table		:img:objcomp/capt/25/0251.png		poly p50
+la supernova SN 2007af dans la galaxie spirale NGC 5554, figure		:img:objcomp/capt/25/0252.png		poly p51
+la supernova SN 1572 (supernova de Tycho), figure		:img:objcomp/capt/25/0253.png		poly p53
+fréquence des différnets types de supernovae, en fonction de la morphologie de la galaxie hôte, figure		:img:objcomp/capt/25/0254.png		poly p57
+des anneaux de matière autour de la supernova 1987A, figure		:img:objcomp/capt/25/0255.png		poly p58
+la courbe de lumière de la nova naine SS Cygni, figure		:img:objcomp/capt/25/0256.png		poly p60
+ejectas de supernova et kilonova : quelques valeurs typiques, table		:img:objcomp/capt/25/0257.png		poly p61
+supernovae et kilnovae : modèle à une zone de la courbe de lumière		:img:objcomp/capt/25/0258.png		poly p65
+identification de la nature de l'objet compact et candidats trous noirs, paragraphe		:img:objcomp/capt/25/0259.png		poly p75
+quelques binaires X d'intérêt particulier, paragraphe		:img:objcomp/capt/25/0260.png		poly p76
+unification des différentes classes de noyaux actifs de galaxies, figure		:img:objcomp/capt/25/0261.png		poly p77
+l'équation d'état des naines blanches, figure		:img:objcomp/capt/25/0262.png		poly p89
+naines blanches et masse de chandrasekhar, plots		:img:objcomp/capt/25/0263.png		poly p93
+mesure de la température effective et de la gravité de surface des naines blanches de type DA à partir de Balmer, figure		:img:objcomp/capt/25/0264.png		poly p95
+diagramme HR des naines blanches		:img:objcomp/capt/25/0265.png		poly p96

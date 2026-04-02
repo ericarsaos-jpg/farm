@@ -1,0 +1,32 @@
+
+#	‾ ⁰ ¹ ² ³ ⁴ ⁵ ⁶ ⁷ ⁸ ⁹ α β γ δ ε ζ η θ ι κ λ μ ν ξ ο π ρ ς σ τ φ χ ψ ω Γ Δ Θ Λ Ξ Π Σ Φ Ψ Ω ≃ ∈ ≡ ∃ ⎕
+#	𝔸 𝔹 ℂ 𝔻 𝔼 𝔽 𝔾 ℍ 𝕀 𝕁 𝕂 𝕃 𝕄 ℕ 𝕆 ℙ ℚ ℝ 𝕊 𝕋 𝕌 𝕍 𝕎 𝕏 𝕐 ℤ 𝕒 𝕓 𝕔 𝕕 𝕖 𝕗 𝕘 𝕙 𝕚 𝕛 𝕜 𝕝 𝕞 𝕟 𝕠 𝕡 𝕢 𝕣 𝕤 𝕥 𝕦 𝕧 𝕨 𝕩 𝕪 ⅀ ∏
+#	⊗ ⊙ ⊕ ∞ ⟨ ⟩ ⟪ ⟫ ⟦ ⟧ ❰ ❱ ❮ ❯ ⌈ ⌉ ⌊ ⌋ ⦇ ⦈ - – — ‐ ‚ „ “ ” ‘ ’
+#	†
+#	∇ ∂ ∂∂ ∫ ∙ 𝕩 𝕪
+#	∂𝕪/∂𝕩 ∂𝕩/∂𝕪 𝕩∙ 𝕪∙
+#	Α α Β β Γ γ Δ δ Ε ε Ζ ζ Η η Θ θ Ι ι Κ κ Λ λ Μ μ Ν ν Ξ ξ Ο ο Π π Ρ ρ Σ σ ς Τ τ Υ υ Φ φ Χ χ Ψ ψ Ω ω
+#	invisible char >>>ㅤ<<<
+#
+:img:cosmo/capt/26/0989.png		poly update exo 1		poly exo_up
+:img:cosmo/capt/26/0990.png		poly update exo 1 -- first :Q:		poly exo_up
+:img:cosmo/capt/26/0991.png		poly update exo 2		poly exo_up
+:img:cosmo/capt/26/0992.png		poly update exo 2 -- first :Q:¨¨$y.==>.y$ g£.00,0.£ = 0¨¨g£.11,0.£ = -2aa:dot:/c¨¨g£.22,0.£ = -2aa:dot:/c¨¨g£.00,1.£ = 0¨¨g£.11,1.£ = 0¨¨g£.11,2.£ = 0¨¨$y.==>.y$ g£.22,0.£ = 0¨¨g£.22,1.£ = 0¨¨g£.22,2.£ = 0¨¨		poly exo_up
+:img:cosmo/capt/26/0993.png		poly update exo 3		poly exo_up
+:img:cosmo/capt/26/0994.png		poly update exo 3 -- first :Q:¨¨$y.==>.y$ :Gamma:$;:alpha:;$£.µ:alpha:.£ T$;:beta:µ;$ = :Gamma:$;i;$£.0i.£ T$;00;$ = 3 a:dot: /a /c :rho: c!2!¨¨$y.==>.y$ :Gamma:$;:beta:;$£.µ:alpha:.£ T$;µ:alpha:;$ = -1/2 g$;00;$ g£.ii,0.£ T$;ii;$ = 3 P!2! a:dot: a /c¨¨$y.==>.y$ last one should be 3 P!2! a:dot: /a /c ??		poly exo_up
+:img:cosmo/capt/26/0995.png		poly update exo 4		poly exo_up
+:img:cosmo/capt/26/0996.png		poly update exo 4 -- first :Q:		poly exo_up
+:img:cosmo/capt/26/0997.png		poly update exo 5		poly exo_up
+:img:cosmo/capt/26/0998.png		poly update exo 5 -- first :Q:		poly exo_up
+:img:cosmo/capt/26/0999.png		poly update exo 6		poly exo_up
+:img:cosmo/capt/26/1000.png		poly update exo 6 -- first :Q:		poly exo_up
+:img:cosmo/capt/26/1001.png		poly update exo 7¨¨$y.==>.y$ if only matter or radiation are present, then we can say that :rho:£.m.£ :alpha: a!-!!3! and :rho:£.r.£ :alpha: a!-!!4!¨¨if both are present this assumption is still valid as long as there is very little energy exchanged between them, which seems to be the case		poly exo_up
+:img:cosmo/capt/26/1002.png		poly update exo 7 -- first :Q:		poly exo_up
+:img:cosmo/capt/26/1003.png		poly update exo 8		poly exo_up
+:img:cosmo/capt/26/1004.png		poly update exo 8 -- first :Q:		poly exo_up
+:img:cosmo/capt/26/1005.png		poly update exo 9		poly exo_up
+:img:cosmo/capt/26/1006.png		poly update exo 9 -- first :Q:		poly exo_up
+:img:cosmo/capt/26/1007.png		poly update exo 10		poly exo_up
+:img:cosmo/capt/26/1008.png		poly update exo 10 -- first :Q:		poly exo_up
+:img:cosmo/capt/26/1009.png		poly update exo 11		poly exo_up
+:img:cosmo/capt/26/1010.png		poly update exo 11 -- first :Q:		poly exo_up

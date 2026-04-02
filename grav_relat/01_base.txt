@@ -1,0 +1,33 @@
+#
+#	‾ ⁰ ¹ ² ³ ⁴ ⁵ ⁶ ⁷ ⁸ ⁹ :alpha: β γ δ ε ζ η θ ι κ λ μ ν ξ ο π ρ ς σ τ φ χ ψ ω Γ Δ Θ Λ Ξ Π Σ Φ Ψ Ω ≃ ∈ ≡ ∃ ⎕
+#	𝔸 𝔹 ℂ 𝔻 𝔼 𝔽 𝔾 ℍ 𝕀 𝕁 𝕂 𝕃 𝕄 ℕ 𝕆 ℙ ℚ ℝ 𝕊 𝕋 𝕌 𝕍 𝕎 𝕏 𝕐 ℤ 𝕒 𝕓 𝕔 𝕕 𝕖 𝕗 𝕘 𝕙 𝕚 𝕛 𝕜 𝕝 𝕞 𝕟 𝕠 𝕡 𝕢 𝕣 𝕤 𝕥 𝕦 𝕧 𝕨 𝕩 𝕪 ⅀ ∏
+#	⊗ ⊙ ⊕ ∞ ⟨ ⟩ ⟪ ⟫ ⟦ ⟧ ❰ ❱ ❮ ❯ ⌈ ⌉ ⌊ ⌋ ⦇ ⦈ - – — ‐ ‚ „ “ ” ‘ ’
+#	†
+#	∇ ∂ ∂∂ ∫ ∙ 𝕩 𝕪
+#	∂𝕪/∂𝕩 ∂𝕩/∂𝕪 𝕩∙ 𝕪∙
+#
+#
+#
+le strong equivalence principle est englobe par		la RG		.
+c^2.dtau^2 =		c^2.dt^2 - dx^2 - dy^2 - dz^2 ou eta_alpha,beta.dx^alpha.dx^beta		.
+(~u,~v) =		eta_alpha,beta.X^alpha.Y^beta		.
+sur une base de Minkowsky, ~u =		X^alpha.~e_alpha		.
+~x est la		quadriposition		.
+~u est la		quadrivitesse, = d~x/dtau		.
+(~u, ~u) = (pour ~u la quadrivitesse)		c^2		.
+quadiacceleratiion ~tau =		d~u/dtau		.
+(~u, ~tau) =		0		.
+gamma =		1/sqrt(1 - beta^2)		.
+vx' =		dx'/dt' = (vx - vr)/(1 - vx.vr/c^2)		.
+vy' =		dy'/dt' = vy/gamma.(1 - vx.vr/c^2)		.
+nu_r =		nu_e'/gamma.(1 + beta.cos(theta))		.
+aberration tan(theta'/2) =		sqrt((1-beta)/(1+beta)).tan(theta/2)		.
+quadri_impulsion ~p =		m.~u ou (E/c, vec(p))		.
+(~p, ~p) =		m^2.c^2		.
+E =		gamma.m.c^2 ou srqt(m^2.c^4 + vec(p)^2.c^2) ou mc^2 + Ec		.
+Ec =		(gamma - 1).m.c^2		.
+~f =		d~p/dtau ou m.d~u/dtau ou m.~tau		.
+dans une collision il y a toujours		conservation de la 4-impulsion totale		.
+aux collisions sont associes les effets		de recul des atomes, de Cherenkov (mur de la lumiere), de Compton (interaction photon, particule)		.
+vec(r') =		vec(r) + (gamma - 1).(vec(beta).vec(r)).vec(beta)/beta^2 - gamma.vec(beta).c.t où ct' = gamma(ct - vec(beta).vec(r))		.
+--endofdoc--		--endofdoc--		--endofdoc--

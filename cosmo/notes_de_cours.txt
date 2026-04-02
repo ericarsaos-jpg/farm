@@ -1,0 +1,17 @@
+#
+#	‾ ⁰ ¹ ² ³ ⁴ ⁵ ⁶ ⁷ ⁸ ⁹ α β γ δ ε ζ η θ ι κ λ μ ν ξ ο π ρ ς σ τ φ χ ψ ω Γ Δ Θ Λ Ξ Π Σ Φ Ψ Ω ≃ ∈ ≡ ∃ ⎕
+#	𝔸 𝔹 ℂ 𝔻 𝔼 𝔽 𝔾 ℍ 𝕀 𝕁 𝕂 𝕃 𝕄 ℕ 𝕆 ℙ ℚ ℝ 𝕊 𝕋 𝕌 𝕍 𝕎 𝕏 𝕐 ℤ 𝕒 𝕓 𝕔 𝕕 𝕖 𝕗 𝕘 𝕙 𝕚 𝕛 𝕜 𝕝 𝕞 𝕟 𝕠 𝕡 𝕢 𝕣 𝕤 𝕥 𝕦 𝕧 𝕨 𝕩 𝕪 ⅀ ∏
+#	⊗ ⊙ ⊕ ∞ ⟨ ⟩ ⟪ ⟫ ⟦ ⟧ ❰ ❱ ❮ ❯ ⌈ ⌉ ⌊ ⌋ ⦇ ⦈ - – — ‐ ‚ „ “ ” ‘ ’
+#	†
+#	∇ ∂ ∂∂ ∫ ∙ 𝕩 𝕪
+#	∂𝕪/∂𝕩 ∂𝕩/∂𝕪 𝕩∙ 𝕪∙
+#
+#
+#
+poussières :def:		collection de particules non massives, à des coordonnées comobiles fixes		live 14/01
+lorsqu'on calcule le tenseur d'Einstein, afin de déterminer qu'est-ce qui est non-nul parmis les symboles de Christoffel, on peut		distinguer trois cas¨¨pour :Gamma:$;:sigma:;$£.:alpha::beta:.£¨¨1° ==> :alpha: et :beta: sont de type temps (= 0)¨¨2° ==> :alpha: et :beta: sont de type espace (= i)¨¨3° ==> :alpha: est de type temps et :beta: de type espace		live 14/01
+écrire le scalaire de Ricci, ou de courbure ($i;mais pas ...;i$), en fonction du tenseur de Ricci, puis du tenseur de Riemann		$i;le rayon de courbure;i$¨¨R = R$;:alpha:;$£.:alpha:.£¨¨  = g$;:alpha::beta:;$ R£.:alpha::beta:.£¨¨  = g$;:alpha::beta:;$ R$;:sigma:;$£.:alpha::sigma::beta:.£		notes 14/01
+écrire de tenseur d'Einstein en fonction du tenseur de Ricci, du tenseur de la métrique et du scalaire de Ricci		G£.µ:nu:.£ = R£.µ:nu:.£ - 1/2 g£.µ:nu:.£ R		notes 14/01
+pour la poussière, écrire T$;00;$		T$;00;$ = :rho:£.0.£ c²		notes 14/01
+T$;ij;$, en mot		flux de p£.i.£ au travers de x£.j.£ = cte		notes 14/01
+écrire simplement le nombre de particules par secondes par unité de surface, pour une particule de masse m£.p.£		N = :rho: v£.j.£ /m£.p.£		notes 14/01

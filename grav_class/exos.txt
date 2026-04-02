@@ -1,0 +1,35 @@
+:img:grav_class/capt/26/1356.png		:img:grav_class/capt/26/1357.png		poly exos
+:img:grav_class/capt/26/1358.png		..		poly exos
+:img:grav_class/capt/26/1359.png		:img:grav_class/capt/26/1361.png		poly exos
+:img:grav_class/capt/26/1362.png		:img:grav_class/capt/26/1363.png		poly exos
+:img:grav_class/capt/26/1364.png		:img:grav_class/capt/26/1365.png		poly exos
+
+:img:grav_class/capt/26/1368.png		..		poly exos
+:img:grav_class/capt/26/1369.png		:img:grav_class/capt/26/1370.png		poly exos
+:img:grav_class/capt/26/1371.png		..		poly exos
+:img:grav_class/capt/26/1372.png		:img:grav_class/capt/26/1373.png		poly exos
+:img:grav_class/capt/26/1374.png		..		poly exos
+:img:grav_class/capt/26/1375.png		..		poly exos
+
+:img:grav_class/capt/26/1376.png		..		poly exos
+:img:grav_class/capt/26/1377.png		:img:grav_class/capt/26/1378.png		poly exos
+:img:grav_class/capt/26/1379.png		:img:grav_class/capt/26/1380.png		poly exos
+
+:img:grav_class/capt/26/1381.png		..		poly exos
+:img:grav_class/capt/26/1382.png		..		poly exos
+:img:grav_class/capt/26/1383.png		..		poly exos
+:img:grav_class/capt/26/1384.png		:img:grav_class/capt/26/1385.png		poly exos
+:img:grav_class/capt/26/1386.png		:img:grav_class/capt/26/1387.png		poly exos
+:img:grav_class/capt/26/1388.png		:img:grav_class/capt/26/1389.png		poly exos
+:img:grav_class/capt/26/1390.png		..		poly exos
+
+:img:grav_class/capt/26/1391.png		..		poly exos
+:img:grav_class/capt/26/1392.png		..		poly exos
+:img:grav_class/capt/26/1393.png		:img:grav_class/capt/26/1394.png		poly exos
+:img:grav_class/capt/26/1395.png		..		poly exos
+:img:grav_class/capt/26/1396.png		..		poly exos
+:img:grav_class/capt/26/1397.png		:img:grav_class/capt/26/1398.png		poly exos
+:img:grav_class/capt/26/1399.png		:img:grav_class/capt/26/1400.png		poly exos
+:img:grav_class/capt/26/1401.png		..		poly exos
+
+--endofdoc--		--endofdoc--		--endofdoc--

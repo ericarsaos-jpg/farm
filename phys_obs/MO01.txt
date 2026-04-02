@@ -1,0 +1,104 @@
+#
+#	‾ ⁰ ¹ ² ³ ⁴ ⁵ ⁶ ⁷ ⁸ ⁹ α β γ δ ε ζ η θ ι κ λ μ ν ξ ο π ρ ς σ τ φ χ ψ ω Γ Δ Θ Λ Ξ Π Σ Φ Ψ Ω ≃ ∈ ≡ ∃ ⎕
+#	𝔸 𝔹 ℂ 𝔻 𝔼 𝔽 𝔾 ℍ 𝕀 𝕁 𝕂 𝕃 𝕄 ℕ 𝕆 ℙ ℚ ℝ 𝕊 𝕋 𝕌 𝕍 𝕎 𝕏 𝕐 ℤ 𝕒 𝕓 𝕔 𝕕 𝕖 𝕗 𝕘 𝕙 𝕚 𝕛 𝕜 𝕝 𝕞 𝕟 𝕠 𝕡 𝕢 𝕣 𝕤 𝕥 𝕦 𝕧 𝕨 𝕩 𝕪 ⅀ ∏
+#	⊗ ⊙ ⊕ ∞ ⟨ ⟩ ⟪ ⟫ ⟦ ⟧ ❰ ❱ ❮ ❯ ⌈ ⌉ ⌊ ⌋ ⦇ ⦈ - – — ‐ ‚ „ “ ” ‘ ’
+#	†
+#	∇ ∂ ∂∂ ∫ ∙ 𝕩 𝕪
+#	∂𝕪/∂𝕩 ∂𝕩/∂𝕪 𝕩∙ 𝕪∙
+#
+#
+#
+h = _.626 10!-!!3!!4! Js		6		fondamentaux
+h = 6._26 10!-!!3!!4! Js		6		fondamentaux
+h = 6.6_6 10!-!!3!!4! Js		2		fondamentaux
+h = 6.62_ 10!-!!3!!4! Js		6		fondamentaux
+h = 6.__6 10!-!!3!!4! Js		62		fondamentaux
+h = 6.6__ 10!-!!3!!4! Js		26		fondamentaux
+h = _._26 10!-!!3!!4! Js		6.6		fondamentaux
+h = 6.626 10!-!_!4! Js		!3!		fondamentaux
+h = 6.626 10!-!!3!_ Js		!4!		fondamentaux
+h = 6.626 10_ Js		!-!!3!!4!		fondamentaux
+h = _.__6 10!-!!3!!4! Js		6.62		fondamentaux
+h = 6.___ 10!-!!3!!4! Js		626		fondamentaux
+h = _.___ 10!-!!3!!4! Js		6.626		fondamentaux
+
+les instruments ont 4 fonctions en observation		collecter les photons¨¨détecter les photons¨¨résolution spatiale : séparation des sources, imagerie¨¨résolution spectrale : identification des phénomènes physique		note8sept p1
+compromis entre sensibilités		et résolution angulaire¨¨et champs¨¨etc.		note8sept p2
+MARC O CHAPITRE 1		les messagers astrophysiques : spectre électromagnétique, processus physiques et sources associées		intro
+MARC O CHAPITRE 2		repérage des objets sur le ciel, astronomie de position, référentiels d'espace et de temps et instruments de mesure		intro
+MARC O CHAPITRE 3		photométrie : grandeurs, magnitude, méthodes de mesure, estimation de la qualité des observations, rapport signal/bruit, performances d'un instrument, bilan photométrique		intro
+MARC O CHAPITRE 4		diagnostic spectroscopique et instrumentation associée, spectrographie basse, moyenne et haite résolution, spectrographie multi-objets, spectrographie intégrale de champ, spectro-imagerie		intro
+MARC O CHAPITRE 5		collecte et détection des signaux astrophysiques (Vis et IR)		intro
+RAPH G CHAPITRE 1		formation d'image à travers un intrument optique : diffraction lumineuse, fonction de transfert optique, aberrations de la surface d'onde (turbulence atmosphérique, aberrations optiques)		intro
+RAPH G CHAPITRE 2		principe de fonctionnement des différents systèmes d'optique adaptative (SCAO, GLAO, LTAO, MCAO, MOAO)		intro
+RAPH G CHAPITRE 3		imagerie haute dynamique : coronographie, imagerie différentielle, minimisation du résidu stellaire coronographique		intro
+GUY PE CHAPITRE 1		interférométrie optique : principes, effects de la turbulence atmosphérique, interférométrie monomode, réduction et étalonnage des données, utilisation des visibilités et phases, principes de la reconstruction d'images, exemples de résultats		intro
+la spectroscopie est la		base de l'astrophysique		cours1 p8
+résolution angulaire		capacité à voir des détails sur une image pour mieux décrire un obet ou mieux discriminer des cours dans un champ encombré		cours1 p9
+pour un téléscope, le flux est		F $;:alpha:;$ D!2!¨¨:theta:£.diffraction.£ : ~ :lambda:/D		cours1 p10
+
+f = 30 MHz		:lambda: = 10 m¨¨~:nu: = 10‾!3! cm‾¹¨¨E = 1.24 10‾!7! eV	::	Radio		..intro
+f = 300 MHz		:lambda: = 1 m¨¨~:nu: = 10‾!2! cm‾¹¨¨E = 1.24 10‾!6! eV	::	Radio-Micro		..intro
+f = 1.420 Ghz		:lambda: = 0.211 m¨¨~:nu: = 4.74‾!2! cm‾¹¨¨E = 5.87 10‾!6! eV	::	Radio-Micro		..intro
+f = 3 GHz		:lambda: = 10‾!1! m¨¨~:nu: = 10‾!1! cm‾¹¨¨E = 1.24 10‾!5! eV	::	Micro		..intro
+f = 30 GHz		:lambda: = 10‾!2! m¨¨~:nu: = 1 cm‾¹¨¨E = 1.24 10‾!4! eV	::	Micro (~CMB)		..intro
+f = 300 GHz		:lambda: = 10‾!3! m¨¨~:nu: = 10 cm‾¹¨¨E = 1.24 10‾!3! eV	::	Micro-Infra (~CMB)		..intro
+f = 3 THz		:lambda: = 10‾!4! m¨¨~:nu: = 100 cm‾¹¨¨E = 1.24 10‾!2! eV	::	Infra		..intro
+f = 30 THz		:lambda: = 10‾!5! m¨¨~:nu: = 10!3! cm‾¹¨¨E = 1.24 10‾!1! eV	::	Infra		..intro
+f = 300 THz		:lambda: = 10‾!6! m¨¨~:nu: = 10!4! cm‾¹¨¨E = 1.24 eV	::	Infra-Visible		..intro
+f = 3 PHz		:lambda: = 10‾!7! m¨¨~:nu: = 10!5! cm‾¹¨¨E = 12.4 eV	::	Visible-UV		..intro
+f = 30 PHz		:lambda: = 10‾!8! m¨¨~:nu: = 10!6! cm‾¹¨¨E = 1.24 10!2! eV	::	UV		..intro
+f = 300 PHz		:lambda: = 10‾!9! m¨¨~:nu: = 10!7! cm‾¹¨¨E = 1.24 10!3! eV	::	UV-X		..intro
+f = 3 EHz		:lambda: = 10‾!1!!0! m¨¨~:nu: = 10!8! cm‾¹¨¨E = 1.24 10!4! eV	::	X		..intro
+f = 30 EHz		:lambda: = 10‾!1!!1! m¨¨~:nu: = 10!9! cm‾¹¨¨E = 1.24 10!5! eV	::	X-Gamma		..intro
+f = 300 EHz		:lambda: = 10‾!1!!2! m¨¨~:nu: = 10!1!!0! cm‾¹¨¨E = 1.24 10!6! eV	::	Gamma		..intro
+
+[h:nu:c] =		::M:: ::L::!3! ::T::!-!!3!		fondamentaux
+l'astrophysique est principalement une science théorique et		observationnelle : pas ou peu de "laboratoires" disponibles		cours1 p13
+les messagers astro		photons, domaine EM¨¨neutrinos¨¨ondes gravitationnelles¨¨rayons cosmiques		cours1 p13
+gamme radio en astro		:nu: < 30 GHz¨¨:lambda: > 1 cm		cours1 p14
+gamme millimétrique en astro		30 GHz < :nu: < 300 GHz¨¨1 cm > :lambda: > 1 mm		cours1 p14
+gamme sub-millimétrique en astro		300 GHz < :nu: < 1 THz¨¨1 mm > :lambda: > 300 µm		cours1 p14
+gamme infrarouge en astro		1 THz < :nu: < 300 THz¨¨300 µm > :lambda: > 1 µm		cours1 p14
+gamme visible en astro		300 THz < :nu: < 1 PHz¨¨1 µm > :lambda: > 300 nm		cours1 p14
+gamme UV en astro		1 PHz < :nu: < 60 PHz¨¨300 nm > :lambda: > 5 nm		cours1 p14
+gamme X en astro		60 PHz < :nu: < 30 EHz¨¨5 nm > :lambda: > 10 pm		cours1 p14
+gamme gamma en astro		30 EHz < :nu:¨¨10 pm > :lambda:		cours1 p14
+constante de planck		h = 6.63 10!-!!3!!4! m!2! kg s!-!!1!		cours1 p17
+photon, énergie en Joules, relation		h:nu: = 20 10!-!!2!!0! / :lambda:£.µm.£		cours1 p17
+photon, énergie en Joules, :lambda: = 1 µm		h:nu: = 20 10!-!!2!!0! J		cours1 p17
+photon, énergie en Joules, :lambda: = 10 µm		h:nu: = 2 10!-!!2!!0! J		cours1 p17
+photon, énergie en Joules, :lambda: = 0.1 µm		h:nu: = 200 10!-!!2!!0! J		cours1 p17
+photon, énergie en eV		h:nu: = 1.24 / :lambda:£.µm.£		cours1 p17
+photon, énergie en eV, :lambda: = 1 µm		h:nu: = 1.24 eV		cours1 p17
+photon, énergie en eV, :lambda: = 10 µm		h:nu: = 0.124 eV		cours1 p17
+photon, énergie en eV, :lambda: = 0.1 µm		h:nu: = 12.4 eV		cours1 p17
+:lambda:£.max.£ (T = 3000 K)		1 µm		cours1 p17
+:lambda:£.max.£ (T = 6000 K)		0.5 µm		cours1 p17
+:lambda:£.max.£ (T = 1500 K)		2 µm		cours1 p17
+:lambda:£.max.£ (T = 3 K)		1000 µm		cours1 p17
+:lambda:£.max.£ (T = 3 000 000 K)		1 nm		cours1 p17
+
+impact de l'atmosphère sur le ratonnement E		absorption (partielle ou totale)¨¨diffusion¨¨réfraction différentielle (+ turbulence)		cours1 p18
+l'atmosphère est globalement		opaque au rayonnement EM		cours1 p17
+exemples d'absorption discrète atmosphérique		H2O, CO2, OH dans l'IR¨¨O2 dans le visible à 687 nm¨¨N2, O2, O3 dans l'UV		cours1 p19
+il existe ... fenêtres IR		6 : J, H, K, L, M, N		cours1 p20
+ondes radio sont elles observables depuis la Terre ?		oui, entre 30 mm et 10 m		cours1 p20
+
+la réfraction cause de la scintillation		précision photométrique		cours1 p22
+la réfraction cause de la perte de résolution angulaire		seeing : 1'' à 3''¨¨:lambda:/D = 5 10!-!!8! rad = 0.01'' pour :lambda: = 500 nm et D = 10 m		cours1 p22
+dans un plasma faiblement ionisé, n(:nu:) =		sqrt[1 - :nu:²£.p.£/:nu:²)]¨¨or n£.e.£ fluctue, donc fluctuation de l'indice¨¨si :nu: < :nu:£.p.£ alors n est imaginaire, réflexion totale		cours1 p23
+radio, processus physiques		rayonnement de charges accélérées¨¨non thermique, synchrotron¨¨thermique, free-free¨¨¨¨transition entre niveaux de faible écart énergétique		cours1 p26
+radio sources physiques		nuages d'hydrogène ionisé (free-free)¨¨pulsars (synchrotron)¨¨radio-galaxies (synchrotron)¨¨eruption solaire¨¨magnétosphères de planètes		cours1 p26
+détection radio		cohérente, amplitude et phase de E, mais pas l'énergie des photons		cours1 p28
+
+sources mili est sub mili		nuages froids, émission MASER¨¨CN cosmo¨¨...		cours1 p30
+technique hétérodyne		battement avec une source de référence en fréquence		cours1 p28
+détection infrarouge		incohérente : mesure de l'énergie ou effets quantiques des photons dans des semi-conducteurs		cours1 p36
+JWST		gamme ! 0.6 à 28 µm¨¨5 instruments		cours1 p36
+interférométrie dans le visible		très difficile, turbulence plus stabilité cophasage		cours1 p40
+effet compton inverse		photons de basse énergie diffusés par des électrons relativistes		cours1 p42
+domaine UV-X, atmosphère		complètement opaque, observation depuis l'espace		cours1 p44
+UV-X, détection principes		compteurs proportionnels : ionisation d'un gaz et mesure de I¨¨spectroscopie par réseau en incidence rasante¨¨bolomètres		cours1 p44
+
+quand Marie reçoit un enfant, elle s'assure		qu'il n'y a pas de petit caillou dans la chaussure		Marie-10/12

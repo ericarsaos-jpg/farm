@@ -1,0 +1,66 @@
+
+#	!-! ⁰ !1! !2! ³ ⁴ ⁵ ⁶ ⁷ ⁸ ⁹ α β γ δ ε ζ η θ ι κ λ μ ν ξ ο π ρ ς σ τ φ χ ψ ω Γ Δ Θ Λ Ξ Π Σ Φ Ψ Ω ≃ ∈ ≡ ∃ ⎕
+#	𝔸 𝔹 ℂ 𝔻 𝔼 𝔽 𝔾 ℍ 𝕀 𝕁 𝕂 𝕃 𝕄 ℕ 𝕆 ℙ ℚ ℝ 𝕊 𝕋 𝕌 𝕍 𝕎 𝕏 𝕐 ℤ 𝕒 𝕓 𝕔 𝕕 𝕖 𝕗 𝕘 𝕙 𝕚 𝕛 𝕜 𝕝 𝕞 𝕟 𝕠 𝕡 𝕢 𝕣 𝕤 𝕥 𝕦 𝕧 𝕨 𝕩 𝕪 ⅀ ∏
+#	⊗ ⊙ ⊕ ∞ ⟨ ⟩ ⟪ ⟫ ⟦ ⟧ ❰ ❱ ❮ ❯ ⌈ ⌉ ⌊ ⌋ ⦇ ⦈ - – — ‐ ‚ „ “ ” ‘ ’
+#	†
+#	∇ ∂ ∂∂ ∫ ∙ 𝕩 𝕪
+#	∂𝕪/∂𝕩 ∂𝕩/∂𝕪 𝕩∙ 𝕪∙
+#	Α α Β β Γ γ Δ δ Ε ε Ζ ζ Η η Θ θ Ι ι Κ κ Λ λ Μ μ Ν ν Ξ ξ Ο ο Π π Ρ ρ Σ σ ς Τ τ Υ υ Φ φ Χ χ Ψ ψ Ω ω
+#
+#
+
+f = 30 MHz		:lambda: = 10 m¨¨~:nu: = 10!-!!3! cm!-!!1!¨¨E = 1.24 10!-!!7! eV	::	Radio		..intro
+f = 300 MHz		:lambda: = 1 m¨¨~:nu: = 10!-!!2! cm!-!!1!¨¨E = 1.24 10!-!!6! eV	::	Radio-Micro		..intro
+f = 1.420 Ghz		:lambda: = 0.211 m¨¨~:nu: = 4.74 10!-!!2! cm!-!!1!¨¨E = 5.87 10!-!!6! eV	::	Radio-Micro		..intro
+f = 3 GHz		:lambda: = 10!-!!1! m¨¨~:nu: = 10!-!!1! cm!-!!1!¨¨E = 1.24 10!-!!5! eV	::	Micro		..intro
+
+[:I:_nu] =		::M:: ::T::!-!!2! ::OME::!-!!1!¨¨W m!-!!2! sr!-!!1! Hz!-!!1!		cours1
+[h:nu:c] =		::M:: ::L::!3! ::T::!-!!3!		fondamentaux
+[:B:_nu(T)] =		::M:: ::T::!-!!2! ::OME::!-!!1!		fondamentaux
+[:I:£.:lambda:.£] =		::M:: ::L::!-!!1! ::T::!-!!3! ::OME::!-!!1!¨¨W m!-!!2! µm!-!!1! sr!-!!1!		fondamentaux
+[:I:£.~:nu:.£] =		::M:: ::L:: ::T::!-!!3! ::OME::!-!!1!¨¨W m!-!!2! sr!-!!1!/cm!-!!1!		fondamentaux
+densité d'énergie, [u] =		::M:: ::L::!-!!1! ::T::!-!!2!		fondamentaux
+coefficient d'absorption [:alpha:_nu] =		::L::!-!!1!		fondamentaux
+émissivité [j_nu] =		::M:: ::L::!-!!1! ::T::!-!!2! ::OME::!-!!1!¨¨W m!-!!3! sr!-!!1! Hz!-!!1!		fondamentaux
+
+[G Masse /Rayon] =		::L::!2! ::T::!-!!2!		fondamentaux
+[G Masse /Rayon!2!] =		::L:: ::T::!-!!2!		fondamentaux
+compacité [:Ksi:] =		(1)		fondamentaux
+[Masse c!2!] =		::M:: ::L::!2! ::T::!-!!2!		fondamentaux
+[Période!2! /Rayon!3!] =		::L::!-!!3! ::T::!2!		fondamentaux
+[Rayon!3! /Période!2!] =		.		fondamentaux
+[sqrt(G Masse /Rayon)] =		::L:: ::T::!-!!1!		fondamentaux
+[G Masse /c!2!]		::L::		fondamentaux
+[G Masse!2! c /:sigma:£.T.£] =		::M:: ::L::!2! ::T::!-!!3!		fondamentaux
+[Luminosité] =		::M:: ::L::!2! ::T::!-!!3!		fondamentaux
+[Rayon!2! :sigma: T!4!] =		::M:: ::L::!2! ::T::!-!!3!		fondamentaux
+[Masse c!2! /Luminosité] =		::T::		fondamentaux
+[G Masse!2! /Rayon /Luminosité] =		::T::		fondamentaux
+[G Masse!2! /Rayon!4!] =		::M:: ::L::!-!!1! ::T::!-!!2!		fondamentaux
+[Rayon!3! /G /Masse] =		::T::!2!		fondamentaux
+[Luminosité /Rayon!2!] =		::M:: ::T::!-!!3!		fondamentaux
+[Pulsation!2! /G] =		::M:: ::L::!-!!3!		fondamentaux
+[:Phi:(r)] =		::L::!2! ::T::!-!!2!		fondamentaux
+[T ds/dt] =		::L::!2! ::T::!-!!3!		fondamentaux
+[Opacité] =		::M::!-!!1! ::L::!2!		fondamentaux
+def opacité		:rho: :kappa:_nu = n :sigma:_nu¨¨avec n :sigma:_nu = :alpha:_nu (coefficient d'absorption)¨¨et :alpha:_nu = 1 /l_nu (libre parcours moyen)		poly OC annexes
+[Rayon Pulsation!2!] =		::L:: ::T::!-!!2!		fondamentaux
+[G!1!/!2! Masse!1!/!2! Rayon!-!!3!/!2!] =		::T::!-!!1!		fondamentaux
+
+[G!1!/!2! h!1!/!2! c!-!!3!/!2!] =		::L::		cf. Planck length
+[G!-!!1!/!2! h!1!/!2! c!1!/!2!] =		::M::		cf. Planck mass
+[G!1!/!2! h!1!/!2! c!-!!5!/!2!] =		::T::		cf. Planck time
+[G!-!!1!/!2! h!1!/!2! c!5!/!2!] =		::M:: ::L::!2! ::T::!-!!2!¨¨~ M£.P.£ c!2!		cf. Planck energy
+[G!-!!1!/!2! h!1!/!2! c!5!/!2! k!-!!1!] =		::K::		cf. Plck temp
+
+einstein's tensor [G£.µ:nu:.£] =		::L::!-!!2!		fondamentaux
+stress-energy tensor [T£.µ:nu:.£] =		::M:: ::L::!-!!1! ::T::!-!!2!		fondamentaux
+metric tensor [g£.µ:nu:.£] =		(1)		fondamentaux
+cosmological constant [:Lambda:] =		::L::!-!!2!		fondamentaux
+
+[G :rho:] =		.		fondamentaux
+[:del:!2!:Phi:] =		::T::!-!!2!		fondamentaux
+
+
+
+

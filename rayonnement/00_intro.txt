@@ -1,0 +1,36 @@
+#
+#	!-! ⁰ !1! ² ³ ⁴ ⁵ ⁶ ⁷ ⁸ ⁹ α β γ δ ε ζ η θ ι κ λ μ ν ξ ο π ρ ς σ τ φ χ ψ ω Γ Δ Θ Λ Ξ Π Σ Φ Ψ Ω ≃ ∈ ≡ ∃ ⎕
+#	𝔸 𝔹 ℂ 𝔻 𝔼 𝔽 𝔾 ℍ 𝕀 𝕁 𝕂 𝕃 𝕄 ℕ 𝕆 ℙ ℚ ℝ 𝕊 𝕋 𝕌 𝕍 𝕎 𝕏 𝕐 ℤ 𝕒 𝕓 𝕔 𝕕 𝕖 𝕗 𝕘 𝕙 𝕚 𝕛 𝕜 𝕝 𝕞 𝕟 𝕠 𝕡 𝕢 𝕣 𝕤 𝕥 𝕦 𝕧 𝕨 𝕩 𝕪 ⅀ ∏
+#	⊗ ⊙ ⊕ ∞ ⟨ ⟩ ⟪ ⟫ ⟦ ⟧ ❰ ❱ ❮ ❯ ⌈ ⌉ ⌊ ⌋ ⦇ ⦈ - – — ‐ ‚ „ “ ” ‘ ’
+#	†
+#	∇ ∂ ∂∂ ∫ ∙ 𝕩 𝕪
+#	∂𝕪/∂𝕩 ∂𝕩/∂𝕪 𝕩∙ 𝕪∙
+#
+#
+#
+E =		h.:nu: = h.c/:lambda: = h.c.~:nu: = k.T		..intro
+T[K] =		0.014/:lambda:[m]¨¨= h.c/k/:lambda:		..intro
+nombre d'onde ~:nu: [cm!-!!1!] =		:nu:/c[cm/s] = 1/:lambda:[cm]		..intro
+l'effet d'avant plan		renseigne sur la distribution de matiere entre le CMB et l'observateur		..intro
+Jy		Jansky¨¨1 Jy = 10!-!!2!!6! W m!-!!2! Hz!-!!1!		fondamentaux
+f = 30 MHz		:lambda: = 10 m¨¨~:nu: = 10!-!!3! cm!-!!1!¨¨E = 1.24 10!-!!7! eV	::	Radio		..intro
+f = 300 MHz		:lambda: = 1 m¨¨~:nu: = 10!-!!2! cm!-!!1!¨¨E = 1.24 10!-!!6! eV	::	Radio-Micro		..intro
+f = 1.420 Ghz		:lambda: = 0.211 m¨¨~:nu: = 4.74!-!!2! cm!-!!1!¨¨E = 5.87 10!-!!6! eV	::	Radio-Micro		..intro
+f = 3 GHz		:lambda: = 10!-!!1! m¨¨~:nu: = 10!-!!1! cm!-!!1!¨¨E = 1.24 10!-!!5! eV	::	Micro		..intro
+f = 30 GHz		:lambda: = 10!-!!2! m¨¨~:nu: = 1 cm!-!!1!¨¨E = 1.24 10!-!!4! eV	::	Micro (~CMB)		..intro
+f = 300 GHz		:lambda: = 10!-!!3! m¨¨~:nu: = 10 cm!-!!1!¨¨E = 1.24 10!-!!3! eV	::	Micro-Infra (~CMB)		..intro
+f = 3 THz		:lambda: = 10!-!!4! m¨¨~:nu: = 100 cm!-!!1!¨¨E = 1.24 10!-!!2! eV	::	Infra		..intro
+f = 30 THz		:lambda: = 10!-!!5! m¨¨~:nu: = 10!3! cm!-!!1!¨¨E = 1.24 10!-!!1! eV	::	Infra		..intro
+f = 300 THz		:lambda: = 10!-!!6! m¨¨~:nu: = 10!4! cm!-!!1!¨¨E = 1.24 eV	::	Infra-Visible		..intro
+f = 3 PHz		:lambda: = 10!-!!7! m¨¨~:nu: = 10!5! cm!-!!1!¨¨E = 1.24 10 eV	::	Visible-UV		..intro
+f = 30 PHz		:lambda: = 10!-!!8! m¨¨~:nu: = 10!6! cm!-!!1!¨¨E = 1.24 10!2! eV	::	UV		..intro
+f = 300 PHz		:lambda: = 10!-!!9! m¨¨~:nu: = 10!7! cm!-!!1!¨¨E = 1.24 10!3! eV	::	UV-X		..intro
+f = 3 EHz		:lambda: = 10!-!!1!!0! m¨¨~:nu: = 10!8! cm!-!!1!¨¨E = 1.24 10!4! eV	::	X		..intro
+f = 30 EHz		:lambda: = 10!-!!1!!1! m¨¨~:nu: = 10!9! cm!-!!1!¨¨E = 1.24 10!5! eV	::	X-Gamma		..intro
+f = 300 EHz		:lambda: = 10!-!!1!!2! m¨¨~:nu: = 10!1!!0! cm!-!!1!¨¨E = 1.24 10!6! eV	::	Gamma		..intro
+la temperature de corps noir du fond diffus cosmologique		2.7 K		..introesde
+la transition hyperfine de l'hydrogène		à :lambda: = 21 cm permet, entre autre, de mesurer la vitesse de rotation des galaxies		..intro
+scattering : r << :lambda: ; r ~ :lambda: ; r >> :lambda:		rayleigh (atm Terre) ; mie (atm Mars) ; optic (arc en ciel)		..intro
+dépendance de la section efficace en longuer d'onde ?		:lambda:/4		..intro
+on peut mesurer le champ magnetique du Soleil avec		l'effet Zeeman		..intro
+domaine de l'astro en plein essor		variabilite temporelle		..intro

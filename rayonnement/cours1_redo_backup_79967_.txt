@@ -1,0 +1,38 @@
+:img:rayonnement/capt/26/1260.png		:img:rayonnement/capt/26/1259.png		c1
+
+:img:rayonnement/capt/26/1261.png		:img:rayonnement/capt/26/1262.png		c1
+:img:rayonnement/capt/26/1263.png		:img:rayonnement/capt/26/1262.png		c1
+:img:rayonnement/capt/26/1264.png		:img:rayonnement/capt/26/1265.png		c1
+:img:rayonnement/capt/26/1266.png		:img:rayonnement/capt/26/1267.png		c1
+:img:rayonnement/capt/26/1268.png		:img:rayonnement/capt/26/1269.png		c1
+
+:img:rayonnement/capt/26/1270.png		:img:rayonnement/capt/26/1271.png		c1
+:img:rayonnement/capt/26/1272.png		:img:rayonnement/capt/26/1273.png		c1
+:img:rayonnement/capt/26/1274.png		:img:rayonnement/capt/26/1275.png		c1
+:img:rayonnement/capt/26/1276.png		:img:rayonnement/capt/26/1277.png		c1
+:img:rayonnement/capt/26/1278.png		:img:rayonnement/capt/26/1279.png		c1
+
+:img:rayonnement/capt/26/1280.png		:img:rayonnement/capt/26/1281.png		c1
+:img:rayonnement/capt/26/1282.png		:img:rayonnement/capt/26/1283.png		c1
+:img:rayonnement/capt/26/1284.png		:img:rayonnement/capt/26/1285.png		c1
+:img:rayonnement/capt/26/1286.png		:img:rayonnement/capt/26/1287.png		c1
+:img:rayonnement/capt/26/1288.png		:img:rayonnement/capt/26/1289.png		c1
+
+:img:rayonnement/capt/26/1290.png		:img:rayonnement/capt/26/1291.png		c1
+:img:rayonnement/capt/26/1292.png		:img:rayonnement/capt/26/1293.png		c1
+:img:rayonnement/capt/26/1294.png		:img:rayonnement/capt/26/1295.png		c1
+:img:rayonnement/capt/26/1296.png		:img:rayonnement/capt/26/1297.png		c1
+:img:rayonnement/capt/26/1298.png		:img:rayonnement/capt/26/1299.png		c1
+
+:img:rayonnement/capt/26/1300.png		:img:rayonnement/capt/26/1301.png		c1
+:img:rayonnement/capt/26/1302.png		:img:rayonnement/capt/26/1303.png		c1
+:img:rayonnement/capt/26/1304.png		:img:rayonnement/capt/26/1305.png		c1
+:img:rayonnement/capt/26/1306.png		:img:rayonnement/capt/26/1307.png		c1
+:img:rayonnement/capt/26/1308.png		:img:rayonnement/capt/26/1309.png		c1
+
+:img:rayonnement/capt/26/1310.png		:img:rayonnement/capt/26/1311.png		c1
+:img:rayonnement/capt/26/1312.png		:img:rayonnement/capt/26/1313.png		c1
+:img:rayonnement/capt/26/1314.png		:img:rayonnement/capt/26/1315.png		c1
+:img:rayonnement/capt/26/1316.png		:img:rayonnement/capt/26/1317.png		c1
+:img:rayonnement/capt/26/1318.png		:img:rayonnement/capt/26/1319.png		c1
+--endofdoc--		--endofdoc--		--endofdoc--

@@ -1,0 +1,45 @@
+
+#	‾ ⁰ ¹ ² ³ ⁴ ⁵ ⁶ ⁷ ⁸ ⁹ α β γ δ ε ζ η θ ι κ λ μ ν ξ ο π ρ ς σ τ φ χ ψ ω Γ Δ Θ Λ Ξ Π Σ Φ Ψ Ω ≃ ∈ ≡ ∃ ⎕
+#	𝔸 𝔹 ℂ 𝔻 𝔼 𝔽 𝔾 ℍ 𝕀 𝕁 𝕂 𝕃 𝕄 ℕ 𝕆 ℙ ℚ ℝ 𝕊 𝕋 𝕌 𝕍 𝕎 𝕏 𝕐 ℤ 𝕒 𝕓 𝕔 𝕕 𝕖 𝕗 𝕘 𝕙 𝕚 𝕛 𝕜 𝕝 𝕞 𝕟 𝕠 𝕡 𝕢 𝕣 𝕤 𝕥 𝕦 𝕧 𝕨 𝕩 𝕪 ⅀ ∏
+#	⊗ ⊙ ⊕ ∞ ⟨ ⟩ ⟪ ⟫ ⟦ ⟧ ❰ ❱ ❮ ❯ ⌈ ⌉ ⌊ ⌋ ⦇ ⦈ - – — ‐ ‚ „ “ ” ‘ ’
+#	†
+#	∇ ∂ ∂∂ ∫ ∙ 𝕩 𝕪
+#	∂𝕪/∂𝕩 ∂𝕩/∂𝕪 𝕩∙ 𝕪∙
+#	Α α Β β Γ γ Δ δ Ε ε Ζ ζ Η η Θ θ Ι ι Κ κ Λ λ Μ μ Ν ν Ξ ξ Ο ο Π π Ρ ρ Σ σ ς Τ τ Υ υ Φ φ Χ χ Ψ ψ Ω ω
+#	invisible char >>>ㅤ<<<
+#
+first principle		dU = :delta:Q - :delta:W¨¨dU = TdS - pdV¨¨U : internal energy¨¨:delta:Q : heat supplied to the system¨¨:delta:W : work done by the system		first principle
+second principle		$i;fundamental thermodynamic identity;i$¨¨dS = :delta:Q/T¨¨dS >= 0, for isolated system¨¨:delta:Q : heat supplied to the system		second principle
+fonctions usuelles en log-log, comparaison		:img:classics/capt/25/0359.png		desmos
+fonctions usuelles en lin-log, comparaison		:img:classics/capt/25/0360.png		desmos
+fonctions usuelles en log-lin, comparaison		:img:classics/capt/25/0361.png		desmos
+:int:(-:infty:, +:infty:)[x²e$;-x²;$ dx] =		= :int:(-:infty:, +:infty:)[(xe$;-x²;$) x dx]¨¨= [-1/2 e$;-x²;$ x](-:infty:, +:infty:) - :int:(-:infty:, +:infty:)[-1/2 e$;-x²;$ dx]¨¨= sqrt(:pi:)/2		fondamentaux
+Maxwell equations in vacuum:¨¨1° ==> $c.:del: :dot: :E: = ..c$¨¨2° ==> $p.:del: :dot: :B: = ..p$¨¨3° ==> $y.:del: x :E: = ..y$¨¨4° ==> $r.:del: x :B: = ..r$¨¨use curl on 3° and inject on 4° then use¨¨ $g.:del: x (:del: x :E:) = ..g$¨¨on 1° to obtain $i;such a classic;i$		.¨¨$y.==>.y$ [0], [0], [-1/c :66::B:/:66:t], [1/c :66::E:/:66:t]¨¨the identity is curl of curl is grad of div minus div of grad¨¨$y.==>.y$ then :del:!2!:E: = 1/c!2! :66:!2!:E:/:66:t!2!¨¨$y.==>.y$ in the vacuum means that we assume :rho: and j to be null		Rad., GB Rybicki p55
+pour deux corps de masse M£.1.£ et M£.2.£, que vaut a ?		a!3! = G /4 /:pi:!2! T!2! (M£.1.£ + M£.2.£)		poly compact p164
+soient deux étoiles 1 et 2¨¨si L£.1.£ = L£.2.£, que vaut m£.2.£ - m£.1.£ ?		m£.2.£ - m£.1.£ = 5 log(D /10pc)		poly M1 p9
+soient deux étoiles 1 et 2¨¨si D£.1.£ = D£.2.£, que vaut m£.2.£ - m£.1.£ ?		m£.2.£ - m£.1.£ = -2.5 log(L£.2.£/L£.1.£)		poly M1 p9
+:del: :dot: (f ~F) =   ____   + ~F :dot: :del: f		:del: :dot: (f ~F) = f :del: :dot: ~F + ~F :dot: :del: f		vector_analysis MHD
+:del: :dot: (f ~F) = f :del: :dot: ~F +   ____   		:del: :dot: (f ~F) = f :del: :dot: ~F + ~F :dot: :del: f		vector_analysis MHD
+:invisible_space: ____    = f :del: :dot: ~F + ~F :dot: :del: f		:del: :dot: (f ~F) = f :del: :dot: ~F + ~F :dot: :del: f		vector_analysis MHD
+:del: :dot: (f ~F) =   ____   +   ____   		:del: :dot: (f ~F) = f :del: :dot: ~F + ~F :dot: :del: f		vector_analysis MHD
+:del: x (f ~F) =   ____   + :del: f x ~F		:del: x (f ~F) = f :del: x ~F + :del: f x ~F		vector_analysis MHD
+:del: x (f ~F) = f :del: x ~F +   ____  		:del: x (f ~F) = f :del: x ~F + :del: f x ~F		vector_analysis MHD
+:invisible_space: ____    = f :del: x ~F + :del: f x ~F		:del: x (f ~F) = f :del: x ~F + :del: f x ~F		vector_analysis MHD
+:del: x (f ~F) =   ____   +   ____  		:del: x (f ~F) = f :del: x ~F + :del: f x ~F		vector_analysis MHD
+:del:² ~F =    ____    - :del: x :del: x ~F		:del:² ~F = :del: (:del: :dot: ~F) - :del: x :del: x ~F		vector_analysis MHD
+:del:² ~F = :del: (:del: :dot: ~F) -    ____    		:del:² ~F = :del: (:del: :dot: ~F) - :del: x :del: x ~F		vector_analysis MHD
+:invisible_space:__  = :del: (:del: :dot: ~F) - :del: x :del: x ~F		:del:² ~F = :del: (:del: :dot: ~F) - :del: x :del: x ~F		vector_analysis MHD
+:del:² ~F =    ____    -    ____    		:del:² ~F = :del: (:del: :dot: ~F) - :del: x :del: x ~F		vector_analysis MHD
+write g(p), the Legendre transform of f(x)		g(p) = p x(p) - f(x(p))¨¨==> find f('x) = p(x)¨¨==> solve for x in terms of p¨¨==> plug into formulae for g(p)		yt legendre transfo
+
+the internal energy is a function of		U(S, V, N)		yt legendre transfo
+the Helmholtz free energy is a function of		F(T, V, N)		yt legendre transfo
+the Gibbs free energy is a function of		G(T, P, N)		yt legendre transfo
+the enthaly is a function of		H(S, P, N)		yt legendre transfo
+
+write the internal energy differential		dU = TdS - PdV + µdN		yt legendre transfo
+write the Helmholtz free energy differential		dF = - SdT - PdV + µdN		yt legendre transfo
+write the Gibbs free energy differential		dG = - SdT + VdP + µdN		yt legendre transfo
+write the enthaly differential		dH = TdS + VdP + µdN		yt legendre transfo
+
+--endofdoc--		--endofdoc--		--endofdoc--

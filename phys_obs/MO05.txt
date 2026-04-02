@@ -1,0 +1,61 @@
+#
+#	‾ ⁰ ¹ ² ³ ⁴ ⁵ ⁶ ⁷ ⁸ ⁹ α β γ δ ε ζ η θ ι κ λ μ ν ξ ο π ρ ς σ τ φ χ ψ ω Γ Δ Θ Λ Ξ Π Σ Φ Ψ Ω ≃ ∈ ≡ ∃ ⎕
+#	𝔸 𝔹 ℂ 𝔻 𝔼 𝔽 𝔾 ℍ 𝕀 𝕁 𝕂 𝕃 𝕄 ℕ 𝕆 ℙ ℚ ℝ 𝕊 𝕋 𝕌 𝕍 𝕎 𝕏 𝕐 ℤ 𝕒 𝕓 𝕔 𝕕 𝕖 𝕗 𝕘 𝕙 𝕚 𝕛 𝕜 𝕝 𝕞 𝕟 𝕠 𝕡 𝕢 𝕣 𝕤 𝕥 𝕦 𝕧 𝕨 𝕩 𝕪 ⅀ ∏
+#	⊗ ⊙ ⊕ ∞ ⟨ ⟩ ⟪ ⟫ ⟦ ⟧ ❰ ❱ ❮ ❯ ⌈ ⌉ ⌊ ⌋ ⦇ ⦈ - – — ‐ ‚ „ “ ” ‘ ’
+#	†
+#	∇ ∂ ∂∂ ∫ ∙ 𝕩 𝕪
+#	∂𝕪/∂𝕩 ∂𝕩/∂𝕪 𝕩∙ 𝕪∙
+#
+#
+#
+:pi: radians, en minutes d'arc		360*60 = 10 800 minutes d'arc		fondamentaux
+:pi: radians, en secondes d'arc		360*60*60 = 648 000 secondes d'arc		fondamentaux
+élément optique primaire définit		(lentille ou miroir)¨¨le pouvoir collecteur¨¨le pouvoir de résolution théorique		cours5 p6
+éléments optiques complémentaires sont		les miroirs secondaires, tertiaires...¨¨transportent les faisceaux, modifient les caractéritiques optiques, contrôlent les aberrations		cours5 p6
+au plan focal final on trouve		l'instrumentation pour l'analyse et la détection¨¨spectrgraphe¨¨caméra		cours5 p6
+foyer		point de convergence des rayons issus d'un objet ponctuel à l'infini, sur l'axe optique¨¨au foyer il y a l'instrumentation focale		cours5 p7
+plan focal		plan contenant le foyer sur lequel se forme l'image d'un objet étendu à l'infini¨¨surface focale si ce n'est pas un plan		cours5 p7
+focale équivalente		focale qu'aurait un miroir unique M1 donnant une image de même taille d'un objet étendu à travers le télescope complet		cours5 p7
+focale équivalente, schéma		:img:_capture/25/0051.png		cours5 p7
+au foyer, la taille linéaire de l'image d'un objet de dimension angulaire :theta: est		d = f :theta:¨¨f étant la focale¨¨:theta: en radians		cours5 p7
+échelle focale		d/:theta:¨¨en mmm ou µm par seconde d'arc		cours5 p7
+foyer primaire		:img:_capture/25/0052.png		cours5 p8
+foyer primaire avec correcteur		:img:_capture/25/0053.png		cours5 p8
+foyer newton		:img:_capture/25/0054.png		cours5 p8
+foyer cassegrain		:img:_capture/25/0055.png		cours5 p8
+foyer nasmyth		:img:_capture/25/0056.png		cours5 p8
+foyer coudé		:img:_capture/25/0057.png		cours5 p8
+plusieurs foyers sur un télescope		:img:_capture/25/0058.png		cours5 p8
+le nombre n'ouverture est le rapport		focale dur diamètre		cours5 p9
+le champ est		zone de l'image éclairée uniformément et sans aberrations majeures¨¨s'exprime en degrés (de 0.5° à 10°)		cours5 p9
+grossissement		rapport entre l'angle apparent d'un objet observé à l'oeil à travers un instrument et l'angle sous lequel on l'observe à l'oeil nu, sans instrument¨¨vétuste car plus d'observation à l'oeil		cours5 p9
+cahier des charges d'un télescope		surface collectrice maximale¨¨stigmatisme : l'image d'un point est un point au sens géomtrique¨¨grand champ¨¨couverture spectrale¨¨compacité		cours5 p10
+le stigmatisme sur l'axe n'est		jamais vérifié, à cause des aberrations¨¨sauf pour le paraboloïde, sur l'axe optique uniquement		cours4 p12
+autres aberrations		astigmatisme¨¨courbure de champ¨¨aberration chromatique¨¨doublet achromatique, compensation du chromatisme		cours5 p15
+la transmission ou la réflexion des optiques est régie par		deux effets principaux¨¨la transmission des matériaux et coeff de réflexion des dépôts métalliques¨¨la rugosité des optiques : provoque de la diffusion		cours5 p16
+qu'est-ce que la FEP ?		no sabe		cours5 p16
+pour le télescope Cassegrain		M1 parabolique, M2 hyperbolique¨¨M2 conjugue le foyer primaire avec le plan focal en apportant un grandissement		cours5 p19
+montage type Serrurier		:img:_capture/25/0059.png		cours5 p21
+pour garantir la rigidité d'un mirroir monolithique sous gravité		épaisseur = D/6		cours5 p22
+alternative au monolithique		miroir segmenté¨¨miroir ménisque + OA¨¨miroir allégé		cours5 p22
+miroir segmenté comme		JWST (6.4m), Keck 1 et 2 Hawaii (10m)...¨¨- diffraction par les espaces inter-segments		cours5 p23
+miroir ménisque		support par piston et contrôle en temps réel de la forme		cours5 p24
+miroir allégé très utilisé dans		le spatial		cours5 p26
+3 familles de détecteurs de photon		récepteurs sensibles à l'amplitude du champ : principalement domaine $u.radio.u$¨¨récepteur quadratique : sensible à l'intensité du champ : conversion d'un photon en un électron (photodiode, CCD) ; bolomètre (résistance varie avec la température)¨¨récepteurs secondaires : détection des particules issues d'un processus de génération secondaire (surtout hautes énergies)		cours5 p35
+caractéristiques des détecteurs		nombre de photosites¨¨taille des photosites ==> en $u.radio.u$ :theta: = (:lambda:²/S)!1!/!2!¨¨temps de réponse : temps minimum entre 2 pulses en comptage de photons¨¨sensibilité : plus petit flux mesurable¨¨réponse spectrale ou énergétique		cours5 p36
+détection incohérente		détecteurs quantiques¨¨détection de l'augmentation de T par lénergie apportée par le photon : bolomètre		cours5 p38
+quel est l'énergie maximale des électrons par effet photo-électrique		E = h:nu: - W¨¨où W est le travail d'extraction : ddp entre le vide et le niveai de Fermi du matériau		cours5 p39
+qu'est que le seuil photoélectrique ?		combien de variable associées ?		cours5 p39
+RQE		Responsive Quantum Efficiency : rendement quantique¨¨probabilité de création de porteur de charge		cours5 p40
+eta(:lambda:)		:img_capture/25/0060.png		cours5 p40
+sensibilté exprimée en		A/W¨¨ne permet pas de qualifier la qualité du signal fourni		cours5 p41
+matrice de bolomètre		:img:_capture/25/0061.png		cours5 p42
+un photo-multiplicateur		utilise l'effet photo-électrique en cascade		cours5 p44
+semi-conducteur intrinsèque		Si dns le visible¨¨InSb dans l'IR...		cours5 p45
+semi-conducteur extrinsèque		des impuretés créent des niveaux intermédiaires dans la bande interdite ==> gaps en énergie petits¨¨permet détecteurs pour l'IR		cours5 p45
+CCD décharge		:img:_capture/25/0062.png		cours5 p48
+principe du CCD		génération de paires électron/trous par effet photo-électrique¨¨accumulation des charges sous une électrode polarisée¨¨lecture par transfert des charges d'une électrode à l'autre jusqu'à un ampli/circuit de lecture en sortie		cours5 p49
+en drift scanning		la lecture est en continu¨¨on laisse dériver l'image sur la capteur à la même vitesse que l'avancement des charges lors du processus de transfert¨¨time delay integration		cours5 p51
+CCD forces		rendement quantique élevé entre 350 et 950 nm¨¨grande dynamique, > 10!5! électrons¨¨linéaire¨¨faible bruit de lecture < 5 électrons¨¨uniformité spatiale¨¨efficacité de transfert		cours5 p52
+CCD faiblesses		courant d'obscurité fonction de T¨¨pixels chauds¨¨pixels noirs ou morts¨¨pièges à électrons¨¨frange d'interférence en rayonnement monochromatique¨¨blomming si saturation des photo-sites		cours5 p52
+EM CCD		electron multiplying charge-coupled device		cours5 p50-53

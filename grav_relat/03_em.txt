@@ -1,0 +1,37 @@
+#
+#	!-! ⁰ !1! ² !3! ⁴ ⁵ !6! ⁷ ⁸ ⁹ :alpha: β γ δ :epsilon: ζ θ ι κ :Lambda: μ ν ξ π ρ ς σ τ φ ψ ω 𝔾 Δ Θ :Lambda: Ξ Π Σ Φ Ψ Ω ≃ ∈ ≡ ∃ ⎕
+#	𝔸 :B: ℂ 𝔻 :E: 𝔽 𝔾 ℍ 𝕀 :J: 𝕂 :L: :M: ℕ 𝕆 ℙ :Q: ℝ 𝕊 :T: :U: 𝕍 𝕎 𝕏 𝕐 ℤ 𝕒 𝕓 𝕔 𝕕 𝕖 𝕗 :g: 𝕙 𝕚 :j: 𝕜 𝕝 𝕞 𝕟 𝕠 𝕡 𝕢 𝕣 𝕤 𝕥 𝕦 :v: 𝕨 𝕩 𝕪 ⅀ ∏
+#	⊗ ⊙ ⊕ ∞ ⟨ ⟩ ⟪ ⟫ ⟦ ⟧ ❰ ❱ ❮ ❯ ⌈ ⌉ ⌊ ⌋ ⦇ ⦈ - – — ‐ ‚ „ “ ” ‘ ’
+#	†
+#	:del: ∂ ∂∂ ∫ ∙ 𝕩 𝕪
+#	∂𝕪/∂𝕩 ∂𝕩/∂𝕪 𝕩∙ 𝕪∙
+#
+#	
+#
+l'incompatibilité entre le principe de relativité classique et l'éléctromagnétisme		ont été une motivation majeure pour reformuler la physique avec les RR et RG		cours3 p1
+le formalisme tensoriel de l'électromag est		explicitement covariant		cours3 p1
+en RR il est postulé que la charge		est une grande scalaire invariante : sa valeur ne dépend pas du référentiel ; par contre la densité volumique de charge va dépendre du référentiel		cours3 p1
+la charge Q		ne doit pas dépendre du référentiel : atome neutre même si les mouvements entre noyau et éléctrons sont très différents		cours3 p1
+densité volumique de charge dépendante du référentiel choisi		:rho: = dQ/dV		cours3 p1
+densité volumique de charge indépendante du référentiel choisi		:rho:* = dQ/dV* = :rho:/:gamma:		cours3 p1
+le quadrivecteur courant est		:J: = :rho: :U: 	::	 donc J$;µ;$ = {:rho:*:gamma:c, :rho:*:gamma::v:} = {:rho:c, :j:}		cours3 p1
+conservation de la charge		:66:£.µ.£ J$;µ;$ = 0  	::	  :66::rho:/:66:t + :del:.(:rho::v:) = 0		cours3 p1
+eq de Maxwell homogènes, formalisme classique		:del:.:B: = 0 	::	 :del: x :E: + :66::B:/:66:t = 0		cours3 p1
+eq de Maxwell avec sources, formalisme classique		:del:.:E: = :rho:/:epsilon:£.0.£ 	::	 :del: x :B: - 1/c :66::E:/:66:t = µ£.0.£ :j:		cours3 p1
+F£.µ:nu:.£ =		1/c [[0 -E1 -E2 -E3] [E1 0 -cB3 cB2] [E2 cB3 0 -cB1] [E3 -cB2 cB1 0]]		cours3 p2
+equations de Maxwell avec source forme condensée		:66:£.µ.£ F$;µ:nu:;$ = µ£.0.£ J$;:nu:;$		cours3 p2
+le tenseur electromagnétique suit les lois de transformation usuelles en RR entre deux référentiels minlowskiens F$;µ':nu:';$ =		:Lambda:$;µ';$£.:rho:.£ :Lambda:$;:nu:';$£.:sigma:.£ F$;:rho::sigma:;$		cours3 p2
+les équations de Maxwell sans source sont équivalentes à		:66:£.:lambda:.£ F£.µ:nu:.£ + :66:£.µ.£ F£.:nu::lambda:.£ + :66:£.:nu:.£ F£.:lambda:µ.£ = 0		cours3 p2
+en espace temps courbe on généralise les transformations comme suit		on remplace les dérivées partielles :66:£.µ.£ par des dérivées covariantes :del:£.µ.£		cours3 p3
+d'alembertien :dal: =		:g:$;µ:nu:;$ :del:£.µ.£ :del:£.:nu:.£		cours3 p3
+force de Lorentz		F$;µ;$£.L.£ = q F$;µ:nu:;$ U£.:nu.£		cours3 p3
+dans référentiel comobile, force de Lorentz		F$;µ;$* = {0, q:E:*}		cours3 p4
+dans un système quelconque d'ET courbe, force de Lorentz		idée générale ~F=m~a	==>	q F$;µ:nu:;$ U£.:nu:.£ = m DU$;µ;$/D:tau:	::	où 'D' est la dérivée totale qui implique les symboles de Christoffel		cours3 p4
+si on suppose que R' est en translation rectiligne uniforme à la vitesse v = :beta:c le long de l'axe Ox par rapport à R, que deviennent les transfos de champs éléctrique		E$;x';$ = E$;x;$	E$;y';$ = :gamma: (E$;y;$ - :beta:cB$;z;$)	E$;z';$ = :gamma: (E$;z;$ + :beta:cB$;y;$)		cours3 p3
+si on suppose que R' est en translation rectiligne uniforme à la vitesse v = :beta:c le long de l'axe Ox par rapport à R, que deviennent les transfos de champs magnétique		B$;x';$ = B$;x;$	B$;y';$ = :gamma: (B$;y;$ + :beta:E$;z;$/c)	B$;z';$ = :gamma: (B$;z;$ - :beta:E$;y;$/c)		cours3 p3
+puissance rayonnée est un invariant relativiste, elle permet de décrire le rayonnement synchrotron		P = q²/(6:pi::eps:£.0.£c!3!) :gamma:!6! [~a² - (~:beta: x ~a)²]	::	une particule chargée dans un champ magnétique uniforme décrit un mouvement hélicoïdal ; du fait de son accélération la particule émet ce rayonnement dit synchrotron		cours3 p5
+rayonnement synchrotron cas de figures		accélérateurs de particules, étude de l'environnement des objets compacts		cours3 p5
+[:E:] =		$r.:M:.r$ $g.:L:.g$ $y.:T:.y$!-!² $u.:Q:.u$!-!!1!		standard knowledge
+[:B:] =		$r.:M:.r$ $y.:T:.y$!-!!1! $u.:Q:.u$!-!!1!		standard knowledge
+[F$;µ:nu:;$] =		$r.:M:.r$ $y.:T:.y$!-!!1! $u.:Q:.u$!-!!1!		standard knowledge
+--endofdoc--		--endofdoc--		--endofdoc--

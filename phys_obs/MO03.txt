@@ -1,0 +1,88 @@
+#
+#	‾ ⁰ ¹ ² ³ ⁴ ⁵ ⁶ ⁷ ⁸ ⁹ α β γ δ ε ζ η θ ι κ λ μ ν ξ ο π ρ ς σ τ φ χ ψ ω Γ Δ Θ Λ Ξ Π Σ Φ Ψ Ω ≃ ∈ ≡ ∃ ⎕
+#	𝔸 𝔹 ℂ 𝔻 𝔼 𝔽 𝔾 ℍ 𝕀 𝕁 𝕂 𝕃 𝕄 ℕ 𝕆 ℙ ℚ ℝ 𝕊 𝕋 𝕌 𝕍 𝕎 𝕏 𝕐 ℤ 𝕒 𝕓 𝕔 𝕕 𝕖 𝕗 𝕘 𝕙 𝕚 𝕛 𝕜 𝕝 𝕞 𝕟 𝕠 𝕡 𝕢 𝕣 𝕤 𝕥 𝕦 𝕧 𝕨 𝕩 𝕪 ⅀ ∏
+#	⊗ ⊙ ⊕ ∞ ⟨ ⟩ ⟪ ⟫ ⟦ ⟧ ❰ ❱ ❮ ❯ ⌈ ⌉ ⌊ ⌋ ⦇ ⦈ - – — ‐ ‚ „ “ ” ‘ ’
+#	†
+#	∇ ∂ ∂∂ ∫ ∙ 𝕩 𝕪
+#	∂𝕪/∂𝕩 ∂𝕩/∂𝕪 𝕩∙ 𝕪∙
+#
+#
+#
+photométrie :		s'intéresse à a puissance transportée par le rayonnement EM depuis la source jusqu'au récepteur¨¨tout le spectre EM est considéré		cours3 p5
+la tangente de l'angle d'ouverture est		le raport entre le diamètre de la pupille d'entrée et la focale équivalente		cours3 p7
+le nombre d'ouverture est		n = focale / diamètre¨¨plus n est grand moins la lumière est concentrée dans le plan focal¨¨plus n est petit plus les surfaces optiques s'écartent de la sphère		cours3 p7
+instrument ouvert à ... (expression)		f/n		cours3 p7
+instrument fermé		:img:_capture/25/0013.png		cours3 p7
+instrument ouvert		:img:_capture/25/0014.png		cours3 p7
+puissance par unité de surface du détecteur de dimension d		P = :phi:/d², où :phi: est la puissance collectée par le téléscope¨¨P $;:alpha:;$ D²/(f :theta:)² = 1/(n :theta)²		cours3 p7
+étendue optique élémentaire		dU = d:Omega: dA cos :theta:		cours3 p8
+en astronomie, l'angle solide sur le ciel est		en général très petit, donc :Omega: ~ :pi: :theta:²		cours3 p8
+il y a conservation de l'étendue optique macroscopique		pour n = 1 en entrée et en sortie (n indice du milieu)		cours3 p9
+conservation de l'étendue optique		pour les très grands téléscopes, les instruments au foyer sont très ouverts et/ou les pixels très grands		cours3 p10
+étendue optique		E = S :Omega:		cours3 p11
+étendue optique minimum		E£.min.£ = S :Omega:¨¨     = 2 :pi: R² :pi: (:theta:/2)²¨¨     = :pi:²/4 (1.22 :lambda:)²¨¨     = 0.92 :lambda:²¨¨car :theta: = 1.22 :lambda: / D¨¨£.limite fondamentale en radio-astronomie		cours3 p11
+étendue optique maximum		E£.max.£ = S :Omega:¨¨     = ...¨¨obtenue à partir d'un raisonnement du paximum de puissance transportée par une fibre optique		cours3 p11
+si :I:_nu est indépendant de :theta:		on dit que la source est lambertienne		cours3 p12
+Signal =		  :I:_nu S£.pixel.£ :Omega:£.détecteur.£¨¨= :I:_nu S£.télescope.£ :Omega:£.source.£¨¨= :I:_nu S£.source.£ :Omega:£.télescope.£		cours3 p14
+flux, F_nu =		:int::I:_nu cos(:theta:) d:Omega:¨¨c'est la puissance $g.spectrale.g$ traversant l'unité¨¨c'est la grandeur mesurée en photométrie		cours3 p15
+puisqu'en général on pointe le télescope droit sur l'objet, que dire du flux ?		F_nu = :int::I:_nu d:Omega:		cours2 p15
+en $u.radio astronomie.u$ et IR lointain, on utilise le Jansky		1 Jy = 10!-!!2!!6! W m!-!!2! Hz!-!!1!		cours3 p15
+la luminosité ... L_nu est		monochromatique¨¨la puissance émise à la fréquence :nu: par l'objet dans toues les directions¨¨£.grandeur intrinsèque à l'objet.£		cours3 p16
+:nu: F_nu =		:lambda: F£.:lambda:.£¨¨aussi F_nu d:nu: = F£.:lambda:.£ d:lambda:		cours3 p18
+:nu: F_nu est une grandeur		commode qui permet de comparer des puissances sur des spectres s'étalant sur plusieurs décades¨¨on trace en échelle semi-log : :nu: F_nu en fonction de log(:nu:)		cours3 p18
+conversion photon cm!-!!2! s!-!!1! keV!-!!1! ==> W m!-!!2! Hz!-!!1!		:img:_capture/25/0015.png		cours3 p20
+échelle des magnitudes m =		-2.5 log£.10.£(F/F£.0.£)¨¨F£.0.£ est un flux de référence, souvent Véga¨¨si non précisé c'est dans la bande V, centrée sur 550 nm		cours3 p22
+magnitude bolométrique		énergie sommée sur tous les :lambda:, m£.bol.£ = -2.5 log10(F/F£.0.£), avec F£.0.£ = 2.48 10!-!!8! W m!-!!2!		cours2 p23
+correction bolométrique		m£.bol.£ - m£.V.£		cours 3 p23
+magnitude photographique		mesurée sur des plaques photos à partir du diamètre de la tache image, peu précis, vétuste		cours3 p23
+la magnitude absolue est		la magnitude qu'aurait l'objet s'il était ramené à une distance de 10pc¨¨M£.V.£ = m£.V.£ - 5 log10(d / 10pc)		cours3 p24
+le module de distance est		5 log10(d / 10pc)		cours3 p24
+M£.bol.£ est		la magnitude bolométrique absolue		cours3 p24
+systèmes photométriques		plusieurs bandes, avec une référence A£.0.£ dont la magnitude vaut 0 dans la bande en question		cours3 p25
+système Johnson		:img:_capture/25/0016.png		cours3 p25
+système photométrique AB, la référence est la même pour tous les filtres		c'est celle de Vega, donc un objet qui a un spectre plat en F_nu aura la même magnitude à toutes les fréquences		cours3 p29
+indice de couleur		[petit :lambda:] - [grand :lambda]¨¨m£.i.£ - m£.j.£¨¨plus il est grand plus l'objet est rouge¨¨ex : T = 5000, 10000, 20000¨¨B-V = .68, 0., -.30		cours3 p31
+les indices de couleur d'une étoile de référence A0 sont		nuls		cours3 p31
+quels sont les axes d'un diagramme HR		:img:_capture/25/0018.png		cours3 p36
+quelles sont les principales distributions sur un diagramme HR		:img:_capture/25/0018.png		cours3 p36
+l'extinction A£.V.£ est		l'extinction par la poussière interstellaire, entre une source et l'observateur. Dans la bande V.¨¨Mesurée : A£.V.£ = -2.5 log10(F£.observé.£ / F£.non-éteint.£)¨¨Dans les autres bandes : A£.B.£, A£.K.£...		cours3 p33
+l'exctinction diminue avec		:lambda:, en $;:alpha:;$ :lambda:!-!!1! voire :lambda:!-!!2! à très grand :lambda:¨¨produit un rougissement du rayonnement¨¨on a par exemple A£.K.£ = 0.1 A£.V.£		cours3 p33
+quick math 2.5 mag		facteur 10 pour le flux		cours3 p35
+quick math 1 mag		facteur 2.5 pour le flux		cours3 p35
+quick math .75 mag		facteur 2 pour le flux		cours3 p35
+quick math 1.5 mag		facteur 4 pour le flux		cours3 p35
+quick math 2 mag		facteur 6 pour le flux		cours3 p35
+quick math facteur 10 pour le flux		2.5 mag		cours3 p35
+quick math facteur 2.5 pour le flux		1 mag		cours3 p35
+les indices de couleurs d'une étoile plus froide que A£.0.£ sont		toujours positifs		cours3 p36
+les indices de couleurs d'une étoile plus chaude que A£.0.£ sont		toujours négatifs		cours3 p36
+si l'on suppose un rapport constant de masse poussière, masse gaz (1%), on a comme relation		N£.H.£ = 2.2 10!2!!5! A£.V.£		cours3 p37
+types de photomètres		photomètres visibles/IR¨¨CCD ou infrarouge¨¨par PSF (fonction d'étallement de point) fitting		cours3 p39
+photométrie par PSD fitting		:img:_capture/25/0019.png		cours3 p40
+un biais est un		signal parasite qui s'ajoute :¨¨émission du ciel¨¨émission thermique du télescope¨¨courant d'obscurité du détecteur¨¨tension parasite du détecteur¨¨lumière parasite, absorption atmosphérique		cours3 p41
+les incertitudes sont		un signal aléatoire qui s'ajoute à chaque mesure :¨¨bruit statistique¨¨scintillation¨¨variation temporelle d'émission de l'atmosphère¨¨variation temporelle de transmission de l'atmosphère¨¨variation de rendement quantique ou de transmission sur le champ¨¨impact de cosmiques¨¨incertitude d'étalonnage		cours3 p41
+émission de fond de ciel		le ciel n'est pas noir !¨¨fluorescence de radicaux (OH) qui pompent des UV pendant le jour et réémettent dans l'IR¨¨£.airglow.£		cours3 p42
+le ciel Paranal brille à		:lambda: > 2µm		cours3 p44
+la lune produit		un gradient bleu par diffusion de Rayleigh¨¨17 mag ('')!-!² en U		cours2 p44
+spectre IR du fond de ciel : quels sont les axes, échelles ?		:img:_capture/25/0020.png		cours3 p45
+expliquer le chopping à Mickaël		:img:_capture/25/0021.png		cours3 p47
+biais, absoprtion atmosphérique		devient très importante en infrarouge¨¨elle est caractérisée à chaque :lambda: par une épaisseur optique :tau: au zénith¨¨:I: = :I:£.0.£ e$;-:tau:/cos(z);$		cours3 p49
+airmass définition		1/cos(z), où z est l'angle zénithal¨¨on peut faire des mesures d'un même objet à différents airmass pour revenir à sa magnitude hors atmosphère		cours2 p49
+biais : lumières parasites		ou £.ghost.£, dues à des réflexions parasites sur les surfaces optiques des dioptres¨¨défocalisées¨¨diffraction par les bras de l'araignée¨¨en alt-az le champs tourne donc on peut éliminer par médiane		cours3 p51
+biais : émission intrumentalle		absorption et émission de la structure et optiques à T¨¨corps gris		cours3 p52
+biais : courant d'obscurité		£.dark current.£¨¨des charges sont générées dans le détecteur, même en l'absence de photons, par agitation thermique¨¨proba d'avoir paire électron-trou générée $;:alpha:;$ T!3!/!2! e$;- E£.gap.£/2/k/T;$¨¨pour le silicium, saturation en 1 minute à 300K¨¨£.dark current.£ divisé par deux tous les -7K		cours3 p53
+courant d'obscurité en IR		plus élevé ==> pourquoi ?¨¨(une raison)		cours3 p54
+biais : tension de biais ou offset		on mesure un signal non nul et variable d'un pixrl à l'autre, même à temps de pose nul		cours3 p56
+biais : champ plat		variation de rendement quantique du détecteur et de transmission de l'optique sur le champs¨¨£.bruit spatial fixe.£¨¨effet multiplicatif¨¨bonne source, ciel au soleil couchant ou levant		cours3 p57
+quand plusieurs sources d'incertitudes		les variances s'ajoutent¨¨le bruit est l'écart type sur les données finales, après réduction		cours3 p58
+bruit : statistique des photons		suivent une loi de poisson si h:nu:/k/T >> 1¨¨sinon le nombre moyen de photons par mode de fréquence :nu: du champ électromagnétique est n_nu = 1/(e$;h:nu:/k/T;$ -1)¨¨alors la variance est n_nu (1 + n_nu)		cours3 p59
+le rapport signal sur bruit ne peut jamais être meilleir que		N£.el-source.£!1!/!2!		cours3 p60
+dans le $u.domaine radio.u$, le bruit de photon		est proportionnel au signal de fond car h:nu: << kT		cours3 p59
+bruit : £.read out noise.£		incertitude sur la mesure de la photo-charge, dur à la chaîne électronique¨¨:sigma:² $;:alpha;$ :delta:t!-!!1!¨¨:delta:t, durée de lecture¨¨généralement exprimé en électrons		cours3 p61
+bruit scintillation		fluctuation rapide de la mesure avec la turbulence¨¨du à ce que le front d'onde arrivant n'est pas plan, la surface du front d'onde interceptée par le primaire flucute		cours3 p62
+bruit : variation temporelles de transmission de l'atmosphère		passage de cirrus, de nuage de vapeur d'eau invisible¨¨fluctuation d'un coefficient multiplicatif		cours3 p62
+variation temporelles d'émission de l'atmosphère en infrarouge		passage de nuages...¨¨fluctuation d'un coefficient additif		cours3 p62
+glitch de rayons cosmiques		:img:_capture/25/0022.png		cours3 p63
+incertitude d'étalonnage		calibration		cours3 p65
+traitement de base		plusieurs poses pour chaque champ¨¨==> médiane¨¨==> addition avec un sigma clipping		cours3 p66
+traitement du bruit, pour chaque pose le résultat est		:img:_capture/25/0023.png		cours3 p66

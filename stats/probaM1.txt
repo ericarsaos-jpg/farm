@@ -1,0 +1,118 @@
+
+#	‾ ⁰ ¹ ² ³ ⁴ ⁵ ⁶ ⁷ ⁸ ⁹ α β γ δ ε ζ η θ ι κ λ μ ν ξ ο π ρ ς σ τ φ χ ψ ω Γ Δ Θ Λ Ξ Π Σ Φ Ψ Ω ≃ ∈ ≡ ∃ ⎕
+#	𝔸 𝔹 ℂ 𝔻 𝔼 𝔽 𝔾 ℍ 𝕀 𝕁 𝕂 𝕃 𝕄 ℕ 𝕆 ℙ ℚ ℝ 𝕊 𝕋 𝕌 𝕍 𝕎 𝕏 𝕐 ℤ 𝕒 𝕓 𝕔 𝕕 𝕖 𝕗 𝕘 𝕙 𝕚 𝕛 𝕜 𝕝 𝕞 𝕟 𝕠 𝕡 𝕢 𝕣 𝕤 𝕥 𝕦 𝕧 𝕨 𝕩 𝕪 ⅀ ∏
+#	⊗ ⊙ ⊕ ∞ ⟨ ⟩ ⟪ ⟫ ⟦ ⟧ ❰ ❱ ❮ ❯ ⌈ ⌉ ⌊ ⌋ ⦇ ⦈ - – — ‐ ‚ „ “ ” ‘ ’
+#	†
+#	∇ ∂ ∂∂ ∫ ∙ 𝕩 𝕪
+#	∂𝕪/∂𝕩 ∂𝕩/∂𝕪 𝕩∙ 𝕪∙
+#	Α α Β β Γ γ Δ δ Ε ε Ζ ζ Η η Θ θ Ι ι Κ κ Λ λ Μ μ Ν ν Ξ ξ Ο ο Π π Ρ ρ Σ σ ς Τ τ Υ υ Φ φ Χ χ Ψ ψ Ω ω
+#	invisible char >>>ㅤ<<<
+#
+hazard vient de		l'arabe $i;az_zahr;i$ qui signifie "dés"		probaM1 p3
+overview I.		Probabilité¨¨¤¤Définitions¨¨¤¤Arrangements et dénombrements¨¨¤¤Probabilités conditionnelles		probaM1 p5
+overview II.		Variables aléatoires¨¨¤¤Distribution et dénsité de probabilité¨¨¤¤Moments d'une distribution¨¨¤¤Ensemble de variables aléatoires¨¨¤¤Corrélations et indépendance¨¨¤¤Fonction caractéristique		probaM1 p5
+overview III.		Quelques distributions de probabilité¨¨¤¤Distribution uniforme¨¨¤¤Loi gaussienne ou normale¨¨¤¤Loi binomiale¨¨¤¤Loi multinomiale¨¨¤¤Loi de Poisson¨¨¤¤Lois larges et lois de puissance		probaM1 p5
+overview IV.		Loi des grands nombres et théorème central limite¨¨¤¤La loi des grands nombres¨¨¤¤La théorème central limite		probaM1 p5
+overview V.		Annexe Mathématique¨¨¤¤Fonction :Gamma:(x)¨¨¤¤Formule de Stirling		probaM1 p5
+relations asymptotiques entre les distributions gaussienne, binomiale et de Poisson, figure		:img:stats/capt/25/0269.png		probaM1 p17
+quatre distribution :¨¨¤¤variable/paramètres/fonction/valeur moyenne/variance, table		:img:stats/capt/25/0270.png		probaM1 p17
+distribution uniforme :¨¨¤¤variable/paramètres/fonction/valeur moyenne/variance, table		:img:stats/capt/25/0271.png		probaM1 p17
+distribution gaussienne :¨¨¤¤variable/paramètres/fonction/valeur moyenne/variance, table		:img:stats/capt/25/0272.png		probaM1 p17
+distribution binomiale :¨¨¤¤variable/paramètres/fonction/valeur moyenne/variance, table		:img:stats/capt/25/0273.png		probaM1 p17
+distribution poisson :¨¨¤¤variable/paramètres/fonction/valeur moyenne/variance, table		:img:stats/capt/25/0274.png		probaM1 p17
+variable sur les distributions :¨¨¤¤uniforme/gaussienne/binomiale/poisson, table		:img:stats/capt/25/0292.png		probaM1 p17
+paramètres sur les distributions :¨¨¤¤uniforme/gaussienne/binomiale/poisson, table		:img:stats/capt/25/0293.png		probaM1 p17
+fonction sur les distributions :¨¨¤¤uniforme/gaussienne/binomiale/poisson, table		:img:stats/capt/25/0294.png		probaM1 p17
+valeur moyenne sur les distributions :¨¨¤¤uniforme/gaussienne/binomiale/poisson, table		:img:stats/capt/25/0295.png		probaM1 p17
+variance sur les distributions :¨¨¤¤uniforme/gaussienne/binomiale/poisson, table		:img:stats/capt/25/0296.png		probaM1 p17
+distribution normale centrées pour :sigma: = 1, 2, 3 ; figure		:img:stats/capt/25/0275.png		probaM1 p19
+distributions binomiales pour différentes valeurs de N et de N.p ; figure		:img:stats/capt/25/0276.png		probaM1 p20
+distributions de Poisson pour différentes valeurs de :lambda: ; figure		:img:stats/capt/25/0277.png		probaM1 p22
+loi de Cauchy pour a = 0.7626 et loi gaussienne centrée et réduite ; figure		:img:stats/capt/25/0278.png		probaM1 p23
+exemples de distributions cumulées en loi de puissance ; figure		:img:stats/capt/25/0279.png		probaM1 p24
+théorème central limite		:img:stats/capt/25/0280.png		probaM1 p26
+distribution P(m£.N.£) de la somme de N = 2, N = 3, N = 5 et N = 10 variables aléatoires uniformes ; figure		:img:stats/capt/25/0281.png		probaM1 p27
+TCL en bref		:img:stats/capt/25/0282.png		probaM1 p28
+exercice 2, les dés pipés		:img:stats/capt/25/0284.png		probaM1 p10
+exercice 3, dérivation de la loi de Maxwell de distribution des vitesse		:img:stats/capt/25/0285.png		probaM1 p14
+exercice 4, lancé de dé		:img:stats/capt/25/0286.png		probaM1 p18
+exercice 5, somme de deux variables aléatoires uniformes		:img:stats/capt/25/0287.png		probaM1 p18
+exercice 6, lapins verts		:img:stats/capt/25/0288.png		probaM1 p21
+exercice 7, anniversaire		:img:stats/capt/25/0289.png		probabM1 p22
+définition évènement		:img:stats/capt/25/0290.png		probaM1 p7
+définition espace des observables		:img:stats/capt/25/0291.png		probaM1 p7
+les travaux de Andreï Nikolaevich Kolmogorov, en 1933, placent les calculs de probabilités dans le cadre de		la théorie de la mesure		probaM1 p7
+un évènement peut-être ... ou bien ...		élémentaire, ou simple (faire un 6 aux dés)¨¨ou composé de plusieurs événements élementaires (faire au dés l'une des possibilités suivantes : 4 ou 5)		probaM1 p7
+à tout évènement élémentaire E£.i.£ de l'espace des observables :Omega:, on associe un nombre, qui est		la probabilité p(E£;i.£) d'obtenir l'évènement E£.i.£¨¨¤¤p(E£;i.£) >= 0 pour tout E£.i.£¨¨¤¤Pr(E£.i.£ ou E£.j.£) = p(E£.i.£) + p(E£.j.£)¨¨¤¤:Sigma:(E£.i.£ appartenant à :Omega:)[p(E£.i.£)] = p(:Omega:) = 1		probaM1 p7
+la probabilité d'un évènement composé est		la somme des probabilités de tous les événements élémentaires le constituant		probaM1 p7
+loi de multiplication		:img:stats/capt/25/0297.png		probaM1 p8
+loi d'addition		:img:stats/capt/25/0298.png		probaM1 p8
+les placements des 3 balles $i;discernables;i$ dans 3 boîtes, table¨¨(autrement dit les n$;r;$ événements élémentaires de :Omega: ==> que sont n et r ?)		:img:stats/capt/25/0299.png		probaM1 p8
+les placements des 3 balles $i;indiscernables;i$ dans 3 boîtes		{***||} {**|*|} {**||*} {*|**|} {*|*|*} {*||**}¨¨{|***|} {|**|*} {|*|**}¨¨{||***}		probaM1 p8
+si les particules sont indiscernables il s'agit de la statistique		quantique de Bose-Einstein		probaM1 p8
+#. les évènements A et B sont incompatibles si		A INTER B = ensemble vide¤¤<==>¤¤p(A INTER B) = 0		probaM1 p8
+les évènements A et B sont indépendants ssi		p(A INTER B) = p(A)p(B)		probaM1 p8
+si A et B sont incompatibles, alors la loi d'addition		se résume à p(A UNION B) = p(A) + p(B)		probaM1 p8
+arrangement de p éléments disctincts parmi n éléments		:img:stats/capt/25/0300.png		probaM1 p9
+un arrangement de n éléments parmi n s'appelle		une permutation, au nombre de A$;n;$£.n.£ = n!		probaM1 p9
+une collection non ordonnée de p éléments disctincts parmi n est		une combinaison :¨¨  (n p)¨¨= C$;p;$£.n.£¨¨= A$;p;$£.n.£ /p!¨¨= n!/p!/(n - p)!		probaM1 p8
+arrangements, combinaisons possibles de deux éléments de {a,b,c}		:img:stats/capt/25/0301.png		probaM1 p8
+trois propriétés du coefficient binomial		:img:stats/capt/25/0302.png		probaM1 p8
+axiome de Bayes, et formule symétrique		:img:stats/capt/25/0303.png		probaM1 p10
+un événement aléatoire est un événement dont		on ne peut pas déterminer l'issue, mais seulement lui attribuer une probabilité		probaM1 p11
+qu'est-ce qu'une variable aléatoire ?		:img:stats/capt/25/0304.png		probaM1 p11
+qu'est-ce qu'une distribution de probabilité ?		:img:stats/capt/25/0305.png		probaM1 p11
+qu'est-ce qu'une densité de probabilité ?		:img:stats/capt/25/0306.png		probaM1 p11
+deux propriétés des distribution et densité de probabilité		:img:stats/capt/25/0307.png		probaM1 p11
+qu'est-ce qu'une fonction de répartition		:img:stats/capt/25/0308.png		probaM1 p11
+"plutôt que de variable aléatoire, il vaudrait mieux parler de		fonction aléatoire"		probaM1 p11
+toute l'information sur une expérience dont l'issue est une variable aléatoire £.X.£ est contenue		dans la distribution de probabilité P(x)¨¨E(£.X.£) et Var(£.X.£) permettent de décrire sommairement la distribution		probaM1 p12
+qu'est-ce que la valeur moyenne, pour une distribution et pour une densité ?		:img:stats/capt/25/0309.png		probaM1 p12
+la valeur moyenne empirique est ...		:img:stats/capt/25/0310.png		probaM1 p12
+la moyenne décrite avec un vocabulaire de variable aléatoire		:img:stats/capt/25/0311.png		probaM1 p12
+qu'est-ce que la variance ?		:img:stats/capt/25/0312.png		probaM1 p12
+E[aX + b] =		a E[X] + b		probaM1 p12
+Var[aX + b] =		a² Var[X]¨¨la translation ne modifie pas la variance d'une distribution		probaM1 p12
+qu'est-ce que la variable réduite, normalisée $i;X*;i$ associée à la VA $i;X;i$ ?		:img:stats/capt/25/0313.png		probaM1 p13
+qu'est-ce que le moment d'ordre n d'une distribution ?		:img:stats/capt/25/0314.png		probaM1 p13
+comparaison somme de deux VA et gaussienne de même variance		:img:stats/capt/25/0357.png		probaM1 p18
+binôme de Newton		:img:stats/capt/25/0388.png		probaM1 p9
+définition d'une fonction de répartition		F(x) =def= Pr(X <= x)		porbaM1 p11
+une fonction de répartition est une fonction		croissante qui caractérise une variable aléatoire¨¨si la densité de probabilité existe, on a :¨¨F(x) = :int:(-:infty:, x)[P(t)dt]¨¨c'est en général une primitive de la densité de probabilité, sauf qu'elle n'est pas dérivable partout (où ?)		probaM1 p11
+si tous les moments d'une distribution existent		en les connaissant on peut en théorie retrouver P(x)		probaM1 p13
+définition de la densité de probabilité jointe de P(x) et Q(y)¨¨que dire si X et Y sont deux VA indépendantes ?		:img:stats/capt/25/0389.png		probaM1 p13
+définition de la probabilité conditionnelle de l'évènement Y = y, sachant que X = x		:img:stats/capt/25/0390.png		probaM1 p13
+soit H(x, y) la densité de probabilité jointe, P(x) est la		distribution marginale de la variable X¨¨P(x) = :int:(y£.min.£, y£.max.£)[H(x, y)dy]		probaM1 p13
+si X et Y sont deux VA $i;indépendantes;i$, S = X + Y est		:img:stats/capt/25/0391.png		probaM1 p13
+X et Y sont deux VA continues de ... P(x) et Q(y), expliciter leur covariance		densité de probabilité¨¨on pose :Delta:X = X - <X> et :Delta:Y = Y - <Y>¨¨==> def cov(X, Y) = <:Delta:X :Delta:Y>¨¨                  = <XY> - <X><Y>		probaM1 p14
+soient X£.1.£, ...X£.N.£ des variables aléatoires de variances finies, alors la somme des X£.i.£ est une variable aléatoire de variance		:img:stats/capt/25/0392.png		probaM1 p14
+about, corrélation		:img:stats/capt/25/0393.png		probaM1 p14
+l'indépendance de deux variables est est une condition ... mais pas ... pour qu'elles ne soient pas ...		:img:stats/capt/25/0394.png		probaM1 p15
+fonction caractéristique		:img:stats/capt/25/0395.png		probaM1 p15
+exemple d'utilisation de la fonction caractéristique		:img:stats/capt/25/0396.png		probaM1 p15
+avec la fonction caractéristique, calcul des moments de la distribution		:img:stats/capt/25/0397.png		probaM1 p15
+avec la fonction caractéristique, produit de convolution		:img:stats/capt/25/0398.png		probaM1 p15
+avec la fonction caractéristique, somme de variable aléatoires indépendantes		:img:stats/capt/25/0399.png		probaM1 p15
+distribution uniforme, explicite		:img:stats/capt/25/0400.png		probaM1 p18
+calcul de la moyenne d'une gaussienne		:img:stats/capt/25/0401.png		probaM1 p18
+calcul de la variance d'une gaussienne		:img:stats/capt/25/0404.png		probaM1 p18
+loi gaussienne ou normale		:img:stats/capt/25/0405.png		probaM1 p19
+loi binomiale		:img:stats/capt/25/0407.png		probaM1 p20
+quand N --> :infty:, la distribution binomiale tend vers la loi gaussienne, si p pas trop proche de 0 ou 1, démo		:img:stats/capt/25/0408.png		probaM1 p20
+loi multinomiale		:img:stats/capt/25/0409.png		probaM1 p21
+loi de Poisson		:img:stats/capt/25/0410.png		probaM1 p21
+loi de Cauchy		:img:stats/capt/25/0412.png		probaM1 p23
+fonction caractéristique de la loi de Cauchy		:img:stats/capt/25/0413.png		probaM1 p23
+loi de puissance		:img:stats/capt/25/0414.png		probaM1 p23
+loi des grands nombres et théorème central limite		:img:stats/capt/25/0416.png		probaM1 p25
+la loi des grands nombres		:img:stats/capt/25/0417.png		probaM1 p25
+conséquence du TCL lorsque N, le nombre de distributions, tend vers :infty:		:img:stats/capt/25/0419.png		probaM1 p27
+démonstration du TCL avec la fonction caractéristique		:img:stats/capt/25/0420.png		probaM1 p27
+commentaires en conséquences du TCL		:img:stats/capt/25/0421.png		probaM1 p28
+annexe, fonction :Gamma:(x)		:img:stats/capt/25/0422.png		probaM1 p29
+annexe, formule de Stirling		:img:stats/capt/25/0424.png		probaM1 p29
+soit :phi:(u) fonction caractéristique de la VA X¨¨d:phi:(u)/du =		i <X>¨¨@ u = 0		probaM1 p15
+soit :phi:(u) fonction caractéristique de la VA X¨¨d²:phi:(u)/du² =		i² <X²>¨¨@ u = 0		probaM1 p15
+soit :phi:(u) fonction caractéristique de la VA X¨¨d!3!:phi:(u)/du!3! =		i!3! <X!3!>¨¨@ u = 0		probaM1 p15
+soit :phi:(u) fonction caractéristique de la VA X¨¨d!4!:phi:(u)/du!4! =		i!4! <X!4!>¨¨@ u = 0		probaM1 p15
+--endofdoc--		--endofdoc--		--endofdoc--

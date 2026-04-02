@@ -1,0 +1,110 @@
+
+--In this paper we present a Raman study of		 pure CH4, H2O:CH4:N2 and CH3OH:N2 frozen films before and after ion irradiation at 12 K, 100 K and 300 K. By means of Raman spectroscopy, we monitor the structural evolution of each film, whose chemical and physical properties are deeply modified by the interaction with the ion beam.		ferini
+Here we present the experimental results 		and discuss their contribution to our knowledge of the origin and evolution of IDPs.--		ferini
+
+--Comets are believed to be among the less 		altered objects in the Solar System (and hence the best reservoir of presolar material) and one of the main sources of interplanetary dust grains that are collected in our atmosphere and analysed in terrestrial lab- oratories.		ferini
+Albedo variations have indeed been confir		med by recent observations (Soderblom et al. 2002) of the comet 19P/Borrelly, whose nu- cleus has an average geometric albedo of only 0.03 +- 0.005, with darker spots ranging down to ~0.01.--		ferini
+
+--Interplanetary dust particles (IDPs) are 		believed to derive mainly from comets and asteroids (a fraction of them has an interstellar origin), and they are the smallest and most fine- grained extraterrestrial objects available for laboratory inves- tigation.		ferini
+The IDPs' amorphous carbon (AC) could be 		the result of ion irradiation processes of volatile ma- terials (frozen hydrocarbons in the parent bodies) and thus it is interesting to compare the profile of the AC band in such IDPs with that of ion-irradiated laboratory samples.--		ferini
+
+--In this paper we present Raman spectra of		 three icy samples (pure CH4 and the mixtures H2O:CH4:N2 and CH3OH:N2) ir- radiated with He+ (30 keV), Ar+ (30 keV) or Ar++ (60 keV) ions at low temperature (12 K) and then gradually warmed up.		ferini
+We have found that the characteristics of		 the AC band observed in the spectra of the three icy mixtures discussed in this pa- per differ from those exhibited by IDPs, implying that the cor- responding structural properties are different while the amor- phous carbon band profile of HAC is similar to that of IDPs.--		ferini
+
+--In the following section we will briefly 		describe the exper- imental set-up, then we will give some general information on the profile of the amorphous carbon band and on what can be inferred from it.		ferini
+The astrophysical implications are discus		sed in Sect. 5.--		ferini
+
+--The in situ analyses have been performed 		in a stainless steel vacuum chamber facing a Raman spectrometer.		ferini
+The back-scattered Raman light is collima		ted by the same objective into a parallel beam that, according to the setup geometry, goes back along the same path of the laser beam and reaches the confocal illuminator where it is focused onto the entrance slit of the spectrometer.--		ferini
+
+--Inside the vacuum chamber, in which the p		ressure is kept below 10-7 mbar, a substrate (crystalline silicon) is placed in thermal contact with a cold finger whose temperature can be varied between 10 K and 300 K. The vacuum chamber is inter- faced with an ion implanter (30 kV; Danfysik) from which ions with energy up to 30 keV (60 keV for double ionizations) can be obtained. 		ferini
+The ion beam produces a 2x2 cm2 spot on t		he tar- get and currents in the range of 100 nA cm-2 to a few :mu:A cm-2.--		ferini
+
+--A needle valve is used to admit pre-prepa		red gases (or mix- tures) into the chamber, where they freeze on the substrate. 		ferini
+A He-Ne laser can be used to monitor the 		thickness of the ice film during accretion; this is achieved by looking at the interference pattern (intensity versus time) given by the laser beam reflected at an angle of 45° both by the vacuum-film and film-substrate interfaces (see Baratta & Palumbo 1998 for further details on the technique used to measure the thickness).--		ferini
+
+--The substrate holder is mounted at an ang		le of 45° both with the ion beam and the laser beam. 		ferini
+This configuration of- fers the advantage		 that spectra can be easily taken in situ, even during irradiation, without tilting the sample.--		ferini
+
+--The amount of energy released into the sa		mple (dose) is ex- pressed in units of eV per small molecule (16 amu) and is cal- culated from the knowledge of the ion fluence F (ions cm-2), the stopping power S (eV cm2 molecule!-!!1!) for the chosen projectile or its penetration depth (range) r into the target (molecules cm-2).		ferini
+In this case the average energy absorbed 		by each molecule is d = r!-!!1! x F x E, where E is the projectile energy given in eV.--		ferini
+
+--The icy films we report on in the followi		ng are all several :mu:m thick, while the penetration depth of the ions used as pro- jectiles ranges between 0.05 :mu:m and 0.5 :mu:m. 		ferini
+This implies that the incoming ions stop 		in the target and only the outer layers of the ice are processed.--		ferini
+
+--Raman spectroscopy gives valuable informa		tion on the vibra- tional transitions of molecules in the solid, liquid, and gas phase. In particular it is a powerful tool to investigate the struc- tural properties of a given sample and so it has often been used to study the effects of ion-induced lattice damage in car- bonaceous solids and organic compounds		ferini
+Interplanetary dust grains can also be an		alysed by Raman spectroscopy, in- ferring information on the composition and processing suffered by their parent bodies.--		ferini
+
+--In this paper we will concentrate on what		 can be deduced from the study of the 1560 cm!-!!1! AC band. 		ferini
+The profile of this band differs from one		 carbonaceous material to another, re- flecting the great variation in chemical composition and struc- ture ("degree of order"), and this makes Raman spectroscopy a powerful technique of classification for samples which exhibit this characteristic feature.--		ferini
+
+--Generally speaking, Raman spectroscopists		 associate the crystallite size to the crystal order or "perfection". In HOPG (Highly Ordered Pyrolitic Graphite) or natural graphite with large (>1 :mu:m) microcrystals a band is present at about 1582 cm!-!!1! (Robertson 1986), which is called the G (or graphitic) line.		ferini
+The spectra of microcrystalline (<=1 :mu:		m) graphite show an addi- tional line peaked at 1350 cm!-!!1!, called the D (or disorder) line.--		ferini
+
+--It has been found (Tuinstra & Koenig 1970		) that a corre- lation exists between the intensity ratio ID/IG and the coher- ence length La of the crystal, which can be taken as an in- dicator of the degree of order: ID/IG :alpha: 1/La if 2.5 nm < La < 1 :mu:m.		ferini
+Below a certain size of the basic struc- 		tural units of the carbonaceous material, the bands become so wide that they can no longer be recognized as individual peaks (Wopenka 1988).--		ferini
+
+--Carbonaceous materials with different deg		ree of order dif- fer in number and/or size of the sp2 clusters. When the sam- ple is ion-irradiated, these parameters change.		ferini
+The saturation effect is due to the compe		tition between these two processes (Compagnini et al. 1992), in which saturation has been reached when they become equal.--		ferini
+
+--The effects of releasing energy to a poor		ly ordered amor- phous carbon by thermal annealing are different.		ferini
+A similar analysis was performed for the 		band observed in the spectra of some IDPs.--		ferini
+
+--We present the results obtained for three		 different icy mixtures containing hydrocarbons: pure CH4, H2O:CH4:N2 (1:6:3) and CH3OH:N2 (1:2).		ferini
+These consider- ations are summarized in 		Table 1 (where we also provide the observed peak positions of the Raman features in our spectra) and indicate that the two spectroscopic techniques can be used as complementary tools in identifying the solid-phase features of various molecules.--		ferini
+
+--It is well known that when fast ions impi		nge on an icy sample, many molecular bonds are broken, and fragments are formed along the ion track which recombine giving rise to molecular species not present in the original sample.		ferini
+When dif- ferent ions have been used to i		rradiate the same sample, we report in the table the maximum fluence of each ion and the total dose suffered after each irradiation step.--		ferini
+
+--Figure 2 shows the evolution of the Raman		 spectrum of a pure methane frozen film after irradiation with 30 keV He+ and 60 keV Ar++ ions.		ferini
+The "organic residue" obtained by ion irr		a- diation of frozen icy mixtures containing C, H, N, and O bear- ing species is mainly constituted by C=C, C=O, C===N, C-H and O-H bonds, as shown by infrared spectroscopy analysis (Strazzulla et al. 2001).--		ferini
+
+--In Fig. 2 the curves labelled with b, c a		nd d show the spec- tra of the residue for increasing irradiation doses at 100 K: 130, 290 and 1000 eV/16 amu.		ferini
+All these effects occur at low temperatur		e and cannot be in- vestigated using infrared spectroscopy, which testifies to the chemical evolution of the sample, but gives little information on its structure.--		ferini
+
+--A fit of the profile of the amorphous car		bon feature after the highest dose of irradiation with two Lorentzian components gives :nu:G = 1517 cm!-!!1!, FWHMG = 146 cm!-!!1!, :nu:D = 1265 cm!-!!1!, FWHMD = 314 cm!-!!1!, and ID/IG = 0.232.		ferini
+Nitrogen (~2350 cm!-!!1!, for the symmetr		ic stretching mode) and methane features are present, while the Raman fea- tures of water ice are undetectable.--		ferini
+
+--The amorphous carbon band is distinguisha		ble at doses of 378 eV/16 amu (the corresponding spectrum is labelled with letter "b" in the figure) and its profile and intensity vary as irra- diation goes on (the spectrum labelled with the letter "c" refers to the sample after a dose of 825 eV/16 amu). 		ferini
+Figure 4 illus- trates the result of the 		fitting procedure with Lorentzian com- ponents; the corresponding fitting parameters are shown on the right hand side of the figure.--		ferini
+
+--We can see, in particular, that the G-lin		e peak position shifts to higher frequencies with increasing dose. 		ferini
+These results are consistent with an incr		easing size or number of the largest sp2 clusters (with respect to the sp3 clusters) induced by ion irradiation (Baratta et al. 1996).--		ferini
+
+--After irradiation at low temperature of t		he mixture H2O:CH4:N2, the icy sample was warmed up to room tem- perature and left under vacuum overnight and then the spec- trum was taken (Fig. 5, top curve).		ferini
+No features due to the ice constituents a		re obviously present in the spectrum at room temperature, because the underlying ice has sublimated passing through the porous structure of the residue. Only the C=C 1560 cm!-!!1! band is observed superimposed on the fluo- rescence continuum background.--		ferini
+
+--The organic residue has been further irra		diated at room temperature with He+ (30 keV) ions. 		ferini
+As we can see from Fig. 5, during irradia		tion the fluorescence background intensity de- creases, as occurs at low temperature.--		ferini
+
+--If we look at the fitting parameters repo		rted in Fig. 6, we note that the ID/IG ratio decreases (from 0.74 to 0.57) dur- ing irradiation. 		ferini
+Moreover, the FWHM of both G and D lines 		decreases and the G line peak position shifts from 1539 to 1529 cm!-!!1!.--		ferini
+
+--Finally we describe the spectral modifica		tions induced by ion irradiation on a frozen film made up of methanol and nitro- gen.		ferini
+In the case of a hydrocarbon, such as met		hane, benzene, etc., doses of some 10!-!!1!02 eV/mol are sufficient to make the 1560 cm!-!!1! band observable.--		ferini
+
+--In this paper we have discussed Raman spe		ctra of three ion- irradiated icy mixtures at low (12 K, 100 K) and at room tem- perature.		ferini
+Anyway, there seem to be great difference		s in the efficiency of the process itself (Sect. 4.4).--		ferini
+
+--The typical parameters (peak position, wi		dth and inten- sity of both G and D lines) of the AC band depend on the carbonaceous material considered.		ferini
+In the case of ACAR H samples, two differ		ent specimens were analysed and, as expected, the fit parameters are very similar.--		ferini
+
+--Here, we compare the "laboratory" and the		 "interplanetary" values of these parameters and try to test the hypothesis that the amorphous carbon phase of IDPs could be similar to ion irradiated ices.		ferini
+The latter have a narrower G line, which 		peaks at higher wavenumbers than the AC produced after ion irradiation of icy mixtures, implying that the structure of IDPs is more ordered than that of the IPHACs here considered.--		ferini
+
+--The same difference between laboratory an		d extraterrestrial samples is apparent in Fig. 10, where the ID/IG ratio versus the G line width is reported.		ferini
+We can conclude that the IDPs here consid		ered have spectral features which are not reproduced by IPHAC samples.--		ferini
+
+--The observed results indicate that the AC		 present in the studied IDPs differs from that formed by ion irradiation of frozen gases in the cometary crust.		ferini
+In this case, the crust should have a dif		ferent history and composition from the AC that is embedded in IDPs, suggesting that the crust is very stable.--		ferini
+
+--Some of the considered IDPs might not hav		e a cometary origin. Some of them (namely Essex, Attila, Tyson) probably do have an asteroidal origin, so they could have been processed at high temperature in the inner Solar System.		ferini
+Dust particles from comets generally ente		r the Earth's atmosphere with more initial energy than that possessed by asteroidal dust particles (see for example Jackson & Zook 1992) and hence cometary particles of the same size and density, on the average, should be heated more in their de- celeration.--		ferini
+
+--This means that IDPs can be differently a		nnealed by the terrestrial atmosphere, which heats them by a considerable amount (T ~ 400!-!!1!200°C) for a few seconds.		ferini
+This could imply differences in chemical 		composition and/or structure of the precursor material.--		ferini
+
+--All these considerations indicate that th		e understanding of the evolution of IDPs needs further experimental work and dif- ferent kinds of samples are to be considered. 		ferini
+So other experi- ments, such as those her		e presented, which provide an example of comparison between the AC Raman feature of IDPs and of laboratory samples, are needed for further information.--		ferini
+
+--endofdoc--		--endofdoc--		--endofdoc--
