@@ -287,7 +287,10 @@ def print_img(img_path = r"_capture/25/0009.png"):
     plt.figure(figsize=(10, 7.5))
     plt.imshow(img, interpolation = 'hanning') 
     manager = plt.get_current_fig_manager()
-    manager.window.wm_geometry("+625+25")
+    try:
+        manager.window.wm_geometry("+625+25")
+    except Exception:
+        pass
     plt.axis("off")
     delta = .01
     plt.subplots_adjust(        
